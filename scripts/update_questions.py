@@ -128,9 +128,9 @@ def fetch_transcript(video_id: str) -> str:
         return ""
 
 
-def resolve_gemini_model(api_key: str, preferred: str = "") -> str:
+def resolve_gemini_models(api_key: str, preferred: str = "") -> list[str]:
     if preferred:
-        return preferred
+        return [preferred]
     url = f"https://generativelanguage.googleapis.com/v1beta/models?key={api_key}"
     try:
         res = http_get_json(url)
@@ -139,39 +139,47 @@ def resolve_gemini_model(api_key: str, preferred: str = "") -> str:
             for m in res.get("models", [])
             if "generateContent" in m.get("supportedGenerationMethods", [])
         ]
-        # Prioritaskan model flash untuk teks/JSON gratis & cepat
-        for kw in ("flash", "gemini"):
-            for name in candidates:
-                low = name.lower()
-                if kw in low and not any(x in low for x in ("image", "tts", "audio", "robotics", "embedding")):
-                    return name
+        filtered = [
+            name
+            for name in candidates
+            if "gemini" in name.lower()
+            and not any(x in name.lower() for x in ("image", "tts", "audio", "robotics", "embedding", "lite"))
+        ]
+        # Urutkan dari versi terbaru (terbesar) dan utamakan varian flash
+        filtered.sort(key=lambda n: ("flash" in n.lower(), n), reverse=True)
+        if filtered:
+            return filtered[:5]
         if candidates:
-            return candidates[0]
+            return candidates[:5]
     except Exception as exc:
         print(f"[WARN] Could not list Gemini models: {exc}")
-    return "gemini-2.5-flash"
+    return ["gemini-3.8-flash"]
 
 
-def call_gemini(api_key: str, model: str, user_prompt: str) -> list[dict]:
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+def call_gemini(api_key: str, models: list[str], user_prompt: str) -> list[dict]:
     payload = {
         "systemInstruction": {"parts": [{"text": SYSTEM_INSTRUCTION}]},
         "contents": [{"role": "user", "parts": [{"text": user_prompt}]}],
         "generationConfig": {"temperature": 0.4, "responseMimeType": "application/json"},
     }
-    try:
-        res = http_post_json(url, payload)
-        text = res["candidates"][0]["content"]["parts"][0]["text"]
-        text = re.sub(r"^```json\s*|\s*```$", "", text.strip())
-        parsed = json.loads(text)
-        return parsed if isinstance(parsed, list) else []
-    except urllib.error.HTTPError as exc:
-        body = exc.read().decode("utf-8", errors="ignore")[:300]
-        print(f"[WARN] Gemini HTTP {exc.code} ({model}): {body}")
-        return []
-    except Exception as exc:
-        print(f"[WARN] Gemini call failed ({model}): {exc}")
-        return []
+    for model in models:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+        try:
+            res = http_post_json(url, payload)
+            text = res["candidates"][0]["content"]["parts"][0]["text"]
+            text = re.sub(r"^```json\s*|\s*```$", "", text.strip())
+            parsed = json.loads(text)
+            return parsed if isinstance(parsed, list) else []
+        except urllib.error.HTTPError as exc:
+            body = exc.read().decode("utf-8", errors="ignore")[:300]
+            print(f"[WARN] Gemini HTTP {exc.code} ({model}): {body}")
+            if exc.code == 404:
+                continue
+            return []
+        except Exception as exc:
+            print(f"[WARN] Gemini call failed ({model}): {exc}")
+            return []
+    return []
 
 
 def normalize_question(raw: dict, source: dict, today_str: str, seq: int) -> dict | None:
@@ -208,9 +216,9 @@ def normalize_question(raw: dict, source: dict, today_str: str, seq: int) -> dic
 def main() -> int:
     yt_key = os.environ.get("YOUTUBE_API_KEY", "").strip()
     gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
-    gemini_model = resolve_gemini_model(gemini_key, os.environ.get("GEMINI_MODEL", "").strip()) if gemini_key else ""
-    if gemini_model:
-        print(f"[INFO] Using Gemini model: {gemini_model}")
+    gemini_models = resolve_gemini_models(gemini_key, os.environ.get("GEMINI_MODEL", "").strip()) if gemini_key else []
+    if gemini_models:
+        print(f"[INFO] Using Gemini models: {gemini_models}")
 
     if not gemini_key:
         print("[INFO] GEMINI_API_KEY not set. Skipping update.")
@@ -239,7 +247,7 @@ def main() -> int:
                 f"Deskripsi: {vid['description'][:1000]}\n"
                 f"Transkrip: {transcript or '(tidak tersedia, gunakan konteks judul/deskripsi jika cukup)'}"
             )
-            extracted = call_gemini(gemini_key, gemini_model, prompt)
+            extracted = call_gemini(gemini_key, gemini_models, prompt)
             added_from_vid = 0
             for raw in extracted:
                 norm = normalize_question(raw, vid, today_str, seq)
@@ -268,7 +276,7 @@ def main() -> int:
             "1 TIU Penalaran Induktif/Matriks/Perbandingan 3 data, 1 TKP Adaptasi TIK)."
         )
         source_stub = {"title": "Generator HOTS Kisi-Kisi 2026", "url": ""}
-        for raw in call_gemini(gemini_key, gemini_model, fallback_prompt):
+        for raw in call_gemini(gemini_key, gemini_models, fallback_prompt):
             norm = normalize_question(raw, source_stub, today_str, seq)
             if norm and norm["question"][:80].lower() not in existing_prefixes:
                 existing_prefixes.add(norm["question"][:80].lower())
