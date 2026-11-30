@@ -128,6 +128,30 @@ def fetch_transcript(video_id: str) -> str:
         return ""
 
 
+def resolve_gemini_model(api_key: str, preferred: str = "") -> str:
+    if preferred:
+        return preferred
+    url = f"https://generativelanguage.googleapis.com/v1beta/models?key={api_key}"
+    try:
+        res = http_get_json(url)
+        candidates = [
+            m["name"].removeprefix("models/")
+            for m in res.get("models", [])
+            if "generateContent" in m.get("supportedGenerationMethods", [])
+        ]
+        # Prioritaskan model flash untuk teks/JSON gratis & cepat
+        for kw in ("flash", "gemini"):
+            for name in candidates:
+                low = name.lower()
+                if kw in low and not any(x in low for x in ("image", "tts", "audio", "robotics", "embedding")):
+                    return name
+        if candidates:
+            return candidates[0]
+    except Exception as exc:
+        print(f"[WARN] Could not list Gemini models: {exc}")
+    return "gemini-2.5-flash"
+
+
 def call_gemini(api_key: str, model: str, user_prompt: str) -> list[dict]:
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
     payload = {
@@ -141,8 +165,12 @@ def call_gemini(api_key: str, model: str, user_prompt: str) -> list[dict]:
         text = re.sub(r"^```json\s*|\s*```$", "", text.strip())
         parsed = json.loads(text)
         return parsed if isinstance(parsed, list) else []
+    except urllib.error.HTTPError as exc:
+        body = exc.read().decode("utf-8", errors="ignore")[:300]
+        print(f"[WARN] Gemini HTTP {exc.code} ({model}): {body}")
+        return []
     except Exception as exc:
-        print(f"[WARN] Gemini call failed: {exc}")
+        print(f"[WARN] Gemini call failed ({model}): {exc}")
         return []
 
 
@@ -180,7 +208,9 @@ def normalize_question(raw: dict, source: dict, today_str: str, seq: int) -> dic
 def main() -> int:
     yt_key = os.environ.get("YOUTUBE_API_KEY", "").strip()
     gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
-    gemini_model = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash").strip()
+    gemini_model = resolve_gemini_model(gemini_key, os.environ.get("GEMINI_MODEL", "").strip()) if gemini_key else ""
+    if gemini_model:
+        print(f"[INFO] Using Gemini model: {gemini_model}")
 
     if not gemini_key:
         print("[INFO] GEMINI_API_KEY not set. Skipping update.")
