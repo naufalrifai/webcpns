@@ -120,6 +120,24 @@ def search_youtube_videos(api_key: str, max_per_query: int = 8) -> list[dict]:
                     "url": f"https://www.youtube.com/watch?v={vid}",
                 }
             )
+
+    # search.list memotong deskripsi ~160 karakter; ambil deskripsi penuh lewat videos.list
+    if videos:
+        ids_param = ",".join(v["video_id"] for v in videos[:50])
+        try:
+            full_res = http_get_json(
+                f"https://www.googleapis.com/youtube/v3/videos?part=snippet&id={ids_param}&key={api_key}"
+            )
+            full_desc = {
+                item["id"]: item.get("snippet", {}).get("description", "")
+                for item in full_res.get("items", [])
+            }
+            for v in videos:
+                if v["video_id"] in full_desc:
+                    v["description"] = full_desc[v["video_id"]]
+        except urllib.error.URLError:
+            pass
+
     return videos
 
 
@@ -265,9 +283,16 @@ def main() -> int:
                 continue
             transcript = fetch_transcript(vid["video_id"])
             desc = (vid["description"] or "").strip()
-            has_desc_questions = len(desc) >= 200 and any(
+            title_low = vid["title"].lower()
+            is_noise_title = any(
+                bad in title_low
+                for bad in ("tidur", "vlog", "curhat", "jadwal", "pendaftaran", "gaji", "tunjangan", "pengumuman", "formasi")
+            )
+            if is_noise_title:
+                continue
+            has_desc_questions = len(desc) >= 120 and any(
                 kw in desc.lower()
-                for kw in ("soal", "pembahasan", "twk", "tiu", "tkp", "a.", "b.", "c.")
+                for kw in ("soal", "pembahasan", "twk", "tiu", "tkp", "silogisme", "deret", "matriks", "induktif", "tryout")
             )
             if not transcript and not has_desc_questions:
                 continue
@@ -275,8 +300,8 @@ def main() -> int:
             prompt = (
                 f"Judul: {vid['title']}\n"
                 f"Channel: {vid['channel']}\n"
-                f"Deskripsi: {desc[:1500]}\n"
-                f"Transkrip: {transcript or '(tidak tersedia; ekstrak hanya jika deskripsi di atas benar-benar berisi soal SKD)'}"
+                f"Deskripsi: {desc[:3000]}\n"
+                f"Transkrip: {transcript or '(tidak tersedia; ekstrak hanya jika deskripsi di atas benar-benar berisi soal/materi SKD)'}"
             )
             extracted = call_gemini(gemini_key, gemini_models, prompt)
             time.sleep(2)
