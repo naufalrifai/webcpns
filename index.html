@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CPNS 2026 CAT — Bank Soal Otomatis Harian</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <div class="brand-badge">2026</div>
+        <div>
+          <h1>CPNS CAT 2026</h1>
+          <p class="subtitle">Kisi-Kisi KepmenPANRB No. 674/2026 • Auto-Update Harian</p>
+        </div>
+      </div>
+      <div class="topbar-meta">
+        <span id="last-updated" class="pill pill-info">Memuat data...</span>
+        <span id="total-bank" class="pill pill-neutral">0 Soal</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Dashboard / Mode Selector -->
+    <section id="home-view" class="view active">
+      <div class="hero-card">
+        <div class="hero-text">
+          <span class="tag-2026">Update Kisi-Kisi SKD 2026</span>
+          <h2>Latihan CAT CPNS Otomatis dari Soal Terbaru</h2>
+          <p>
+            Materi disesuaikan dengan perubahan terbaru 2026: <strong>Empat Konsensus Kebangsaan</strong>,
+            <strong>Bahasa Indonesia</strong>, <strong>Penalaran Induktif</strong>,
+            <strong>Penalaran Matriks</strong>, <strong>Perbandingan 2–3 Data</strong>, serta
+            <strong>Adaptasi TIK</strong>.
+          </p>
+          <div class="hero-actions">
+            <button id="btn-start-daily" class="btn btn-primary">Mulai Soal Terbaru Hari Ini</button>
+            <button id="btn-start-tryout" class="btn btn-secondary">Mode Simulasi CAT (Timer)</button>
+          </div>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-box">
+            <span class="stat-label">TWK</span>
+            <strong id="count-twk">0</strong>
+            <small>Target CAT: 30</small>
+          </div>
+          <div class="stat-box">
+            <span class="stat-label">TIU</span>
+            <strong id="count-tiu">0</strong>
+            <small>Target CAT: 35</small>
+          </div>
+          <div class="stat-box">
+            <span class="stat-label">TKP</span>
+            <strong id="count-tkp">0</strong>
+            <small>Target CAT: 45</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- Filter & Browse -->
+      <div class="panel">
+        <div class="panel-header">
+          <h3>Filter & Pilih Latihan</h3>
+          <div class="filters">
+            <select id="filter-category" aria-label="Filter Kategori">
+              <option value="ALL">Semua Subtes (TWK, TIU, TKP)</option>
+              <option value="TWK">TWK — Wawasan Kebangsaan</option>
+              <option value="TIU">TIU — Intelegensia Umum</option>
+              <option value="TKP">TKP — Karakteristik Pribadi</option>
+            </select>
+            <select id="filter-topic" aria-label="Filter Topik 2026">
+              <option value="ALL">Semua Topik</option>
+            </select>
+            <label class="checkbox-inline">
+              <input type="checkbox" id="filter-new-2026" />
+              <span>Hanya Materi Baru 2026</span>
+            </label>
+          </div>
+        </div>
+        <div class="panel-actions">
+          <button id="btn-start-filtered" class="btn btn-primary">Kerjakan Sesuai Filter (<span id="filtered-count">0</span> Soal)</button>
+        </div>
+      </div>
+
+      <!-- Recent Auto-Fetched Sources -->
+      <div class="panel">
+        <div class="panel-header">
+          <h3>Sumber Otomatis Terbaru (YouTube)</h3>
+          <span class="muted">Diperbarui otomatis setiap hari oleh GitHub Actions</span>
+        </div>
+        <div id="sources-list" class="sources-grid">
+          <p class="muted">Memuat daftar sumber...</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quiz / CAT View -->
+    <section id="quiz-view" class="view">
+      <div class="quiz-header">
+        <div class="quiz-info">
+          <span id="quiz-mode-badge" class="pill pill-info">Latihan</span>
+          <span id="quiz-progress">Soal 1 / 10</span>
+        </div>
+        <div class="quiz-controls">
+          <div id="timer-box" class="timer-box">⏱️ <span id="timer-display">00:00</span></div>
+          <button id="btn-finish-quiz" class="btn btn-danger-outline">Selesai & Nilai</button>
+        </div>
+      </div>
+
+      <div class="quiz-layout">
+        <div class="question-card">
+          <div class="question-meta">
+            <span id="q-category" class="badge-cat">TWK</span>
+            <span id="q-topic" class="badge-topic">Empat Konsensus Kebangsaan</span>
+            <span id="q-new-badge" class="badge-new" hidden>Baru 2026</span>
+          </div>
+          <div id="q-text" class="question-text"></div>
+          <div id="q-visual" class="question-visual" hidden></div>
+          <div id="q-options" class="options-list"></div>
+
+          <div id="q-explanation-box" class="explanation-box" hidden>
+            <div class="explanation-title">Pembahasan</div>
+            <p id="q-explanation"></p>
+            <div id="q-source" class="explanation-source"></div>
+          </div>
+
+          <div class="question-nav">
+            <button id="btn-prev" class="btn btn-secondary">← Sebelumnya</button>
+            <button id="btn-check" class="btn btn-outline">Lihat Pembahasan</button>
+            <button id="btn-next" class="btn btn-primary">Selanjutnya →</button>
+          </div>
+        </div>
+
+        <aside class="nav-grid-card">
+          <h4>Navigasi Soal</h4>
+          <div id="question-grid" class="question-grid"></div>
+          <div class="legend">
+            <span><i class="dot answered"></i> Dijawab</span>
+            <span><i class="dot current"></i> Aktif</span>
+            <span><i class="dot"></i> Kosong</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Result View -->
+    <section id="result-view" class="view">
+      <div class="result-card">
+        <h2>Hasil Simulasi CAT CPNS 2026</h2>
+        <div class="score-summary">
+          <div class="score-main">
+            <span class="muted">Total Skor</span>
+            <strong id="res-total-score">0</strong>
+          </div>
+          <div class="score-breakdown">
+            <div class="sub-score">
+              <span>TWK</span>
+              <strong id="res-twk">0</strong>
+              <small>PG: 65</small>
+            </div>
+            <div class="sub-score">
+              <span>TIU</span>
+              <strong id="res-tiu">0</strong>
+              <small>PG: 80</small>
+            </div>
+            <div class="sub-score">
+              <span>TKP</span>
+              <strong id="res-tkp">0</strong>
+              <small>PG: 166</small>
+            </div>
+          </div>
+        </div>
+        <div class="result-actions">
+          <button id="btn-review-answers" class="btn btn-primary">Review Pembahasan</button>
+          <button id="btn-back-home" class="btn btn-secondary">Kembali ke Beranda</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>CPNS CAT 2026 • Proyek Open-Source Gratis • Update Soal Otomatis via YouTube &amp; GitHub Actions</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
