@@ -1,6 +1,61 @@
 {
-  "updated_at": "2026-11-30T11:15:00+07:00",
-  "sources": [],
+  "updated_at": "2026-11-30T12:53:55+07:00",
+  "sources": [
+    {
+      "title": "Nilai SKD 400 Tapi Gugur? Ambang Batas TWK 65, TIU 80, TKP 166 Harus Lolos Semua #shorts",
+      "channel": "Warung Digital Teknologi",
+      "url": "https://www.youtube.com/watch?v=PfeB0ibD1dk",
+      "published_at": "2026-11-30T05:20:56Z"
+    },
+    {
+      "title": "Soal TIU Terbaru Tabel Urutan, Berapa Nilai x? | SKD CPNS 2026 #shorts",
+      "channel": "Marsyaal Project",
+      "url": "https://www.youtube.com/watch?v=U2wqoCNqtfU",
+      "published_at": "2026-11-30T05:00:14Z"
+    },
+    {
+      "title": "Latihan Soal TWK SKD CPNS 2026: Empat Konsensus: UUD 1945 + Trik Cepat dan Pembahasan",
+      "channel": "Ruang Belajar",
+      "url": "https://www.youtube.com/watch?v=nV84Aa0KxRY",
+      "published_at": "2026-11-30T04:00:01Z"
+    },
+    {
+      "title": "Penalaran induktif: materi baru TIU SKD CPNS 2026 + contoh soalnya #cpns2026",
+      "channel": "Edi CPNS",
+      "url": "https://www.youtube.com/watch?v=egr0cVtYod4",
+      "published_at": "2026-11-28T23:00:05Z"
+    },
+    {
+      "title": "Soal CPNS 2026 Sesuai Kisi-Kisi Terbaru: 21 Materi Resmi, 30 Soal A–E Dibahas dari Nol",
+      "channel": "Papan Soal",
+      "url": "https://www.youtube.com/watch?v=tzYqPZABW8c",
+      "published_at": "2026-11-28T23:00:10Z"
+    },
+    {
+      "title": "SOAL TIU CPNS &amp; KEDINASAN 2026/2027 | PENALARAN INDUKTIF",
+      "channel": "Aguss _arta",
+      "url": "https://www.youtube.com/watch?v=pbdbhgEeOKU",
+      "published_at": "2026-11-28T10:33:06Z"
+    },
+    {
+      "title": "Pengenalan TIU CPNS 2026: Aturan Nilai, 10 Tipe Soal &amp; Strategi",
+      "channel": "Bekal Ujian | Materi & Tryout CPNS ASN",
+      "url": "https://www.youtube.com/watch?v=9bdERXqfZ5U",
+      "published_at": "2026-11-28T05:19:09Z"
+    },
+    {
+      "title": "KISI-KISI CPNS 2026 BERUBAH! 33 Soal SKD Dibahas dari NOL (TIU, TWK, TKP + Pilihan A–E)",
+      "channel": "Papan Soal",
+      "url": "https://www.youtube.com/watch?v=r1ev0rqgglU",
+      "published_at": "2026-11-27T23:29:34Z"
+    },
+    {
+      "title": "Kisi-kisi SKD CPNS 2026 berubah! 📢",
+      "channel": "Teman Ujian",
+      "url": "https://www.youtube.com/watch?v=JL0jA-Cu2tY",
+      "published_at": "2026-11-27T00:31:46Z"
+    }
+  ],
   "questions": [
     {
       "id": "twk-2026-001",
@@ -2412,6 +2467,480 @@
       "explanation": "Subtes Anti-Radikalisme: Tegas namun santun menolak paham radikal/intoleran dan menjaga keutuhan NKRI serta Pancasila.",
       "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
       "source_url": ""
+    },
+    {
+      "id": "tiu-20261130-111",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Seorang peserta CPNS memperoleh nilai TWK 75, TIU 110, dan TKP 175.\nJika P adalah nilai total SKD peserta tersebut, dan Q adalah nilai minimal kumulatif SKD berdasarkan ambang batas resmi (TWK 65, TIU 80, TKP 166), manakah hubungan yang tepat antara P dan Q?",
+      "options": {
+        "A": "P > Q",
+        "B": "P < Q",
+        "C": "P = Q",
+        "D": "P = 2Q",
+        "E": "Hubungan P dan Q tidak dapat ditentukan"
+      },
+      "answer": "A",
+      "explanation": "Nilai total peserta (P) = 75 + 110 + 175 = 360.\nNilai minimal kumulatif passing grade (Q) = 65 + 80 + 166 = 311.\nDengan demikian, P (360) > Q (311).",
+      "source_title": "Nilai SKD 400 Tapi Gugur? Ambang Batas TWK 65, TIU 80, TKP 166 Harus Lolos Semua #shorts",
+      "source_url": "https://www.youtube.com/watch?v=PfeB0ibD1dk"
+    },
+    {
+      "id": "tiu-20261130-112",
+      "category": "TIU",
+      "topic": "Analitis",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Syarat kelulusan Ambang Batas SKD CPNS adalah TWK minimal 65, TIU minimal 80, dan TKP minimal 166. Berikut data nilai lima peserta:\n- Andi: TWK 70, TIU 85, TKP 165\n- Budi: TWK 65, TIU 80, TKP 170\n- Cici: TWK 80, TIU 75, TKP 180\n- Dedi: TWK 60, TIU 130, TKP 175\n- Eka: TWK 90, TIU 85, TKP 160\n\nSiapakah peserta yang dinyatakan memenuhi ambang batas SKD?",
+      "options": {
+        "A": "Andi",
+        "B": "Budi",
+        "C": "Cici",
+        "D": "Dedi",
+        "E": "Eka"
+      },
+      "answer": "B",
+      "explanation": "Syarat lulus: TWK >= 65, TIU >= 80, TKP >= 166.\n- Andi: TKP 165 (gagal, kurang dari 166)\n- Budi: TWK 65, TIU 80, TKP 170 (semua memenuhi batas minimal)\n- Cici: TIU 75 (gagal, kurang dari 80)\n- Dedi: TWK 60 (gagal, kurang dari 65)\n- Eka: TKP 160 (gagal, kurang dari 166)\nMaka hanya Budi yang memenuhi ambang batas.",
+      "source_title": "Nilai SKD 400 Tapi Gugur? Ambang Batas TWK 65, TIU 80, TKP 166 Harus Lolos Semua #shorts",
+      "source_url": "https://www.youtube.com/watch?v=PfeB0ibD1dk"
+    },
+    {
+      "id": "tiu-20261130-113",
+      "category": "TIU",
+      "topic": "Penalaran Matriks",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Perhatikan tabel matriks angka berikut dan tentukan nilai x yang tepat berdasarkan pola baris dan kolom yang ada!",
+      "options": {
+        "A": "15",
+        "B": "16",
+        "C": "17",
+        "D": "18",
+        "E": "19"
+      },
+      "answer": "C",
+      "explanation": "Pola pada matriks tersebut adalah: (Kolom 1 × 2) + Kolom 2 = Kolom 3.\n- Baris 1: (3 × 2) + 5 = 6 + 5 = 11\n- Baris 2: (4 × 2) + 6 = 8 + 6 = 14\n- Baris 3: (5 × 2) + 7 = 10 + 7 = 17\nDengan demikian, nilai x adalah 17.",
+      "source_title": "Soal TIU Terbaru Tabel Urutan, Berapa Nilai x? | SKD CPNS 2026 #shorts",
+      "source_url": "https://www.youtube.com/watch?v=U2wqoCNqtfU",
+      "visual": "| 3 | 5 | 11 |\n| 4 | 6 | 14 |\n| 5 | 7 | x  |"
+    },
+    {
+      "id": "tiu-20261130-114",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Berdasarkan data pada tabel di bawah ini, manakah hubungan kuantitatif yang paling tepat antara x dan y?",
+      "options": {
+        "A": "x > y",
+        "B": "x < y",
+        "C": "x = y",
+        "D": "x = 2y",
+        "E": "Hubungan x dan y tidak dapat ditentukan"
+      },
+      "answer": "C",
+      "explanation": "Hitung masing-masing nilai:\n- x = 25% × 480 = (1/4) × 480 = 120\n- y = (1/3) × 360 = 120\nKarena x = 120 dan y = 120, maka hubungan yang tepat adalah x = y.",
+      "source_title": "Soal TIU Terbaru Tabel Urutan, Berapa Nilai x? | SKD CPNS 2026 #shorts",
+      "source_url": "https://www.youtube.com/watch?v=U2wqoCNqtfU",
+      "visual": "| Variabel | Nilai |\n| x | 25% dari 480 |\n| y | 1/3 dari 360 |"
+    },
+    {
+      "id": "twk-20261130-115",
+      "category": "TWK",
+      "topic": "Empat Konsensus Kebangsaan",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "UUD NRI Tahun 1945 telah mengalami empat kali amandemen dari tahun 1999 hingga 2002. Salah satu perubahan penting dalam Amandemen III tahun 2001 adalah pengaturan kewenangan Mahkamah Konstitusi. Manakah di antara pernyataan berikut yang BUKAN merupakan kewenangan Mahkamah Konstitusi sesuai dengan Pasal 24C ayat (1) UUD 1945?",
+      "options": {
+        "A": "Menguji undang-undang terhadap Undang-Undang Dasar Negara Republik Indonesia Tahun 1945",
+        "B": "Memutus sengketa kewenangan lembaga negara yang kewenangannya diberikan oleh Undang-Undang Dasar",
+        "C": "Memutus pembubaran partai politik",
+        "D": "Memutus perselisihan tentang hasil pemilihan umum",
+        "E": "Menguji peraturan perundang-undangan di bawah undang-undang terhadap undang-undang"
+      },
+      "answer": "E",
+      "explanation": "Menguji peraturan perundang-undangan di bawah undang-undang terhadap undang-undang merupakan kewenangan Mahkamah Agung (Pasal 24A ayat (1) UUD 1945), sedangkan empat poin lainnya adalah kewenangan Mahkamah Konstitusi sesuai Pasal 24C ayat (1) UUD 1945.",
+      "source_title": "Latihan Soal TWK SKD CPNS 2026: Empat Konsensus: UUD 1945 + Trik Cepat dan Pembahasan",
+      "source_url": "https://www.youtube.com/watch?v=nV84Aa0KxRY"
+    },
+    {
+      "id": "twk-20261130-116",
+      "category": "TWK",
+      "topic": "Empat Konsensus Kebangsaan",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Pasal 33 ayat (3) UUD NRI Tahun 1945 menegaskan bahwa 'Bumi dan air dan kekayaan alam yang terkandung di dalamnya dikuasai oleh negara dan dipergunakan untuk sebesar-besar kemakmuran rakyat.' Prinsip utama yang terkandung dalam pasal tersebut menjadi landasan pengelolaan perekonomian nasional yang berdasar atas...",
+      "options": {
+        "A": "Demokrasi ekonomi dengan prinsip kebersamaan, efisiensi berkeadilan, dan berwawasan lingkungan",
+        "B": "Sistem ekonomi kapitalis modern yang mengutamakan persaingan bebas",
+        "C": "Monopoli penuh oleh pemerintah atas seluruh sektor kegiatan usaha swasta",
+        "D": "Sistem etatisme di mana semua aset ekonomi dimiliki sepenuhnya oleh individu",
+        "E": "Eksploitasi sumber daya secara maksimal semata-mata untuk target APBN"
+      },
+      "answer": "A",
+      "explanation": "Pasal 33 ayat (3) dan (4) UUD NRI 1945 mengamanatkan pengelolaan kekayaan alam dilakukan atas dasar demokrasi ekonomi dengan prinsip kebersamaan, efisiensi berkeadilan, berkelanjutan, dan berwawasan lingkungan demi sebesar-besar kemakmuran rakyat.",
+      "source_title": "Latihan Soal TWK SKD CPNS 2026: Empat Konsensus: UUD 1945 + Trik Cepat dan Pembahasan",
+      "source_url": "https://www.youtube.com/watch?v=nV84Aa0KxRY"
+    },
+    {
+      "id": "twk-20261130-117",
+      "category": "TWK",
+      "topic": "Empat Konsensus Kebangsaan",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Meskipun UUD NRI Tahun 1945 dapat diubah sesuai prosedur pada Pasal 37, terdapat ketentuan khusus pada Pasal 37 ayat (5) yang menetapkan pembatasan amandemen. Hal yang secara tegas tidak dapat dilakukan perubahan adalah...",
+      "options": {
+        "A": "Sistem pemerintahan presidensial",
+        "B": "Bentuk Negara Kesatuan Republik Indonesia",
+        "C": "Kedudukan MPR sebagai lembaga negara",
+        "D": "Kewenangan Lembaga Kehakiman",
+        "E": "Jumlah Pembukaan UUD NRI Tahun 1945"
+      },
+      "answer": "B",
+      "explanation": "Pasal 37 ayat (5) UUD NRI Tahun 1945 secara eksplisit menyatakan: 'Khusus mengenai bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan.'",
+      "source_title": "Latihan Soal TWK SKD CPNS 2026: Empat Konsensus: UUD 1945 + Trik Cepat dan Pembahasan",
+      "source_url": "https://www.youtube.com/watch?v=nV84Aa0KxRY"
+    },
+    {
+      "id": "tiu-20261130-118",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Berdasarkan hasil pemantauan di beberapa unit kerja instansi X, ditemukan data sebagai berikut:\n- Unit A mengalami kenaikan produktivitas sebesar 15% setelah mengadopsi sistem pelaporan digital.\n- Unit B mengalami kenaikan produktivitas sebesar 20% setelah mengadopsi sistem pelaporan digital.\n- Unit C mengalami kenaikan produktivitas sebesar 18% setelah mengadopsi sistem pelaporan digital.\n\nKesimpulan induktif yang paling tepat berdasarkan pengamatan di atas adalah...",
+      "options": {
+        "A": "Seluruh unit di instansi X wajib menerapkan sistem pelaporan digital.",
+        "B": "Penerapan sistem pelaporan digital cenderung dapat meningkatkan produktivitas unit kerja.",
+        "C": "Sistem pelaporan digital merupakan satu-satunya faktor penentu produktivitas kerja.",
+        "D": "Unit B adalah unit dengan kinerja terbaik di antara seluruh unit kerja instansi X.",
+        "E": "Sistem pelaporan konvensional pasti membuat produktivitas unit kerja menurun drastis."
+      },
+      "answer": "B",
+      "explanation": "Penalaran induktif adalah proses penarikan kesimpulan umum (berupa kecenderungan atau probabilitas) dari beberapa kasus/pengamatan khusus. Berdasarkan data pengamatan pada Unit A, B, dan C yang semuanya mengalami peningkatan produktivitas setelah mengadopsi sistem pelaporan digital, kesimpulan induktif yang paling rasional dan tidak berlebihan adalah bahwa penerapannya cenderung meningkatkan produktivitas unit kerja.",
+      "source_title": "Penalaran induktif: materi baru TIU SKD CPNS 2026 + contoh soalnya #cpns2026",
+      "source_url": "https://www.youtube.com/watch?v=egr0cVtYod4"
+    },
+    {
+      "id": "tiu-20261130-119",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Berdasarkan pemantauan selama 5 tahun terakhir, setiap kali terjadi lonjakan curah hujan melebihi 300 mm per bulan di daerah penghasil bahan pokok X, harga cabai di pasar induk selalu mengalami kenaikan. Bulan ini, BMKG memprediksi curah hujan di daerah X akan mencapai 350 mm per bulan. Kesimpulan yang paling logis berdasarkan penalaran induktif adalah...",
+      "options": {
+        "A": "Harga cabai di pasar induk dipastikan berlipat ganda bulan ini.",
+        "B": "Kemungkinan besar harga cabai di pasar induk akan mengalami kenaikan bulan ini.",
+        "C": "Pemerintah pasti gagal mengendalikan inflasi harga cabai bulan ini.",
+        "D": "Curah hujan tinggi merupakan penyebab tunggal kenaikan harga cabai.",
+        "E": "Pasar induk tidak akan pasokan cabai sama sekali bulan ini."
+      },
+      "answer": "B",
+      "explanation": "Penalaran induktif berdasar pada pola hubungan sebab-akibat atau korelasi historis untuk memprediksi peristiwa yang akan datang. Karena secara historis curah hujan tinggi selalu diikuti kenaikan harga cabai, maka ketika prediksi curah hujan tinggi kembali terjadi, kesimpulan induktif yang paling tepat adalah bahwa 'kemungkinan besar harga cabai akan mengalami kenaikan'.",
+      "source_title": "Penalaran induktif: materi baru TIU SKD CPNS 2026 + contoh soalnya #cpns2026",
+      "source_url": "https://www.youtube.com/watch?v=egr0cVtYod4"
+    },
+    {
+      "id": "tiu-20261130-120",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Berdasarkan pengamatan terhadap beberapa instansi pemerintah, pegawai yang konsisten mengikuti pelatihan mandiri berbasis TIK menunjukkan tingkat penyelesaian tugas 25% lebih cepat dibanding yang tidak mengikuti. Sementara itu, pegawai di instansi yang belum menerapkan TIK cenderung memerlukan waktu lebih lama dalam pengolahan data. Kesimpulan induktif yang paling tepat dari pengamatan tersebut adalah...",
+      "options": {
+        "A": "Semua pegawai pemerintah wajib mengikuti pelatihan TIK agar tidak diberhentikan.",
+        "B": "Pemanfaatan TIK dan pelatihan mandiri berpotensi meningkatkan efisiensi penyelesaian tugas layanan publik.",
+        "C": "Pengolahan data secara manual pasti menghasilkan kesalahan kerja yang fatal.",
+        "D": "Pegawai yang tidak mengikuti pelatihan TIK dipastikan memiliki kinerja buruk.",
+        "E": "Waktu penyelesaian tugas hanya ditentukan oleh kemampuan TIK pegawai."
+      },
+      "answer": "B",
+      "explanation": "Penalaran induktif mengambil kesimpulan umum berbasis probabilitas dari fakta-fakta khusus. Opsi B merupakan generalisasi yang paling tepat dan tidak berlebihan (menggunakan kata 'berpotensi'), sedangkan opsi A, C, D, dan E terlalu mutlak (over-generalization).",
+      "source_title": "Soal CPNS 2026 Sesuai Kisi-Kisi Terbaru: 21 Materi Resmi, 30 Soal A–E Dibahas dari Nol",
+      "source_url": "https://www.youtube.com/watch?v=tzYqPZABW8c"
+    },
+    {
+      "id": "tiu-20261130-121",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Diketahui tiga data kuantitatif sebagai berikut:\nData P = 1/2 - 1/6\nData Q = 1/3 - 1/12\nData R = 1/4\nManakah hubungan kuantitatif yang benar di antara ketiga data tersebut?",
+      "options": {
+        "A": "P > Q = R",
+        "B": "P = Q > R",
+        "C": "P < Q < R",
+        "D": "P = Q = R",
+        "E": "Hubungan antara P, Q, dan R tidak dapat ditentukan"
+      },
+      "answer": "A",
+      "explanation": "P = 1/2 - 1/6 = 3/6 - 1/6 = 2/6 = 1/3 (sekitar 0,333).\nQ = 1/3 - 1/12 = 4/12 - 1/12 = 3/12 = 1/4 (0,25).\nR = 1/4 (0,25).\nJadi, nilai P (0,333) lebih besar dari Q (0,25) dan Q sama dengan R (0,25), sehingga P > Q = R.",
+      "source_title": "Soal CPNS 2026 Sesuai Kisi-Kisi Terbaru: 21 Materi Resmi, 30 Soal A–E Dibahas dari Nol",
+      "source_url": "https://www.youtube.com/watch?v=tzYqPZABW8c"
+    },
+    {
+      "id": "tkp-20261130-122",
+      "category": "TKP",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Instansi Anda baru saja mengimplementasikan sistem kecerdasan buatan (AI) berbasis cloud untuk mengotomatisasi penyusunan laporan analisis data publik. Namun, sebagian besar rekan kerja di unit Anda merasa cemas peran mereka akan tergantikan dan enggan mempelajari platform baru tersebut. Sikap Anda adalah...",
+      "options": {
+        "A": "Mengikuti kekhawatiran rekan kerja dan meminta pimpinan membatalkan penggunaan sistem AI demi keamanan kerja bersama.",
+        "B": "Mempelajari platform AI tersebut secara mandiri terlebih dahulu, lalu proaktif mengedukasi dan mengajak rekan kerja memahami manfaat AI sebagai alat penunjang kerja.",
+        "C": "Fokus menguasai sistem tersebut sendiri agar memiliki nilai tambah dan terlihat lebih unggul dibanding rekan kerja lain.",
+        "D": "Mengusulkan pelatihan resmi kepada manajemen sembari tetap membiarkan rekan kerja menggunakan cara lama agar target harian tercapai.",
+        "E": "Menyampaikan kritik kepada tim IT instansi bahwa teknologi baru tersebut menciptakan suasana kerja yang tidak kondusif."
+      },
+      "answer": "B",
+      "explanation": "Opsi B memiliki skor tertinggi (5) karena menunjukkan indikator Adaptasi TIK yang kuat: cepat menyesuaikan diri secara mandiri terhadap teknologi baru sekaligus memiliki kepemimpinan positif untuk mengajak tim beradaptasi demi efisiensi instansi.",
+      "source_title": "Soal CPNS 2026 Sesuai Kisi-Kisi Terbaru: 21 Materi Resmi, 30 Soal A–E Dibahas dari Nol",
+      "source_url": "https://www.youtube.com/watch?v=tzYqPZABW8c",
+      "tkp_scores": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 4,
+        "E": 2
+      }
+    },
+    {
+      "id": "tiu-20261130-123",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Di suatu instansi pemerintah, dilakukan pemantauan terhadap efektivitas penerapan sistem kerja baru pada beberapa divisi:\n- Divisi Keuangan menerapkan sistem kerja terdigitalisasi penuh dan mengalami penurunan tingkat kesalahan input data hingga 40%.\n- Divisi SDM menerapkan sistem pengelolaan absensi berbasis aplikasi pintar dan mencatatkan kenaikan kepatuhan jam kerja sebesar 35%.\n- Divisi Logistik memanfaatkan inventarisasi otomatis berbasis kode QR dan berhasil memangkas waktu pencarian barang hingga 50%.\n\nBerdasarkan pengamatan pada divisi-divisi tersebut, kesimpulan induktif yang paling tepat dan dapat dipertanggungjawabkan adalah...",
+      "options": {
+        "A": "Seluruh instansi pemerintah wajib menggunakan kode QR untuk meningkatkan efisiensi kerja.",
+        "B": "Penerapan sistem kerja berbasis digital cenderung meningkatkan efektivitas operasional divisi.",
+        "C": "Divisi Logistik merupakan divisi dengan tingkat kinerja paling unggul dibandingkan divisi lainnya.",
+        "D": "Kesalahan input data pada instansi hanya dapat ditekan melalui digitalisasi keuangan.",
+        "E": "Tingkat kepatuhan jam kerja selalu berkorelasi positif dengan sistem inventarisasi barang."
+      },
+      "answer": "B",
+      "explanation": "Penalaran induktif menarik kesimpulan umum dari serangkaian kasus spesifik. Ketiga divisi (Keuangan, SDM, Logistik) menerapkan digitalisasi/otomatisasi sistem kerja dan ketiganya mengalami peningkatan efektivitas (penurunan kesalahan, peningkatan kepatuhan, pemangkasan waktu). Maka generalisasi yang paling tepat dan terukur adalah bahwa penerapan sistem kerja berbasis digital cenderung meningkatkan efektivitas operasional divisi.",
+      "source_title": "SOAL TIU CPNS &amp; KEDINASAN 2026/2027 | PENALARAN INDUKTIF",
+      "source_url": "https://www.youtube.com/watch?v=pbdbhgEeOKU"
+    },
+    {
+      "id": "tiu-20261130-124",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Perhatikan data pengamatan program pelatihan pelayanan publik bagi aparatur di lima kantor kecamatan berikut:\n- Kecamatan A: Aparatur mengikuti pelatihan komunikasi publik berkala; indeks kepuasan masyarakat mencapai 88%.\n- Kecamatan B: Aparatur mengikuti pelatihan hospitality dan komunikasi; indeks kepuasan masyarakat mencapai 91%.\n- Kecamatan C: Aparatur belum diikutsertakan dalam pelatihan; indeks kepuasan masyarakat berada pada angka 65%.\n- Kecamatan D: Aparatur rutin mengikuti pelatihan penanganan komplain; indeks kepuasan masyarakat mencapai 86%.\n- Kecamatan E: Aparatur tidak pernah mendapatkan pelatihan pelayanan; indeks kepuasan masyarakat berada pada angka 68%.\n\nGeneralisasi induktif yang paling valid berdasarkan data tersebut adalah...",
+      "options": {
+        "A": "Kecamatan yang tidak mengadakan pelatihan pelayanan publik pasti memiliki aparatur yang berkinerja buruk di semua bidang.",
+        "B": "Pelatihan pelayanan publik bagi aparatur berkorelasi positif dengan tingginya indeks kepuasan masyarakat terhadap layanan kecamatan.",
+        "C": "Pelatihan hospitality merupakan satu-satunya faktor yang menentukan tingginya indeks kepuasan masyarakat.",
+        "D": "Seluruh aparatur di Kecamatan B memiliki kompetensi teknis yang lebih tinggi daripada aparatur di kecamatan lainnya.",
+        "E": "Indeks kepuasan masyarakat tidak dipengaruhi oleh aspek sarana prasarana melainkan hanya oleh pelatihan aparatur."
+      },
+      "answer": "B",
+      "explanation": "Dari sampel data yang diamati, kecamatan yang memberikan pelatihan kepada aparaturnya (A, B, D) secara konsisten memiliki indeks kepuasan masyarakat tinggi (86%-91%), sedangkan kecamatan tanpa pelatihan (C, E) memiliki indeks kepuasan rendah (65%-68%). Generalisasi induktif yang tepat adalah terdapat korelasi positif antara keikutsertaan aparatur dalam pelatihan pelayanan publik dengan tingginya indeks kepuasan masyarakat.",
+      "source_title": "SOAL TIU CPNS &amp; KEDINASAN 2026/2027 | PENALARAN INDUKTIF",
+      "source_url": "https://www.youtube.com/watch?v=pbdbhgEeOKU"
+    },
+    {
+      "id": "tiu-20261130-125",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Hasil uji coba pembibitan varietas padi unggul lokal di empat lahan uji dengan karakteristik tanah berbeda menunjukkan hasil sebagai berikut:\n- Pada lahan gambut dengan keasaman tinggi, varietas X mampu tumbuh hingga masa panen dengan produktivitas 6 ton/ha.\n- Pada lahan kering berpasir dengan curah hujan rendah, varietas X menghasilkan produktivitas 5,8 ton/ha.\n- Pada lahan sawah irigasi teknis, varietas X menghasilkan produktivitas 7,5 ton/ha.\n- Pada lahan rawa pasang surut, varietas X tetap berbuah baik dengan produktivitas 6,2 ton/ha.\n\nKesimpulan induktif yang paling logis dari hasil uji coba di atas adalah...",
+      "options": {
+        "A": "Varietas X hanya dapat berproduksi optimal jika ditanam di lahan sawah irigasi teknis.",
+        "B": "Varietas X memiliki daya adaptasi lingkungan yang baik terhadap berbagai jenis kondisi lahan.",
+        "C": "Semua varietas padi unggul lokal dapat tumbuh dengan produktivitas di atas 5 ton/ha pada lahan ekstrem.",
+        "D": "Karakteristik tanah sama sekali tidak memengaruhi hasil panen varietas X.",
+        "E": "Lahan gambut dan rawa pasang surut lebih cocok untuk varietas X dibanding lahan sawah biasa."
+      },
+      "answer": "B",
+      "explanation": "Penalaran induktif bertumpu pada pengamatan kasus khusus (tumbuh baik di lahan gambut, lahan kering, sawah irigasi, dan rawa pasang surut) untuk menyimpulkan sifat umum. Fakta bahwa varietas X tetap mampu berproduksi dengan baik pada keempat tipe lahan yang sangat berbeda mengindikasikan bahwa varietas tersebut memiliki daya adaptasi lingkungan yang baik terhadap berbagai kondisi lahan.",
+      "source_title": "SOAL TIU CPNS &amp; KEDINASAN 2026/2027 | PENALARAN INDUKTIF",
+      "source_url": "https://www.youtube.com/watch?v=pbdbhgEeOKU"
+    },
+    {
+      "id": "tiu-20261130-126",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Perhatikan hasil pengamatan pada beberapa instansi berikut:\n- Instansi A menerapkan sistem kerja fleksibel (flexi-work) dan mengalami peningkatan produktivitas pegawai sebesar 15%.\n- Instansi B menerapkan sistem kerja fleksibel dan mengalami peningkatan produktivitas pegawai sebesar 18%.\n- Instansi C menerapkan sistem kerja fleksibel dan mengalami peningkatan produktivitas pegawai sebesar 12%.\n\nBerdasarkan pola pengamatan induktif di atas, kesimpulan yang paling tepat adalah...",
+      "options": {
+        "A": "Sistem kerja fleksibel secara umum berpotensi meningkatkan produktivitas pegawai instansi pemerintah.",
+        "B": "Semua instansi pemerintah wajib menerapkan sistem kerja fleksibel agar pegawai tidak malas.",
+        "C": "Peningkatan produktivitas pegawai hanya disebabkan oleh penerapan sistem kerja fleksibel.",
+        "D": "Instansi D yang tidak menerapkan sistem kerja fleksibel dipastikan mengalami penurunan produktivitas.",
+        "E": "Sistem kerja fleksibel adalah satu-satunya metode paling efektif untuk meningkatkan kinerja ASN."
+      },
+      "answer": "A",
+      "explanation": "Penalaran induktif bertolak dari premis-premis khusus (kasus di Instansi A, B, dan C) untuk menarik kesimpulan umum yang bersifat probabilistik/potensial tanpa membuat kecekatan generalisasi berlebihan (overgeneralization). Pilihan A paling tepat dan logis.",
+      "source_title": "Pengenalan TIU CPNS 2026: Aturan Nilai, 10 Tipe Soal &amp; Strategi",
+      "source_url": "https://www.youtube.com/watch?v=9bdERXqfZ5U"
+    },
+    {
+      "id": "tiu-20261130-127",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Diketahui tiga buah nilai kuantitatif sebagai berikut:\nP = 2^4 x 3^2\nQ = 3^3 x 5\nR = 4^2 x 9\n\nManakah hubungan perbandingan yang benar antara nilai P, Q, dan R?",
+      "options": {
+        "A": "P < Q < R",
+        "B": "P = R > Q",
+        "C": "Q < P < R",
+        "D": "P = Q > R",
+        "E": "P > Q > R"
+      },
+      "answer": "B",
+      "explanation": "Hitung nilai masing-masing variabel:\n- P = 16 x 9 = 144\n- Q = 27 x 5 = 135\n- R = 16 x 9 = 144\n\nPerbandingan ketiga data: P (144) = R (144) dan Q (135) < P/R. Sehingga hubungan yang benar adalah P = R > Q.",
+      "source_title": "Pengenalan TIU CPNS 2026: Aturan Nilai, 10 Tipe Soal &amp; Strategi",
+      "source_url": "https://www.youtube.com/watch?v=9bdERXqfZ5U"
+    },
+    {
+      "id": "tiu-20261130-128",
+      "category": "TIU",
+      "topic": "Penalaran Matriks",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Perhatikan matriks angka berikut ini. Nilai yang tepat untuk menggantikan tanda tanya (?) adalah...",
+      "options": {
+        "A": "48",
+        "B": "50",
+        "C": "52",
+        "D": "54",
+        "E": "60"
+      },
+      "answer": "C",
+      "explanation": "Pola operasi pada setiap baris matriks adalah jumlah kuadrat dari angka pada kolom pertama dan kolom kedua: (Kolom 1)^2 + (Kolom 2)^2 = Kolom 3.\n- Baris 1: 4^2 + 3^2 = 16 + 9 = 25\n- Baris 2: 5^2 + 2^2 = 25 + 4 = 29\n- Baris 3: 6^2 + 4^2 = 36 + 16 = 52.\n\nJadi, nilai yang menggantikan tanda tanya (?) adalah 52.",
+      "source_title": "Pengenalan TIU CPNS 2026: Aturan Nilai, 10 Tipe Soal &amp; Strategi",
+      "source_url": "https://www.youtube.com/watch?v=9bdERXqfZ5U",
+      "visual": "| 4 | 3 | 25 |\n| 5 | 2 | 29 |\n| 6 | 4 | ?  |"
+    },
+    {
+      "id": "tiu-20261130-129",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Diketahui tiga nilai berikut:\nP = 1/4 dari 80\nQ = 15% dari 120\nR = 0,25 x 72\n\nManakah hubungan perbandingan yang benar antara nilai P, Q, dan R?",
+      "options": {
+        "A": "P > Q > R",
+        "B": "P < Q = R",
+        "C": "P > Q = R",
+        "D": "P = Q < R",
+        "E": "P < Q < R"
+      },
+      "answer": "C",
+      "explanation": "P = 1/4 x 80 = 20.\nQ = 15/100 x 120 = 18.\nR = 0,25 x 72 = 18.\nDengan demikian, nilai P (20) lebih besar dari Q (18) dan R (18), sedangkan Q sama dengan R. Urutan perbandingan yang tepat adalah P > Q = R.",
+      "source_title": "KISI-KISI CPNS 2026 BERUBAH! 33 Soal SKD Dibahas dari NOL (TIU, TWK, TKP + Pilihan A–E)",
+      "source_url": "https://www.youtube.com/watch?v=r1ev0rqgglU"
+    },
+    {
+      "id": "twk-20261130-130",
+      "category": "TWK",
+      "topic": "Bela Negara",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Sikap seorang Aparatur Sipil Negara (ASN) yang secara konsisten mengutamakan produk dalam negeri dan mendukung UMKM lokal dalam setiap pengadaan barang dan jasa pemerintah merupakan wujud nyata dari nilai dasar bela negara, yaitu...",
+      "options": {
+        "A": "Cinta tanah air",
+        "B": "Sadar berbangsa dan bernegara",
+        "C": "Setia pada Pancasila sebagai ideologi negara",
+        "D": "Rela berkorban untuk bangsa dan negara",
+        "E": "Kemampuan awal bela negara"
+      },
+      "answer": "A",
+      "explanation": "Menggunakan dan mengutamakan produk dalam negeri serta mendukung perekonomian nasional (UMKM) merupakan bentuk penerapan indikator nilai dasar Bela Negara 'Cinta Tanah Air'.",
+      "source_title": "KISI-KISI CPNS 2026 BERUBAH! 33 Soal SKD Dibahas dari NOL (TIU, TWK, TKP + Pilihan A–E)",
+      "source_url": "https://www.youtube.com/watch?v=r1ev0rqgglU"
+    },
+    {
+      "id": "tkp-20261130-131",
+      "category": "TKP",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Instansi tempat Anda bekerja mulai menerapkan sistem pelayanan publik berbasis kecerdasan buatan (AI) dan otomatisasi dokumen. Sebagian pegawai senior merasa kesulitan dan cemas sistem tersebut akan menggeser peran mereka. Sikap Anda menghadapi situasi ini adalah...",
+      "options": {
+        "A": "Mempelajari sistem AI tersebut secara aktif, memanfaatkannya untuk efisiensi kerja, dan membantu rekan kerja lain agar dapat beradaptasi bersama.",
+        "B": "Mempelajari sistem baru tersebut secara mandiri agar kinerja pribadi meningkat tanpa perlu mencampuri urusan pegawai lain.",
+        "C": "Menunggu diadakannya pelatihan resmi dari instansi sebelum mulai menggunakan sistem AI tersebut.",
+        "D": "Tetap bekerja menggunakan cara manual yang sudah teruji sambil melihat perkembangan penerapan sistem baru.",
+        "E": "Mengusulkan kepada atasan agar sistem baru diterapkan secara terbatas saja agar tidak menimbulkan keresahan pegawai."
+      },
+      "answer": "A",
+      "explanation": "Dalam kisi-kisi TKP Adaptasi TIK 2026, nilai tertinggi (5) diberikan kepada individu yang proaktif menguasai teknologi baru, memanfaatkannya untuk efisiensi kerja, serta memberikan dampak positif dengan membantu kolaborator di lingkungannya.",
+      "source_title": "KISI-KISI CPNS 2026 BERUBAH! 33 Soal SKD Dibahas dari NOL (TIU, TWK, TKP + Pilihan A–E)",
+      "source_url": "https://www.youtube.com/watch?v=r1ev0rqgglU",
+      "tkp_scores": {
+        "A": 5,
+        "B": 4,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      }
+    },
+    {
+      "id": "tiu-20261130-132",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Berdasarkan pengamatan di beberapa instansi pemerintah, ditemukan bahwa pegawai yang rutin mengikuti pelatihan literasi digital memiliki tingkat efisiensi kerja yang lebih tinggi. Pegawai di Dinas Kearsipan baru saja menyelesaikan pelatihan literasi digital selama tiga bulan terakhir. Kesimpulan yang paling tepat secara induktif adalah...",
+      "options": {
+        "A": "Pegawai Dinas Kearsipan dipastikan memiliki tingkat efisiensi kerja paling tinggi di antara seluruh instansi.",
+        "B": "Ada kemungkinkat kuat bahwa pegawai di Dinas Kearsipan akan mengalami peningkatan efisiensi kerja.",
+        "C": "Pelatihan literasi digital merupakan satu-satunya faktor yang mempengaruhi efisiensi kerja pegawai.",
+        "D": "Pegawai yang tidak mengikuti pelatihan literasi digital pasti memiliki efisiensi kerja yang rendah.",
+        "E": "Dinas Kearsipan wajib menghentikan program pelatihan literasi digital karena sudah selesai."
+      },
+      "answer": "B",
+      "explanation": "Penalaran induktif berupaya menarik kesimpulan berupa probabilitas atau kecenderungan umum dari pengamatan fakta khusus. Karena pelatihan literasi digital berasosiasi dengan efisiensi kerja yang tinggi, maka pegawai Dinas Kearsipan yang telah mengikutinya berpeluang kuat mengalami peningkatan efisiensi kerja.",
+      "source_title": "Kisi-kisi SKD CPNS 2026 berubah! 📢",
+      "source_url": "https://www.youtube.com/watch?v=JL0jA-Cu2tY"
+    },
+    {
+      "id": "tiu-20261130-133",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Diketahui tiga buah nilai kuantitatif sebagai berikut:\nData P = 20% dari 150\nData Q = 0,30 dari 100\nData R = 5² + 10\n\nManakah pernyataan yang paling tepat mengenai hubungan ketiga data tersebut?",
+      "options": {
+        "A": "P < Q < R",
+        "B": "Q < P < R",
+        "C": "P = Q < R",
+        "D": "R < P = Q",
+        "E": "P < R < Q"
+      },
+      "answer": "C",
+      "explanation": "Hitung nilai masing-masing variabel:\n- P = 20% x 150 = 30\n- Q = 0,30 x 100 = 30\n- R = 5² + 10 = 25 + 10 = 35\n\nDengan demikian, nilai P sama dengan Q (30 = 30) dan keduanya lebih kecil dari R (35), sehingga hubungan yang benar adalah P = Q < R.",
+      "source_title": "Kisi-kisi SKD CPNS 2026 berubah! 📢",
+      "source_url": "https://www.youtube.com/watch?v=JL0jA-Cu2tY"
+    },
+    {
+      "id": "tiu-20261130-134",
+      "category": "TIU",
+      "topic": "Penalaran Matriks",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Perhatikan pola matriks bilangan berikut ini:\n\n[ 4 |  8 | 16 ]\n[ 5 | 10 | 20 ]\n[ 7 | 14 |  ? ]\n\nBerapakah nilai yang tepat untuk menggantikan tanda tanya (?) dalam matriks tersebut?",
+      "options": {
+        "A": "21",
+        "B": "28",
+        "C": "30",
+        "D": "35",
+        "E": "42"
+      },
+      "answer": "B",
+      "explanation": "Pola horizontal pada setiap baris matriks adalah perkalian 2 secara berurutan:\n- Baris 1: 4 x 2 = 8, lalu 8 x 2 = 16\n- Baris 2: 5 x 2 = 10, lalu 10 x 2 = 20\n- Baris 3: 7 x 2 = 14, maka 14 x 2 = 28.\nSehingga nilai pengganti tanda tanya adalah 28.",
+      "source_title": "Kisi-kisi SKD CPNS 2026 berubah! 📢",
+      "source_url": "https://www.youtube.com/watch?v=JL0jA-Cu2tY",
+      "visual": "[ 4 |  8 | 16 ]\n[ 5 | 10 | 20 ]\n[ 7 | 14 |  ? ]"
     }
   ]
 }
