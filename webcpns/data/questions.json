@@ -1,0 +1,161 @@
+{
+  "updated_at": "2026-11-30T05:00:00+07:00",
+  "sources": [],
+  "questions": [
+    {
+      "id": "twk-2026-001",
+      "category": "TWK",
+      "topic": "Empat Konsensus Kebangsaan",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Dalam rapat musyawarah desa mengenai pembangunan fasilitas umum, terjadi perbedaan pendapat tajam antara dua kelompok warga. Kepala desa mengajak seluruh peserta kembali merujuk pada semangat persatuan dan menghormati hak setiap warga tanpa memaksakan kehendak mayoritas secara sepihak. Sikap kepala desa tersebut mencerminkan pengamalan Empat Konsensus Kebangsaan, khususnya...",
+      "options": {
+        "A": "Prinsip sentralisasi kekuasaan agar keputusan cepat diambil",
+        "B": "Sila keempat Pancasila yang mengutamakan hikmat kebijaksanaan dalam permusyawaratan",
+        "C": "Pasal 18B UUD 1945 tentang otonomi khusus daerah perbatasan",
+        "D": "Asas keseragaman budaya agar tidak muncul perbedaan pendapat",
+        "E": "Hak prerogatif kepala daerah dalam menentukan anggaran desa"
+      },
+      "answer": "B",
+      "explanation": "Mengutamakan musyawarah mufakat, menghormati hak peserta, dan tidak memaksakan kehendak merupakan wujud nyata Sila ke-4 Pancasila dalam bingkai Empat Konsensus Kebangsaan.",
+      "source_title": "Kurasi Kisi-Kisi KepmenPANRB No. 674/2026",
+      "source_url": ""
+    },
+    {
+      "id": "twk-2026-002",
+      "category": "TWK",
+      "topic": "Bahasa Indonesia",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Bacalah paragraf berikut!\n\"Transformasi digital pada layanan publik menuntut aparatur sipil negara tidak hanya cakap mengoperasikan perangkat lunak, tetapi juga mampu menjaga keamanan data masyarakat. Tanpa literasi keamanan siber yang memadai, percepatan layanan justru berpotensi menimbulkan kerentanan kebocoran data pribadi.\"\n\nGagasan utama paragraf tersebut adalah...",
+      "options": {
+        "A": "Perangkat lunak layanan publik harus diganti secara berkala",
+        "B": "Masyarakat wajib memahami cara kerja sistem keamanan siber",
+        "C": "Transformasi digital layanan publik harus diimbangi literasi keamanan data oleh ASN",
+        "D": "Kebocoran data pribadi hanya disebabkan oleh kesalahan perangkat keras",
+        "E": "Percepatan layanan publik sebaiknya ditunda hingga seluruh ASN mahir teknologi"
+      },
+      "answer": "C",
+      "explanation": "Subtes Bahasa Indonesia pada SKD 2026 menekankan pemahaman serta analisis bacaan. Kalimat pertama dan kedua menegaskan bahwa kecakapan digital ASN harus disertai literasi keamanan siber agar tidak memicu kebocoran data.",
+      "source_title": "Kurasi Kisi-Kisi KepmenPANRB No. 674/2026",
+      "source_url": ""
+    },
+    {
+      "id": "twk-2026-003",
+      "category": "TWK",
+      "topic": "Integritas",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Seorang panitia pengadaan barang di instansi pemerintah ditawari bingkisan bernilai jutaan rupiah oleh salah satu vendor peserta tender sebelum pengumuman pemenang. Sikap paling tepat yang mencerminkan nilai integritas ASN adalah...",
+      "options": {
+        "A": "Menerima bingkisan tersebut lalu menyumbangkannya ke panti asuhan",
+        "B": "Menolak secara tegas, mendokumentasikan kejadian, dan melaporkannya ke Unit Pengendalian Gratifikasi",
+        "C": "Menerima bingkisan sambil berjanji tetap menilai proposal secara objektif",
+        "D": "Menyuruh staf lain yang menerima agar tidak tercatat atas nama pribadi",
+        "E": "Menunda penolakan sampai pengumuman pemenang tender selesai"
+      },
+      "answer": "B",
+      "explanation": "Integritas menuntut penolakan gratifikasi yang berhubungan dengan jabatan serta pelaporan transparan sesuai mekanisme pengendalian gratifikasi.",
+      "source_title": "Kurasi Kisi-Kisi KepmenPANRB No. 674/2026",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-2026-001",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Perhatikan data pengamatan berikut:\n- Kota A menerapkan sistem antrean daring dan waktu tunggu layanan turun 40%.\n- Kota B menerapkan sistem antrean daring dan waktu tunggu layanan turun 35%.\n- Kota C menerapkan sistem antrean daring dan waktu tunggu layanan turun 42%.\n\nSimpulan induktif yang paling tepat berdasarkan data tersebut adalah...",
+      "options": {
+        "A": "Semua kota di Indonesia pasti sudah memiliki sistem antrean daring",
+        "B": "Penerapan sistem antrean daring cenderung efektif menurunkan waktu tunggu layanan",
+        "C": "Kota C memiliki jumlah penduduk paling sedikit dibandingkan Kota A dan B",
+        "D": "Tanpa antrean daring, pelayanan publik tidak akan pernah bisa berjalan",
+        "E": "Penurunan waktu tunggu hanya terjadi jika anggaran daerah dinaikkan"
+      },
+      "answer": "B",
+      "explanation": "Pada Penalaran Induktif (materi baru TIU 2026), penarikan simpulan bergerak dari fakta-fakta khusus menuju generalisasi yang paling didukung data tanpa melampaui cakupan bukti ('cenderung efektif').",
+      "source_title": "Kurasi Kisi-Kisi KepmenPANRB No. 674/2026",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-2026-002",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif (2-3 Data)",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Diketahui tiga besaran:\nP = 3/4 dari 80\nQ = 45% dari 120\nR = akar kuadrat dari 3.600\n\nManakah pernyataan hubungan yang benar antara P, Q, dan R?",
+      "options": {
+        "A": "P = R > Q",
+        "B": "P > Q > R",
+        "C": "Q > P = R",
+        "D": "R > P > Q",
+        "E": "P = Q = R"
+      },
+      "answer": "A",
+      "explanation": "P = (3/4) × 80 = 60. Q = 0,45 × 120 = 54. R = √3600 = 60. Jadi P = R > Q.",
+      "source_title": "Kurasi Kisi-Kisi KepmenPANRB No. 674/2026",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-2026-003",
+      "category": "TIU",
+      "topic": "Penalaran Matriks",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Perhatikan pola matriks 3×3 berikut untuk menentukan isi sel yang kosong (?):",
+      "visual": "[ ▲  ] [ ▲▲ ] [ ▲▲▲ ]\n[ ●  ] [ ●● ] [ ●●● ]\n[ ■  ] [ ■■ ] [  ?  ]",
+      "options": {
+        "A": "■",
+        "B": "■■",
+        "C": "■■■",
+        "D": "▲▲▲",
+        "E": "●●●"
+      },
+      "answer": "C",
+      "explanation": "Pada Penalaran Matriks (materi baru figural TIU 2026), setiap baris mempertahankan jenis simbol yang sama dan jumlahnya bertambah 1 dari kolom kiri ke kanan. Baris ke-3 menggunakan ■ sehingga kolom ke-3 berisi ■■■.",
+      "source_title": "Kurasi Kisi-Kisi KepmenPANRB No. 674/2026",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-001",
+      "category": "TKP",
+      "topic": "Adaptasi TIK",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Instansi Anda meluncurkan aplikasi pelaporan kinerja baru berbasis cloud untuk menggantikan pencatatan manual. Beberapa rekan kerja senior kesulitan menggunakannya dan berencana tetap memakai berkas kertas. Tindakan Anda adalah...",
+      "options": {
+        "A": "Membiarkan mereka memakai cara manual karena yang penting pekerjaan selesai",
+        "B": "Melaporkan mereka langsung ke atasan karena menghambat digitalisasi",
+        "C": "Menginisiasi pendampingan singkat dan membuat panduan langkah demi langkah yang mudah dipahami",
+        "D": "Mengerjakan seluruh input data mereka agar target unit cepat tercapai",
+        "E": "Mengusulkan agar aplikasi baru dibatalkan karena tidak ramah bagi pegawai senior"
+      },
+      "answer": "C",
+      "tkp_scores": { "A": 2, "B": 1, "C": 5, "D": 3, "E": 1 },
+      "explanation": "Subtes Adaptasi terhadap Perkembangan TIK menilai sikap proaktif, kolaboratif, dan solutif dalam mendorong adopsi teknologi di lingkungan kerja tanpa mengabaikan rekan kerja.",
+      "source_title": "Kurasi Kisi-Kisi KepmenPANRB No. 674/2026",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-002",
+      "category": "TKP",
+      "topic": "Anti-Radikalisme",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Di grup pesan internal kantor, seorang rekan membagikan tautan artikel yang berisi ajakan menolak aturan negara dengan alasan ideologi tertentu dan memicu perdebatan panas. Sikap Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Langsung keluar dari grup agar tidak ikut terseret masalah",
+        "B": "Ikut berdebat panjang lebar dengan nada keras di grup tersebut",
+        "C": "Mengingatkan secara santun tentang etika ASN dan kesetiaan pada Pancasila/NKRI, serta melaporkan ke atasan jika berlanjut",
+        "D": "Meneruskan tautan tersebut ke grup lain untuk menanyakan pendapat teman",
+        "E": "Diam saja dan menganggap hal itu sebagai kebebasan berekspresi biasa"
+      },
+      "answer": "C",
+      "tkp_scores": { "A": 2, "B": 1, "C": 5, "D": 1, "E": 2 },
+      "explanation": "ASN wajib bersikap tegas namun santun menolak paham yang bertentangan dengan Pancasila dan NKRI serta menempuh jalur pembinaan internal.",
+      "source_title": "Kurasi Kisi-Kisi KepmenPANRB No. 674/2026",
+      "source_url": ""
+    }
+  ]
+}

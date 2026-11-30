@@ -1,0 +1,352 @@
+const state = {
+  bank: { updated_at: "", sources: [], questions: [] },
+  activeQuestions: [],
+  currentIndex: 0,
+  answers: {},
+  reviewMode: false,
+  timerSeconds: 0,
+  timerInterval: null,
+};
+
+const els = {
+  homeView: document.getElementById("home-view"),
+  quizView: document.getElementById("quiz-view"),
+  resultView: document.getElementById("result-view"),
+  lastUpdated: document.getElementById("last-updated"),
+  totalBank: document.getElementById("total-bank"),
+  countTwk: document.getElementById("count-twk"),
+  countTiu: document.getElementById("count-tiu"),
+  countTkp: document.getElementById("count-tkp"),
+  filterCategory: document.getElementById("filter-category"),
+  filterTopic: document.getElementById("filter-topic"),
+  filterNew2026: document.getElementById("filter-new-2026"),
+  filteredCount: document.getElementById("filtered-count"),
+  sourcesList: document.getElementById("sources-list"),
+  quizModeBadge: document.getElementById("quiz-mode-badge"),
+  quizProgress: document.getElementById("quiz-progress"),
+  timerDisplay: document.getElementById("timer-display"),
+  qCategory: document.getElementById("q-category"),
+  qTopic: document.getElementById("q-topic"),
+  qNewBadge: document.getElementById("q-new-badge"),
+  qText: document.getElementById("q-text"),
+  qVisual: document.getElementById("q-visual"),
+  qOptions: document.getElementById("q-options"),
+  qExplanationBox: document.getElementById("q-explanation-box"),
+  qExplanation: document.getElementById("q-explanation"),
+  qSource: document.getElementById("q-source"),
+  questionGrid: document.getElementById("question-grid"),
+  resTotalScore: document.getElementById("res-total-score"),
+  resTwk: document.getElementById("res-twk"),
+  resTiu: document.getElementById("res-tiu"),
+  resTkp: document.getElementById("res-tkp"),
+};
+
+async function init() {
+  try {
+    const res = await fetch("data/questions.json", { cache: "no-store" });
+    state.bank = await res.json();
+    renderDashboard();
+  } catch (err) {
+    els.lastUpdated.textContent = "Gagal memuat bank soal";
+    console.error(err);
+  }
+}
+
+function renderDashboard() {
+  const qs = state.bank.questions || [];
+  els.lastUpdated.textContent = `Update: ${formatDate(state.bank.updated_at)}`;
+  els.totalBank.textContent = `${qs.length} Soal`;
+
+  els.countTwk.textContent = qs.filter((q) => q.category === "TWK").length;
+  els.countTiu.textContent = qs.filter((q) => q.category === "TIU").length;
+  els.countTkp.textContent = qs.filter((q) => q.category === "TKP").length;
+
+  populateTopics(qs);
+  updateFilteredCount();
+  renderSources(state.bank.sources || []);
+}
+
+function populateTopics(qs) {
+  const topics = [...new Set(qs.map((q) => q.topic).filter(Boolean))].sort();
+  els.filterTopic.innerHTML = `<option value="ALL">Semua Topik</option>`;
+  for (const t of topics) {
+    const opt = document.createElement("option");
+    opt.value = t;
+    opt.textContent = t;
+    els.filterTopic.appendChild(opt);
+  }
+}
+
+function getFilteredQuestions() {
+  const cat = els.filterCategory.value;
+  const topic = els.filterTopic.value;
+  const onlyNew = els.filterNew2026.checked;
+
+  return (state.bank.questions || []).filter((q) => {
+    if (cat !== "ALL" && q.category !== cat) return false;
+    if (topic !== "ALL" && q.topic !== topic) return false;
+    if (onlyNew && !q.is_new_2026) return false;
+    return true;
+  });
+}
+
+function updateFilteredCount() {
+  els.filteredCount.textContent = getFilteredQuestions().length;
+}
+
+function renderSources(sources) {
+  if (!sources.length) {
+    els.sourcesList.innerHTML = `<p class="muted">Belum ada sumber YouTube yang ditarik otomatis. Jalankan workflow GitHub Actions untuk mulai menarik soal terbaru.</p>`;
+    return;
+  }
+  els.sourcesList.innerHTML = sources
+    .slice(0, 6)
+    .map(
+      (s) => `
+      <div class="source-item">
+        <a href="${escapeHtml(s.url)}" target="_blank" rel="noopener">${escapeHtml(s.title)}</a>
+        <div class="source-meta">${escapeHtml(s.channel)} • ${formatDate(s.published_at)}</div>
+      </div>`
+    )
+    .join("");
+}
+
+function startQuiz(questions, modeLabel, withTimer = false) {
+  if (!questions.length) {
+    alert("Tidak ada soal yang cocok dengan filter.");
+    return;
+  }
+  state.activeQuestions = questions;
+  state.currentIndex = 0;
+  state.answers = {};
+  state.reviewMode = false;
+  els.quizModeBadge.textContent = modeLabel;
+
+  stopTimer();
+  if (withTimer) {
+    // 100 menit untuk 110 soal -> proporsional ~55 detik per soal
+    state.timerSeconds = Math.max(300, Math.round(questions.length * 55));
+    startTimer();
+  } else {
+    state.timerSeconds = 0;
+    els.timerDisplay.textContent = "Tanpa Batas";
+  }
+
+  switchView("quiz");
+  renderQuestion();
+  renderGrid();
+}
+
+function startTimer() {
+  updateTimerDisplay();
+  state.timerInterval = setInterval(() => {
+    state.timerSeconds -= 1;
+    updateTimerDisplay();
+    if (state.timerSeconds <= 0) {
+      stopTimer();
+      finishQuiz();
+    }
+  }, 1000);
+}
+
+function stopTimer() {
+  if (state.timerInterval) {
+    clearInterval(state.timerInterval);
+    state.timerInterval = null;
+  }
+}
+
+function updateTimerDisplay() {
+  const mins = String(Math.floor(state.timerSeconds / 60)).padStart(2, "0");
+  const secs = String(state.timerSeconds % 60).padStart(2, "0");
+  els.timerDisplay.textContent = `${mins}:${secs}`;
+}
+
+function renderQuestion() {
+  const q = state.activeQuestions[state.currentIndex];
+  const total = state.activeQuestions.length;
+
+  els.quizProgress.textContent = `Soal ${state.currentIndex + 1} / ${total}`;
+  els.qCategory.textContent = q.category;
+  els.qTopic.textContent = q.topic || "Umum";
+  els.qNewBadge.hidden = !q.is_new_2026;
+  els.qText.textContent = q.question;
+
+  if (q.visual) {
+    els.qVisual.hidden = false;
+    els.qVisual.textContent = q.visual;
+  } else {
+    els.qVisual.hidden = true;
+    els.qVisual.textContent = "";
+  }
+
+  const userChoice = state.answers[q.id];
+  els.qOptions.innerHTML = "";
+
+  Object.entries(q.options).forEach(([key, text]) => {
+    const btn = document.createElement("button");
+    btn.className = "option-btn";
+    if (userChoice === key) btn.classList.add("selected");
+
+    if (state.reviewMode) {
+      if (q.category === "TKP") {
+        const bestKey = Object.entries(q.tkp_scores || {}).sort((a, b) => b[1] - a[1])[0]?.[0];
+        if (key === bestKey) btn.classList.add("correct");
+        else if (userChoice === key) btn.classList.add("wrong");
+      } else {
+        if (key === q.answer) btn.classList.add("correct");
+        else if (userChoice === key) btn.classList.add("wrong");
+      }
+    }
+
+    btn.innerHTML = `<span class="option-key">${key}</span><span>${escapeHtml(text)}</span>`;
+    btn.addEventListener("click", () => {
+      if (state.reviewMode) return;
+      state.answers[q.id] = key;
+      renderQuestion();
+      renderGrid();
+    });
+    els.qOptions.appendChild(btn);
+  });
+
+  if (state.reviewMode) {
+    showExplanation(q);
+  } else {
+    els.qExplanationBox.hidden = true;
+  }
+}
+
+function showExplanation(q) {
+  els.qExplanationBox.hidden = false;
+  let extra = "";
+  if (q.category === "TKP" && q.tkp_scores) {
+    const scoreStr = Object.entries(q.tkp_scores)
+      .map(([k, v]) => `${k}:${v}`)
+      .join(" | ");
+    extra = `\n\nBobot Skor TKP: ${scoreStr}`;
+  } else {
+    extra = `\n\nKunci Jawaban: ${q.answer}`;
+  }
+  els.qExplanation.textContent = `${q.explanation}${extra}`;
+  els.qSource.innerHTML = q.source_url
+    ? `Sumber: <a href="${escapeHtml(q.source_url)}" target="_blank" rel="noopener">${escapeHtml(q.source_title || q.source_url)}</a>`
+    : `Sumber: ${escapeHtml(q.source_title || "Kurasi Kisi-Kisi 2026")}`;
+}
+
+function renderGrid() {
+  els.questionGrid.innerHTML = "";
+  state.activeQuestions.forEach((q, idx) => {
+    const btn = document.createElement("button");
+    btn.className = "grid-num";
+    btn.textContent = idx + 1;
+    if (state.answers[q.id]) btn.classList.add("answered");
+    if (idx === state.currentIndex) btn.classList.add("current");
+    btn.addEventListener("click", () => {
+      state.currentIndex = idx;
+      renderQuestion();
+      renderGrid();
+    });
+    els.questionGrid.appendChild(btn);
+  });
+}
+
+function finishQuiz() {
+  stopTimer();
+  let twk = 0;
+  let tiu = 0;
+  let tkp = 0;
+
+  for (const q of state.activeQuestions) {
+    const ans = state.answers[q.id];
+    if (!ans) continue;
+    if (q.category === "TWK" && ans === q.answer) twk += 5;
+    if (q.category === "TIU" && ans === q.answer) tiu += 5;
+    if (q.category === "TKP") tkp += (q.tkp_scores && q.tkp_scores[ans]) || 0;
+  }
+
+  els.resTwk.textContent = twk;
+  els.resTiu.textContent = tiu;
+  els.resTkp.textContent = tkp;
+  els.resTotalScore.textContent = twk + tiu + tkp;
+  switchView("result");
+}
+
+function switchView(name) {
+  els.homeView.classList.toggle("active", name === "home");
+  els.quizView.classList.toggle("active", name === "quiz");
+  els.resultView.classList.toggle("active", name === "result");
+}
+
+function formatDate(iso) {
+  if (!iso) return "-";
+  const d = new Date(iso);
+  if (Number.isNaN(d.getTime())) return iso;
+  return d.toLocaleDateString("id-ID", { day: "numeric", month: "short", year: "numeric" });
+}
+
+function escapeHtml(str) {
+  return String(str || "")
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;");
+}
+
+// Event bindings
+els.filterCategory.addEventListener("change", updateFilteredCount);
+els.filterTopic.addEventListener("change", updateFilteredCount);
+els.filterNew2026.addEventListener("change", updateFilteredCount);
+
+document.getElementById("btn-start-daily").addEventListener("click", () => {
+  const sorted = [...(state.bank.questions || [])].sort((a, b) =>
+    (b.added_at || "").localeCompare(a.added_at || "")
+  );
+  startQuiz(sorted.slice(0, 20), "Soal Terbaru", false);
+});
+
+document.getElementById("btn-start-tryout").addEventListener("click", () => {
+  const all = [...(state.bank.questions || [])];
+  startQuiz(all, "Simulasi CAT", true);
+});
+
+document.getElementById("btn-start-filtered").addEventListener("click", () => {
+  startQuiz(getFilteredQuestions(), "Latihan Filter", false);
+});
+
+document.getElementById("btn-prev").addEventListener("click", () => {
+  if (state.currentIndex > 0) {
+    state.currentIndex -= 1;
+    renderQuestion();
+    renderGrid();
+  }
+});
+
+document.getElementById("btn-next").addEventListener("click", () => {
+  if (state.currentIndex < state.activeQuestions.length - 1) {
+    state.currentIndex += 1;
+    renderQuestion();
+    renderGrid();
+  }
+});
+
+document.getElementById("btn-check").addEventListener("click", () => {
+  const q = state.activeQuestions[state.currentIndex];
+  showExplanation(q);
+});
+
+document.getElementById("btn-finish-quiz").addEventListener("click", finishQuiz);
+
+document.getElementById("btn-review-answers").addEventListener("click", () => {
+  state.reviewMode = true;
+  state.currentIndex = 0;
+  switchView("quiz");
+  renderQuestion();
+  renderGrid();
+});
+
+document.getElementById("btn-back-home").addEventListener("click", () => {
+  stopTimer();
+  switchView("home");
+});
+
+init();

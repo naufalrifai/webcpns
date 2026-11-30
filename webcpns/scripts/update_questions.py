@@ -1,0 +1,262 @@
+"""
+Automatic daily updater for CPNS 2026 CAT questions.
+1. Searches YouTube automatically for latest CPNS 2026 SKD videos/Shorts.
+2. Fetches transcripts (if available) + video metadata.
+3. Uses Gemini API (free tier) to extract & format questions per KepmenPANRB No. 674/2026.
+4. Updates data/questions.json cleanly without duplicates.
+"""
+
+from __future__ import annotations
+
+import json
+import os
+import re
+import sys
+import urllib.error
+import urllib.parse
+import urllib.request
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+try:
+    from youtube_transcript_api import YouTubeTranscriptApi
+except ImportError:
+    YouTubeTranscriptApi = None
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA_FILE = ROOT / "data" / "questions.json"
+
+SEARCH_QUERIES = [
+    "soal SKD CPNS 2026 terbaru TWK TIU TKP",
+    "soal CPNS 2026 penalaran induktif matriks",
+    "latihan soal CPNS 2026 pembahasan",
+]
+
+SYSTEM_INSTRUCTION = """Kamu adalah penyusun soal CAT CPNS resmi Indonesia tahun 2026 berdasarkan KepmenPANRB No. 674 Tahun 2026:
+- TWK: Empat Konsensus Kebangsaan (Pancasila, UUD 1945, NKRI, Bhinneka Tunggal Ika), Bahasa Indonesia (analisis bacaan), Nasionalisme, Integritas, Bela Negara.
+- TIU: Silogisme, Analitis, Penalaran Induktif (BARU 2026, menggantikan Analogi Kata), Berhitung, Deret Angka, Perbandingan Kuantitatif 2-3 data (BARU 2026), Soal Cerita, Analogi Gambar, Serial Gambar, Penalaran Matriks (BARU 2026, menggantikan Ketidaksamaan Gambar). JANGAN membuat soal Analogi Kata atau Ketidaksamaan Gambar yang sudah dihapus.
+- TKP: Pelayanan Publik, Profesionalisme, Jejaring Kerja, Sosial Budaya, Adaptasi terhadap Perkembangan TIK (BARU 2026), Anti-Radikalisme.
+
+Tugasmu: Dari judul, deskripsi, dan transkrip video YouTube berikut, ekstrak maksimal 3 soal latihan CPNS berkualitas tinggi (atau susun ulang menjadi soal lengkap jika di transkrip hanya dibahas konsepnya).
+Keluarkan HANYA JSON array valid tanpa markdown fence, dengan skema tiap item:
+{
+  "category": "TWK" | "TIU" | "TKP",
+  "topic": "nama topik sesuai kisi-kisi 2026",
+  "is_new_2026": true | false,
+  "question": "teks soal lengkap",
+  "visual": "opsional jika ada matriks/tabel teks, atau string kosong",
+  "options": {"A": "...", "B": "...", "C": "...", "D": "...", "E": "..."},
+  "answer": "A"|"B"|"C"|"D"|"E",
+  "tkp_scores": {"A": 1..5, "B": 1..5, "C": 1..5, "D": 1..5, "E": 1..5},
+  "explanation": "pembahasan jelas dan ringkas"
+}
+Catatan: tkp_scores wajib diisi hanya untuk category == "TKP" (untuk TWK/TIU isi null). Jika video tidak relevan dengan soal CPNS, kembalikan [].
+"""
+
+
+def http_get_json(url: str) -> dict:
+    req = urllib.request.Request(url, headers={"User-Agent": "CPNS-2026-AutoUpdater/1.0"})
+    with urllib.request.urlopen(req, timeout=25) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
+def http_post_json(url: str, payload: dict) -> dict:
+    data = json.dumps(payload).encode("utf-8")
+    req = urllib.request.Request(
+        url,
+        data=data,
+        headers={"Content-Type": "application/json"},
+        method="POST",
+    )
+    with urllib.request.urlopen(req, timeout=45) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
+def search_youtube_videos(api_key: str, max_per_query: int = 3) -> list[dict]:
+    published_after = (datetime.now(timezone.utc) - timedelta(days=7)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    seen_ids: set[str] = set()
+    videos: list[dict] = []
+
+    for query in SEARCH_QUERIES:
+        params = urllib.parse.urlencode(
+            {
+                "part": "snippet",
+                "q": query,
+                "type": "video",
+                "order": "date",
+                "publishedAfter": published_after,
+                "relevanceLanguage": "id",
+                "maxResults": max_per_query,
+                "key": api_key,
+            }
+        )
+        url = f"https://www.googleapis.com/youtube/v3/search?{params}"
+        try:
+            res = http_get_json(url)
+        except urllib.error.URLError as exc:
+            print(f"[WARN] YouTube search failed for '{query}': {exc}")
+            continue
+
+        for item in res.get("items", []):
+            vid = item.get("id", {}).get("videoId")
+            if not vid or vid in seen_ids:
+                continue
+            seen_ids.add(vid)
+            snippet = item.get("snippet", {})
+            videos.append(
+                {
+                    "video_id": vid,
+                    "title": snippet.get("title", ""),
+                    "description": snippet.get("description", ""),
+                    "channel": snippet.get("channelTitle", ""),
+                    "published_at": snippet.get("publishedAt", ""),
+                    "url": f"https://www.youtube.com/watch?v={vid}",
+                }
+            )
+    return videos
+
+
+def fetch_transcript(video_id: str) -> str:
+    if YouTubeTranscriptApi is None:
+        return ""
+    try:
+        api = YouTubeTranscriptApi()
+        transcript = api.fetch(video_id, languages=["id", "en"])
+        text = " ".join(chunk.text for chunk in transcript)
+        return text[:6000]
+    except Exception:
+        return ""
+
+
+def call_gemini(api_key: str, model: str, user_prompt: str) -> list[dict]:
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+    payload = {
+        "systemInstruction": {"parts": [{"text": SYSTEM_INSTRUCTION}]},
+        "contents": [{"role": "user", "parts": [{"text": user_prompt}]}],
+        "generationConfig": {"temperature": 0.4, "responseMimeType": "application/json"},
+    }
+    try:
+        res = http_post_json(url, payload)
+        text = res["candidates"][0]["content"]["parts"][0]["text"]
+        text = re.sub(r"^```json\s*|\s*```$", "", text.strip())
+        parsed = json.loads(text)
+        return parsed if isinstance(parsed, list) else []
+    except Exception as exc:
+        print(f"[WARN] Gemini call failed: {exc}")
+        return []
+
+
+def normalize_question(raw: dict, source: dict, today_str: str, seq: int) -> dict | None:
+    cat = raw.get("category")
+    if cat not in {"TWK", "TIU", "TKP"}:
+        return None
+    opts = raw.get("options") or {}
+    if not all(k in opts and str(opts[k]).strip() for k in ("A", "B", "C", "D", "E")):
+        return None
+    q_text = str(raw.get("question", "")).strip()
+    if len(q_text) < 20:
+        return None
+
+    item = {
+        "id": f"{cat.lower()}-{today_str.replace('-', '')}-{seq:03d}",
+        "category": cat,
+        "topic": str(raw.get("topic") or "Umum").strip(),
+        "is_new_2026": bool(raw.get("is_new_2026", False)),
+        "added_at": today_str,
+        "question": q_text,
+        "options": {k: str(opts[k]).strip() for k in ("A", "B", "C", "D", "E")},
+        "answer": str(raw.get("answer", "A")).strip().upper()[:1],
+        "explanation": str(raw.get("explanation") or "").strip(),
+        "source_title": source.get("title", "YouTube CPNS 2026"),
+        "source_url": source.get("url", ""),
+    }
+    if raw.get("visual"):
+        item["visual"] = str(raw["visual"])
+    if cat == "TKP" and isinstance(raw.get("tkp_scores"), dict):
+        item["tkp_scores"] = {k: int(raw["tkp_scores"].get(k, 1)) for k in ("A", "B", "C", "D", "E")}
+    return item
+
+
+def main() -> int:
+    yt_key = os.environ.get("YOUTUBE_API_KEY", "").strip()
+    gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    gemini_model = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash").strip()
+
+    if not gemini_key:
+        print("[INFO] GEMINI_API_KEY not set. Skipping update.")
+        return 0
+
+    bank = json.loads(DATA_FILE.read_text(encoding="utf-8"))
+    existing_questions = bank.get("questions", [])
+    existing_prefixes = {q["question"][:80].lower() for q in existing_questions}
+    existing_urls = {s.get("url") for s in bank.get("sources", [])}
+
+    today_str = datetime.now(timezone(timedelta(hours=7))).strftime("%Y-%m-%d")
+    new_questions: list[dict] = []
+    new_sources: list[dict] = []
+    seq = len(existing_questions) + 1
+
+    if yt_key:
+        videos = search_youtube_videos(yt_key)
+        print(f"[INFO] Found {len(videos)} recent YouTube videos.")
+        for vid in videos[:6]:
+            if vid["url"] in existing_urls:
+                continue
+            transcript = fetch_transcript(vid["video_id"])
+            prompt = (
+                f"Judul: {vid['title']}\n"
+                f"Channel: {vid['channel']}\n"
+                f"Deskripsi: {vid['description'][:1000]}\n"
+                f"Transkrip: {transcript or '(tidak tersedia, gunakan konteks judul/deskripsi jika cukup)'}"
+            )
+            extracted = call_gemini(gemini_key, gemini_model, prompt)
+            added_from_vid = 0
+            for raw in extracted:
+                norm = normalize_question(raw, vid, today_str, seq)
+                if not norm:
+                    continue
+                prefix = norm["question"][:80].lower()
+                if prefix in existing_prefixes:
+                    continue
+                existing_prefixes.add(prefix)
+                new_questions.append(norm)
+                seq += 1
+                added_from_vid += 1
+            if added_from_vid > 0:
+                new_sources.append(
+                    {
+                        "title": vid["title"],
+                        "channel": vid["channel"],
+                        "url": vid["url"],
+                        "published_at": vid["published_at"],
+                    }
+                )
+    else:
+        print("[INFO] YOUTUBE_API_KEY not set. Generating 2026 HOTS fallback questions via Gemini.")
+        fallback_prompt = (
+            "Buat 3 soal latihan SKD CPNS 2026 terbaru (1 TWK Empat Konsensus Kebangsaan/Bahasa Indonesia, "
+            "1 TIU Penalaran Induktif/Matriks/Perbandingan 3 data, 1 TKP Adaptasi TIK)."
+        )
+        source_stub = {"title": "Generator HOTS Kisi-Kisi 2026", "url": ""}
+        for raw in call_gemini(gemini_key, gemini_model, fallback_prompt):
+            norm = normalize_question(raw, source_stub, today_str, seq)
+            if norm and norm["question"][:80].lower() not in existing_prefixes:
+                existing_prefixes.add(norm["question"][:80].lower())
+                new_questions.append(norm)
+                seq += 1
+
+    if not new_questions:
+        print("[INFO] No new questions added today.")
+        return 0
+
+    bank["updated_at"] = datetime.now(timezone(timedelta(hours=7))).isoformat(timespec="seconds")
+    bank["sources"] = (new_sources + bank.get("sources", []))[:30]
+    bank["questions"] = existing_questions + new_questions
+
+    DATA_FILE.write_text(json.dumps(bank, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"[OK] Added {len(new_questions)} new questions.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
