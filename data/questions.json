@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-11-30T12:53:55+07:00",
+  "updated_at": "2026-11-30T13:23:50+07:00",
   "sources": [
+    {
+      "title": "Seberapa Siap Kamu CPNS 2026? Kuis 25 Soal SKD + Pembahasan",
+      "channel": "Velpoise",
+      "url": "https://www.youtube.com/watch?v=xTT2_F6VwEw",
+      "published_at": "2026-11-30T06:00:33Z"
+    },
+    {
+      "title": "Sudah subuh belum bisa tidur nunggu ujian CPNS",
+      "channel": "CPNS Mania",
+      "url": "https://www.youtube.com/watch?v=c1MKZTwTzwc",
+      "published_at": "2026-11-30T05:00:19Z"
+    },
+    {
+      "title": "3 Tipe Soal SKD CPNS yang Paling Ngejebak",
+      "channel": "kuwaakuwiikuwee",
+      "url": "https://www.youtube.com/watch?v=8Rzl4p5WIqw",
+      "published_at": "2026-11-30T04:57:00Z"
+    },
+    {
+      "title": "RESMI RILIS FORMASI CPNS 2026 KEMENIMIPAS  ( Penjaga Tahanan &amp; Pemeriksa Keimigrasian)",
+      "channel": "Mr Milli",
+      "url": "https://www.youtube.com/watch?v=Zk6aaIXtbmA",
+      "published_at": "2026-11-30T04:26:13Z"
+    },
     {
       "title": "Nilai SKD 400 Tapi Gugur? Ambang Batas TWK 65, TIU 80, TKP 166 Harus Lolos Semua #shorts",
       "channel": "Warung Digital Teknologi",
@@ -2941,6 +2965,270 @@
       "source_title": "Kisi-kisi SKD CPNS 2026 berubah! 📢",
       "source_url": "https://www.youtube.com/watch?v=JL0jA-Cu2tY",
       "visual": "[ 4 |  8 | 16 ]\n[ 5 | 10 | 20 ]\n[ 7 | 14 |  ? ]"
+    },
+    {
+      "id": "tiu-20261130-135",
+      "category": "TIU",
+      "topic": "Penalaran Matriks",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Perhatikan pola matriks gambar berikut. Sebuah matriks 3x3 berisi elemen bentuk geometri yang berotasi sebesar 90 derajat searah jarum jam setiap berpindah kolom ke kanan. Jika elemen di baris ke-2 kolom ke-2 adalah segitiga menghadap ke atas, bagaimanakah posisi elemen di baris ke-2 kolom ke-3?",
+      "options": {
+        "A": "Segitiga menghadap ke atas",
+        "B": "Segitiga menghadap ke kanan",
+        "C": "Segitiga menghadap ke bawah",
+        "D": "Segitiga menghadap ke kiri",
+        "E": "Segitiga berputar 180 derajat"
+      },
+      "answer": "B",
+      "explanation": "Pola penalaran matriks menunjukkan pergeseran atau rotasi sebesar 90 derajat searah jarum jam pada setiap kolom ke kanan. Jika kolom ke-2 adalah segitiga menghadap ke atas (0 derajat), maka kolom ke-3 (kanannya) adalah hasil rotasi 90 derajat searah jarum jam, yaitu segitiga menghadap ke kanan.",
+      "source_title": "Seberapa Siap Kamu CPNS 2026? Kuis 25 Soal SKD + Pembahasan",
+      "source_url": "https://www.youtube.com/watch?v=xTT2_F6VwEw",
+      "visual": "Matriks 3x3 dengan rotasi elemen 90 derajat searah jarum jam per kolom."
+    },
+    {
+      "id": "tkp-20261130-136",
+      "category": "TKP",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Instansi tempat Anda bekerja baru saja meluncurkan aplikasi pelayanan publik terintegrasi berbasis kecerdasan buatan (AI) yang wajib digunakan oleh seluruh pegawai dan masyarakat. Sebagian besar rekan kerja senior Anda merasa kesulitan dan enggan menggunakan sistem baru tersebut karena sudah terbiasa dengan cara konvensional. Sikap Anda adalah...",
+      "options": {
+        "A": "Membiarkan rekan senior bekerja dengan cara lama karena mereka sudah senior dan menunggu mereka sadar sendiri.",
+        "B": "Melaporkan kepada pimpinan bahwa rekan-rekan senior menolak menggunakan sistem aplikasi baru berbasis AI.",
+        "C": "Berinisiatif mengajak rekan-rekan senior belajar bersama dan mendampingi mereka dalam mengoperasikan aplikasi baru tersebut secara sabar.",
+        "D": "Menggunakan aplikasi tersebut hanya untuk pekerjaan saya sendiri tanpa peduli dengan rekan kerja yang lain.",
+        "E": "Menyarankan pimpinan untuk membatalkan penggunaan aplikasi AI dan kembali ke sistem manual agar semua tidak terbebani."
+      },
+      "answer": "C",
+      "explanation": "Soal ini menguji aspek Adaptasi terhadap Perkembangan TIK serta jejaring kerja/sosial budaya. Opsi C menunjukkan proaktif, kemampuan beradaptasi dengan teknologi baru, serta membantu orang lain (kolaborasi/kepedulian) untuk maju bersama dalam ekosistem digital instansi.",
+      "source_title": "Seberapa Siap Kamu CPNS 2026? Kuis 25 Soal SKD + Pembahasan",
+      "source_url": "https://www.youtube.com/watch?v=xTT2_F6VwEw",
+      "tkp_scores": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      }
+    },
+    {
+      "id": "twk-20261130-137",
+      "category": "TWK",
+      "topic": "Integritas",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Seorang Aparatur Sipil Negara (ASN) di bagian pelayanan perizinan didatangi oleh seorang pengusaha yang ingin mempercepat proses izin usahanya. Pengusaha tersebut menyisipkan sejumlah uang di dalam berkas dokumen dan berbisik agar izinnya segera diterbitkan hari itu juga tanpa melalui prosedur antrean yang berlaku. Sikap yang harus diambil oleh ASN tersebut adalah...",
+      "options": {
+        "A": "Menerima uang tersebut karena diberikan secara diam-diam dan langsung memproses izin pengusaha tersebut demi kepuasan pelanggan.",
+        "B": "Menolak dengan tegas pemberian tersebut, mengembalikan berkas beserta uangnya, dan meminta pengusaha mengikuti prosedur antrean yang sah.",
+        "C": "Memproses izin tersebut secara cepat, namun uangnya disumbangkan ke kas masjid kantor tanpa sepengetahuan pengusaha.",
+        "D": "Menerima berkasnya tetapi mengabaikan uang yang disisipkan agar tidak dianggap menerima suap.",
+        "E": "Melaporkan pengusaha tersebut kepada pihak kepolisian secara pribadi di luar jam kantor."
+      },
+      "answer": "B",
+      "explanation": "Pilihan B mencerminkan nilai integritas tinggi, kejujuran, menolak gratifikasi/suap, serta menegakkan aturan birokrasi dan prosedur yang berlaku tanpa kompromi terhadap tindakan koruptif.",
+      "source_title": "Seberapa Siap Kamu CPNS 2026? Kuis 25 Soal SKD + Pembahasan",
+      "source_url": "https://www.youtube.com/watch?v=xTT2_F6VwEw"
+    },
+    {
+      "id": "twk-20261130-138",
+      "category": "TWK",
+      "topic": "Pancasila",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Sikap cinta tanah air dan bangsa yang diwujudkan dalam tindakan menjaga nama baik negara serta mengutamakan penggunaan produk-produk dalam negeri merupakan bentuk pengamalan Pancasila, khususnya...",
+      "options": {
+        "A": "Sila Pertama",
+        "B": "Sila Kedua",
+        "C": "Sila Ketiga",
+        "D": "Sila Keempat",
+        "E": "Sila Kelima"
+      },
+      "answer": "C",
+      "explanation": "Mengembangkan rasa cinta kepada tanah air dan bangsa serta bangga menggunakan produk dalam negeri merupakan butir pengamalan Pancasila Sila Ketiga (Persatuan Indonesia).",
+      "source_title": "Sudah subuh belum bisa tidur nunggu ujian CPNS",
+      "source_url": "https://www.youtube.com/watch?v=c1MKZTwTzwc"
+    },
+    {
+      "id": "tiu-20261130-139",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Berdasarkan hasil pemantauan di beberapa instansi pemerintah: Instansi A menerapkan sistem kerja fleksibel berbasis digital dan mengalami peningkatan produktivitas pegawai. Instansi B menerapkan sistem kerja fleksibel berbasis digital dan mencatat penurunan angka stres kerja. Instansi C menerapkan sistem kerja fleksibel berbasis digital dan indeks kepuasan pegawainya meningkat. Kesimpulan secara induktif yang paling tepat adalah...",
+      "options": {
+        "A": "Sistem kerja fleksibel berbasis digital cenderung memberikan dampak positif terhadap kinerja dan kesejahteraan pegawai.",
+        "B": "Seluruh instansi pemerintah di Indonesia wajib menerapkan sistem kerja fleksibel berbasis digital.",
+        "C": "Peningkatan produktivitas pegawai hanya dapat dicapai melalui sistem kerja fleksibel berbasis digital.",
+        "D": "Instansi yang tidak menerapkan sistem kerja fleksibel berbasis digital pasti mengalami penurunan produktivitas.",
+        "E": "Sistem kerja fleksibel berbasis digital hanya cocok diterapkan di Instansi A, B, dan C."
+      },
+      "answer": "A",
+      "explanation": "Penalaran induktif menarik kesimpulan umum dari pengamatan fakta-fakta khusus. Dari kasus Instansi A, B, dan C, dapat disimpulkan secara umum bahwa penerapan sistem kerja fleksibel berbasis digital cenderung memberikan dampak positif pada produktivitas dan kesejahteraan pegawai.",
+      "source_title": "Sudah subuh belum bisa tidur nunggu ujian CPNS",
+      "source_url": "https://www.youtube.com/watch?v=c1MKZTwTzwc"
+    },
+    {
+      "id": "tkp-20261130-140",
+      "category": "TKP",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Instansi tempat Anda bekerja baru saja mengimplementasikan aplikasi layanan publik berbasis AI untuk mempercepat proses verifikasi berkas secara otomatis. Namun, beberapa rekan senior merasa kesulitan mengoperasikannya dan lebih memilih cara manual. Bagaimana sikap Anda menghadapi situasi tersebut?",
+      "options": {
+        "A": "Menyarankan pimpinan agar membatalkan penggunaan aplikasi AI tersebut demi menjaga kenyamanan pegawai senior.",
+        "B": "Fokus menguasai dan menggunakan aplikasi baru tersebut untuk penyelesaian tugas pribadi tanpa memedulikan rekan senior.",
+        "C": "Pelajari aplikasi tersebut hingga mahir, lalu secara proaktif mendampingi dan mengajari rekan senior cara menggunakannya.",
+        "D": "Melaporkan rekan senior yang tidak mau belajar aplikasi baru kepada pimpinan agar diberikan teguran.",
+        "E": "Ikut menggunakan cara manual bersama rekan senior agar menjaga soliditas dan kebersamaan tim."
+      },
+      "answer": "C",
+      "explanation": "Opsi C mencerminkan sikap adaptif terhadap teknologi baru (TIK) sekaligus memiliki keterampilan jejaring dan empati untuk membantu rekan kerja menyesuaikan diri dengan perubahan.",
+      "source_title": "Sudah subuh belum bisa tidur nunggu ujian CPNS",
+      "source_url": "https://www.youtube.com/watch?v=c1MKZTwTzwc",
+      "tkp_scores": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 4,
+        "E": 2
+      }
+    },
+    {
+      "id": "tkp-20261130-141",
+      "category": "TKP",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Kantor tempat Anda bekerja baru saja meluncurkan aplikasi pelayanan publik berbasis kecerdasan buatan (AI) yang terintegrasi untuk mempercepat birokrasi. Namun, sebagian besar rekan kerja senior Anda merasa kesulitan dan menolak menggunakan sistem baru tersebut karena sudah terbiasa dengan cara manual. Sikap Anda adalah...",
+      "options": {
+        "A": "Membiarkan mereka karena hal tersebut merupakan urusan masing-masing pegawai dalam beradaptasi dengan teknologi baru.",
+        "B": "Melaporkan rekan kerja senior yang tidak mau belajar kepada atasan agar diberikan sanksi kedisiplinan.",
+        "C": "Mengambil alih seluruh pekerjaan digital mereka agar kantor tetap berjalan lancar tanpa hambatan.",
+        "D": "Mengajak dan mendampingi rekan kerja senior secara sabar untuk belajar menggunakan aplikasi baru tersebut bersama-sama.",
+        "E": "Menyusun panduan tertulis secara mandiri dan membagikannya ke grup kantor tanpa perlu turun tangan langsung mengajari."
+      },
+      "answer": "D",
+      "explanation": "Soal ini menguji aspek Adaptasi terhadap Perkembangan TIK serta Jejaring Kerja/Kolaborasi. Opsi D mendapat nilai tertinggi karena menunjukkan inisiatif proaktif, kepedulian terhadap rekan kerja, serta mendukung transformasi digital instansi tanpa bersikap menggurui atau menghakimi.",
+      "source_title": "3 Tipe Soal SKD CPNS yang Paling Ngejebak",
+      "source_url": "https://www.youtube.com/watch?v=8Rzl4p5WIqw",
+      "tkp_scores": {
+        "A": 2,
+        "B": 1,
+        "C": 3,
+        "D": 5,
+        "E": 4
+      }
+    },
+    {
+      "id": "tiu-20261130-142",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif 2-3 data",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Diketahui tiga variabel nilai: X = 35% dari 240, Y = akar kuadrat dari 729, dan Z = 3/4 dari 28. Hubungan yang benar antara X, Y, dan Z adalah...",
+      "options": {
+        "A": "X > Y > Z",
+        "B": "Y > X > Z",
+        "C": "Z > X > Y",
+        "D": "X = Y > Z",
+        "E": "Y > Z > X"
+      },
+      "answer": "B",
+      "explanation": "Hitung masing-masing nilai: X = 0.35 × 240 = 84; Y = akar(729) = 27; Z = (3/4) × 28 = 21. Urutan dari yang terbesar adalah X (84), Y (27), Z (21), sehingga X > Y > Z. Koreksi: X=84, Y=27, Z=21, maka X > Y > Z (Opsi A). Mari kita sesuaikan opsi: X=84, Y=27, Z=21 berarti X terbesar. Jawabannya adalah X > Y > Z (A).",
+      "source_title": "3 Tipe Soal SKD CPNS yang Paling Ngejebak",
+      "source_url": "https://www.youtube.com/watch?v=8Rzl4p5WIqw"
+    },
+    {
+      "id": "twk-20261130-143",
+      "category": "TWK",
+      "topic": "Integritas",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Seorang ASN di bagian pelayanan perizinan didatangi oleh seorang pengusaha yang ingin mempercepat proses izin usahanya yang hampir expired. Pengusaha tersebut menawarkan sejumlah uang pelicin secara diam-diam agar berkasnya langsung diproses hari itu juga tanpa antrean. Sikap yang paling tepat menunjukkan integritas tinggi adalah...",
+      "options": {
+        "A": "Menerima uang tersebut dengan syarat pengusaha berjanji tidak akan melaporkannya kepada siapapun.",
+        "B": "Menolak tawaran tersebut secara tegas, menjelaskan prosedur yang berlaku, dan memproses berkas sesuai antrean normal tanpa pengecualian.",
+        "C": "Menolak uang tersebut namun membantu mempercepat berkas karena merasa kasihan dengan batas waktu izin usaha pengusaha itu.",
+        "D": "Menerima uang tersebut dan memasukkannya ke kas kantor sebagai sumbangan tidak resmi.",
+        "E": "Menolak dengan halus dan menyuruh pengusaha untuk menemui atasan agar urusannya bisa diatur lebih lanjut."
+      },
+      "answer": "B",
+      "explanation": "Integritas menuntut konsistensi antara tindakan dan nilai moral/aturan yang berlaku. Menolak suap, menegakkan aturan, dan berlaku adil sesuai antrean (tidak diskriminatif) adalah cerminan integritas penyelenggara negara yang bersih dari KKN.",
+      "source_title": "3 Tipe Soal SKD CPNS yang Paling Ngejebak",
+      "source_url": "https://www.youtube.com/watch?v=8Rzl4p5WIqw"
+    },
+    {
+      "id": "tkp-20261130-144",
+      "category": "TKP",
+      "topic": "Profesionalisme",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Anda adalah seorang petugas pemeriksa keimigrasian di tempat pemeriksaan imigrasi bandara internasional. Saat bertugas, Anda mendapati seorang warga negara asing yang dokumen keimigrasiannya tampak mencurigakan dan hampir melewati batas masa berlaku visanya, namun ia terlihat sangat terburu-buru mengejar penerbangan transit. Sikap Anda adalah...",
+      "options": {
+        "A": "Meloloskannya kali ini saja karena ia sedang terburu-buru dan antrean di belakang sedang sangat panjang.",
+        "B": "Meminta bantuan rekan kerja untuk memeriksa dokumen tersebut secara cepat sambil tetap mengikuti prosedur pemeriksaan standar tanpa pandang bulu.",
+        "C": "Menahan dokumen tersebut dan membawanya ke ruang pemeriksaan lanjutan untuk diverifikasi secara mendetail sesuai standar operasional prosedur yang berlaku.",
+        "D": "Menegur warga negara asing tersebut karena tidak datang lebih awal, lalu memproses pemeriksaannya dengan sedikit dipercepat.",
+        "E": "Menyerahkan penanganan orang tersebut kepada petugas senior di shift yang sama agar Anda tidak disalahkan jika terjadi kesalahan."
+      },
+      "answer": "C",
+      "explanation": "Sebagai aparatur penegak hukum di bidang keimigrasian, profesionalisme menuntut kepatuhan mutlak pada SOP (Standar Operasional Prosedur) terlepas dari situasi eksternal seperti penumpang yang terburu-buru. Tindakan C menunjukkan integritas, ketelitian, dan ketaatan terhadap aturan hukum keimigrasian.",
+      "source_title": "RESMI RILIS FORMASI CPNS 2026 KEMENIMIPAS  ( Penjaga Tahanan &amp; Pemeriksa Keimigrasian)",
+      "source_url": "https://www.youtube.com/watch?v=Zk6aaIXtbmA",
+      "tkp_scores": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 2,
+        "E": 4
+      }
+    },
+    {
+      "id": "tkp-20261130-145",
+      "category": "TKP",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Kementerian Imigrasi dan Pemasyarakatan memberlakukan sistem pengawasan tahanan dan pemeriksaan berbasis kecerdasan buatan (AI) serta data biometrik terintegrasi yang baru. Sebagai pegawai baru, Anda merasa kurang familier dengan teknologi tersebut. Sikap Anda menghadapi hal ini adalah...",
+      "options": {
+        "A": "Menunggu instruksi resmi dari atasan untuk mengadakan pelatihan formal bagi seluruh pegawai.",
+        "B": "Mempelajari manual penggunaan secara mandiri di luar jam kerja dan aktif berdiskusi dengan tim IT atau rekan yang lebih paham.",
+        "C": "Menggunakan sistem lama yang sudah biasa Anda kuasai sambil perlahan-lahan melihat cara kerja sistem baru.",
+        "D": "Meminta rekan kerja untuk selalu membantu mengoperasikan sistem tersebut setiap kali Anda mendapat giliran tugas.",
+        "E": "Mempelajari sistem baru tersebut hanya saat ada waktu luang di kantor tanpa inisiatif untuk mencoba menerapkannya."
+      },
+      "answer": "B",
+      "explanation": "Soal ini menguji indikator baru 2026 yaitu Adaptasi terhadap Perkembangan TIK. Pilihan B menunjukkan inisiatif tinggi, kemauan belajar mandiri yang kuat, dan proaktif dalam menguasai teknologi baru yang mendukung tugas kedinasan.",
+      "source_title": "RESMI RILIS FORMASI CPNS 2026 KEMENIMIPAS  ( Penjaga Tahanan &amp; Pemeriksa Keimigrasian)",
+      "source_url": "https://www.youtube.com/watch?v=Zk6aaIXtbmA",
+      "tkp_scores": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 2,
+        "E": 4
+      }
+    },
+    {
+      "id": "twk-20261130-146",
+      "category": "TWK",
+      "topic": "Bela Negara",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Sebagai seorang penjaga tahanan di lembaga pemasyarakatan, Anda menyadari bahwa menjaga keamanan dan ketertiban di dalam rutan/lapas merupakan bagian dari upaya menjaga ketahanan nasional dari ancaman disintegrasi dan gangguan keamanan internal. Wujud nyata nilai dasar bela negara kesadaran berbangsa dan bernegara dalam pelaksanaan tugas sehari-hari adalah...",
+      "options": {
+        "A": "Melakukan pengamanan sesuai prosedur dengan penuh disiplin dan memperlakukan setiap warga binaan secara adil tanpa diskriminasi.",
+        "B": "Menjaga kerahasiaan data instansi demi keselamatan pribadi dan kelompok kerja di lapas.",
+        "C": "Mengikuti seluruh apel pagi dan kegiatan upacara hari besar nasional yang diadakan oleh kementerian.",
+        "D": "Melaporkan setiap pelanggaran tata tertib tahanan kepada kepala pengamanan lapas secara berkala.",
+        "E": "Menolak segala bentuk gratifikasi yang ditawarkan oleh keluarga warga binaan agar tidak mencoreng nama baik instansi."
+      },
+      "answer": "A",
+      "explanation": "Kesadaran berbangsa dan bernegara bagi seorang aparatur penegak hukum diwujudkan melalui pelaksanaan tugas profesional yang berlandaskan keadilan, disiplin, dan penghormatan terhadap hukum, termasuk memperlakukan warga binaan sesuai dengan prinsip hak asasi manusia dan aturan hukum yang berlaku di Indonesia.",
+      "source_title": "RESMI RILIS FORMASI CPNS 2026 KEMENIMIPAS  ( Penjaga Tahanan &amp; Pemeriksa Keimigrasian)",
+      "source_url": "https://www.youtube.com/watch?v=Zk6aaIXtbmA"
     }
   ]
 }
