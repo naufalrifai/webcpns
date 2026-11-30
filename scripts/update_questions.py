@@ -72,8 +72,8 @@ def http_post_json(url: str, payload: dict) -> dict:
         return json.loads(resp.read().decode("utf-8"))
 
 
-def search_youtube_videos(api_key: str, max_per_query: int = 3) -> list[dict]:
-    published_after = (datetime.now(timezone.utc) - timedelta(days=7)).strftime("%Y-%m-%dT%H:%M:%SZ")
+def search_youtube_videos(api_key: str, max_per_query: int = 6) -> list[dict]:
+    published_after = (datetime.now(timezone.utc) - timedelta(days=30)).strftime("%Y-%m-%dT%H:%M:%SZ")
     seen_ids: set[str] = set()
     videos: list[dict] = []
 
@@ -199,7 +199,7 @@ def main() -> int:
     if yt_key:
         videos = search_youtube_videos(yt_key)
         print(f"[INFO] Found {len(videos)} recent YouTube videos.")
-        for vid in videos[:6]:
+        for vid in videos[:12]:
             if vid["url"] in existing_urls:
                 continue
             transcript = fetch_transcript(vid["video_id"])
