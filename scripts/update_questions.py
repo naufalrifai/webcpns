@@ -69,7 +69,7 @@ def http_post_json(url: str, payload: dict) -> dict:
         headers={"Content-Type": "application/json"},
         method="POST",
     )
-    with urllib.request.urlopen(req, timeout=45) as resp:
+    with urllib.request.urlopen(req, timeout=60) as resp:
         return json.loads(resp.read().decode("utf-8"))
 
 
@@ -186,12 +186,12 @@ def call_gemini(api_key: str, models: list[str], user_prompt: str) -> list[dict]
         except urllib.error.HTTPError as exc:
             body = exc.read().decode("utf-8", errors="ignore")[:300]
             print(f"[WARN] Gemini HTTP {exc.code} ({model}): {body}")
-            if exc.code in (400, 403, 404, 429):
+            if exc.code in (400, 403, 404, 429, 500, 502, 503, 504):
                 continue
             return []
         except Exception as exc:
             print(f"[WARN] Gemini call failed ({model}): {exc}")
-            return []
+            continue
     return []
 
 
