@@ -52,6 +52,7 @@ const els = {
   qCategory: document.getElementById("q-category"),
   qTopic: document.getElementById("q-topic"),
   qNewBadge: document.getElementById("q-new-badge"),
+  qSourceBadge: document.getElementById("q-source-badge"),
   qText: document.getElementById("q-text"),
   qVisual: document.getElementById("q-visual"),
   qOptions: document.getElementById("q-options"),
@@ -151,20 +152,41 @@ function updateFilteredCount() {
 }
 
 function renderSources(sources) {
-  if (!sources.length) {
-    els.sourcesList.innerHTML = `<p class="muted">Belum ada sumber YouTube yang ditarik otomatis. Jalankan workflow GitHub Actions untuk mulai menarik soal terbaru.</p>`;
-    return;
+  const qs = state.bank.questions || [];
+  const summaryMap = new Map();
+  for (const q of qs) {
+    const key = q.source_url || q.source_title || "Kurasi Kisi-Kisi 2026";
+    const cur = summaryMap.get(key) || {
+      title: q.source_title || "Kurasi Kisi-Kisi 2026",
+      url: q.source_url || "",
+      count: 0,
+    };
+    cur.count += 1;
+    summaryMap.set(key, cur);
   }
-  els.sourcesList.innerHTML = sources
-    .slice(0, 6)
-    .map(
-      (s) => `
+
+  const ytCards = (sources || []).slice(0, 12).map(
+    (s) => `
       <div class="source-item">
         <a href="${escapeHtml(s.url)}" target="_blank" rel="noopener">${escapeHtml(s.title)}</a>
-        <div class="source-meta">${escapeHtml(s.channel)} • ${formatDate(s.published_at)}</div>
+        <div class="source-meta">YouTube: ${escapeHtml(s.channel)} • ${formatDate(s.published_at)}</div>
       </div>`
-    )
-    .join("");
+  );
+
+  const summaryCards = [...summaryMap.values()]
+    .filter((item) => !item.url)
+    .map(
+      (item) => `
+      <div class="source-item">
+        <strong>${escapeHtml(item.title)}</strong>
+        <div class="source-meta">${item.count} soal aktif di bank soal</div>
+      </div>`
+    );
+
+  const combined = [...ytCards, ...summaryCards];
+  els.sourcesList.innerHTML = combined.length
+    ? combined.join("")
+    : `<p class="muted">Belum ada data sumber.</p>`;
 }
 
 function startQuiz(questions, modeLabel, withTimer = false, isTryout = false) {
@@ -227,6 +249,9 @@ function renderQuestion() {
   els.qCategory.textContent = q.category;
   els.qTopic.textContent = q.topic || "Umum";
   els.qNewBadge.hidden = !q.is_new_2026;
+  els.qSourceBadge.textContent = q.source_url
+    ? `Sumber: YouTube (${q.source_title || "Video"})`
+    : `Sumber: ${q.source_title || "Kisi-Kisi 2026"}`;
   els.qText.textContent = q.question;
 
   if (q.visual) {
