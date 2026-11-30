@@ -1,3 +1,5 @@
+const STORAGE_KEY = "cpns_2026_progress_v1";
+
 const state = {
   bank: { updated_at: "", sources: [], questions: [] },
   activeQuestions: [],
@@ -6,7 +8,28 @@ const state = {
   reviewMode: false,
   timerSeconds: 0,
   timerInterval: null,
+  currentModeIsTryout: false,
 };
+
+function loadProgress() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+    return {
+      tryoutCount: Number(raw.tryoutCount || 0),
+      seenIds: Array.isArray(raw.seenIds) ? raw.seenIds : [],
+    };
+  } catch {
+    return { tryoutCount: 0, seenIds: [] };
+  }
+}
+
+function saveProgress(progress) {
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
+  } catch {
+    // Abaikan jika storage penuh/diblokir
+  }
+}
 
 const els = {
   homeView: document.getElementById("home-view"),
@@ -112,7 +135,7 @@ function renderSources(sources) {
     .join("");
 }
 
-function startQuiz(questions, modeLabel, withTimer = false) {
+function startQuiz(questions, modeLabel, withTimer = false, isTryout = false) {
   if (!questions.length) {
     alert("Tidak ada soal yang cocok dengan filter.");
     return;
@@ -121,6 +144,7 @@ function startQuiz(questions, modeLabel, withTimer = false) {
   state.currentIndex = 0;
   state.answers = {};
   state.reviewMode = false;
+  state.currentModeIsTryout = isTryout;
   els.quizModeBadge.textContent = modeLabel;
 
   stopTimer();
@@ -277,6 +301,17 @@ function finishQuiz() {
   els.resStatusBadge.style.background = passed ? "#dcfce7" : "#fee2e2";
   els.resStatusBadge.style.color = passed ? "#15803d" : "#b91c1c";
 
+  const progress = loadProgress();
+  const seenSet = new Set(progress.seenIds);
+  for (const q of state.activeQuestions) {
+    seenSet.add(q.id);
+  }
+  progress.seenIds = [...seenSet];
+  if (state.currentModeIsTryout) {
+    progress.tryoutCount += 1;
+  }
+  saveProgress(progress);
+
   switchView("result");
 }
 
@@ -314,8 +349,13 @@ document.getElementById("btn-start-daily").addEventListener("click", () => {
 });
 
 function pickCatSet(questions) {
-  const sortNewest = (arr) =>
-    [...arr].sort((a, b) => (b.added_at || "").localeCompare(a.added_at || ""));
+  const seenSet = new Set(loadProgress().seenIds);
+  const sortNewestUnseenFirst = (arr) =>
+    [...arr].sort((a, b) => {
+      const unseenDiff = Number(seenSet.has(a.id)) - Number(seenSet.has(b.id));
+      if (unseenDiff !== 0) return unseenDiff;
+      return (b.added_at || "").localeCompare(a.added_at || "");
+    });
   const shuffle = (arr) => {
     const copy = [...arr];
     for (let i = copy.length - 1; i > 0; i -= 1) {
@@ -324,16 +364,23 @@ function pickCatSet(questions) {
     }
     return copy;
   };
-  const twk = shuffle(sortNewest(questions.filter((q) => q.category === "TWK")).slice(0, 60)).slice(0, 30);
-  const tiu = shuffle(sortNewest(questions.filter((q) => q.category === "TIU")).slice(0, 70)).slice(0, 35);
-  const tkp = shuffle(sortNewest(questions.filter((q) => q.category === "TKP")).slice(0, 90)).slice(0, 45);
-  return [...twk, ...tiu, ...tkp];
+  const pickQuota = (cat, quota) => {
+    const ordered = sortNewestUnseenFirst(questions.filter((q) => q.category === cat));
+    const unseen = shuffle(ordered.filter((q) => !seenSet.has(q.id)));
+    const seen = shuffle(ordered.filter((q) => seenSet.has(q.id)));
+    return [...unseen, ...seen].slice(0, quota);
+  };
+  return [...pickQuota("TWK", 30), ...pickQuota("TIU", 35), ...pickQuota("TKP", 45)];
 }
 
-document.getElementById("btn-start-tryout").addEventListener("click", () => {
+function launchNextTryout() {
+  const nextNum = loadProgress().tryoutCount + 1;
   const catSet = pickCatSet(state.bank.questions || []);
-  startQuiz(catSet, `Simulasi CAT (${catSet.length} Soal)`, true);
-});
+  startQuiz(catSet, `Tryout #${nextNum} (${catSet.length} Soal)`, true, true);
+}
+
+document.getElementById("btn-start-tryout").addEventListener("click", launchNextTryout);
+document.getElementById("btn-next-tryout").addEventListener("click", launchNextTryout);
 
 document.getElementById("btn-start-filtered").addEventListener("click", () => {
   startQuiz(getFilteredQuestions(), "Latihan Filter", false);
