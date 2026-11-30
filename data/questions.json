@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T05:00:00+07:00",
+  "updated_at": "2026-11-30T11:15:00+07:00",
   "sources": [],
   "questions": [
     {
@@ -8,55 +8,568 @@
       "topic": "Empat Konsensus Kebangsaan",
       "is_new_2026": true,
       "added_at": "2026-11-30",
-      "question": "Dalam rapat musyawarah desa mengenai pembangunan fasilitas umum, terjadi perbedaan pendapat tajam antara dua kelompok warga. Kepala desa mengajak seluruh peserta kembali merujuk pada semangat persatuan dan menghormati hak setiap warga tanpa memaksakan kehendak mayoritas secara sepihak. Sikap kepala desa tersebut mencerminkan pengamalan Empat Konsensus Kebangsaan, khususnya...",
+      "question": "Dalam menghadapi musyawarah pembangunan balai warga yang menemui jalan buntu antara dua RW, sikap aparatur negara yang paling sesuai dengan Empat Konsensus Kebangsaan adalah...",
       "options": {
-        "A": "Prinsip sentralisasi kekuasaan agar keputusan cepat diambil",
-        "B": "Sila keempat Pancasila yang mengutamakan hikmat kebijaksanaan dalam permusyawaratan",
-        "C": "Pasal 18B UUD 1945 tentang otonomi khusus daerah perbatasan",
-        "D": "Asas keseragaman budaya agar tidak muncul perbedaan pendapat",
-        "E": "Hak prerogatif kepala daerah dalam menentukan anggaran desa"
+        "A": "Mengutamakan kepentingan kelompok mayoritas agar keputusan cepat selesai",
+        "B": "Berpegang pada prinsip mengutamakan musyawarah mufakat dengan hikmat kebijaksanaan (Sila ke-4)",
+        "C": "Menyerahkan sepenuhnya kepada pihak luar tanpa mekanisme hukum",
+        "D": "Menunda penyelesaian masalah hingga masyarakat melupakannya",
+        "E": "Membatasi partisipasi warga dalam setiap pengambilan keputusan"
       },
       "answer": "B",
-      "explanation": "Mengutamakan musyawarah mufakat, menghormati hak peserta, dan tidak memaksakan kehendak merupakan wujud nyata Sila ke-4 Pancasila dalam bingkai Empat Konsensus Kebangsaan.",
-      "source_title": "Kurasi Kisi-Kisi KepmenPANRB No. 674/2026",
+      "explanation": "Kasus ini menguji pemahaman Pancasila Sila ke-4 sebagai bagian dari Empat Konsensus Kebangsaan (Pancasila, UUD 1945, NKRI, Bhinneka Tunggal Ika).",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
       "source_url": ""
     },
     {
       "id": "twk-2026-002",
       "category": "TWK",
-      "topic": "Bahasa Indonesia",
+      "topic": "Empat Konsensus Kebangsaan",
       "is_new_2026": true,
       "added_at": "2026-11-30",
-      "question": "Bacalah paragraf berikut!\n\"Transformasi digital pada layanan publik menuntut aparatur sipil negara tidak hanya cakap mengoperasikan perangkat lunak, tetapi juga mampu menjaga keamanan data masyarakat. Tanpa literasi keamanan siber yang memadai, percepatan layanan justru berpotensi menimbulkan kerentanan kebocoran data pribadi.\"\n\nGagasan utama paragraf tersebut adalah...",
+      "question": "Dalam menghadapi penolakan warga terhadap pendirian fasilitas umum karena perbedaan latar belakang suku, sikap aparatur negara yang paling sesuai dengan Empat Konsensus Kebangsaan adalah...",
       "options": {
-        "A": "Perangkat lunak layanan publik harus diganti secara berkala",
-        "B": "Masyarakat wajib memahami cara kerja sistem keamanan siber",
-        "C": "Transformasi digital layanan publik harus diimbangi literasi keamanan data oleh ASN",
-        "D": "Kebocoran data pribadi hanya disebabkan oleh kesalahan perangkat keras",
-        "E": "Percepatan layanan publik sebaiknya ditunda hingga seluruh ASN mahir teknologi"
+        "A": "Mengutamakan kepentingan kelompok mayoritas agar keputusan cepat selesai",
+        "B": "Berpegang pada prinsip menjaga persatuan dan menghormati keberagaman dalam bingkai Bhinneka Tunggal Ika",
+        "C": "Menyerahkan sepenuhnya kepada pihak luar tanpa mekanisme hukum",
+        "D": "Menunda penyelesaian masalah hingga masyarakat melupakannya",
+        "E": "Membatasi partisipasi warga dalam setiap pengambilan keputusan"
       },
-      "answer": "C",
-      "explanation": "Subtes Bahasa Indonesia pada SKD 2026 menekankan pemahaman serta analisis bacaan. Kalimat pertama dan kedua menegaskan bahwa kecakapan digital ASN harus disertai literasi keamanan siber agar tidak memicu kebocoran data.",
-      "source_title": "Kurasi Kisi-Kisi KepmenPANRB No. 674/2026",
+      "answer": "B",
+      "explanation": "Kasus ini menguji pemahaman Bhinneka Tunggal Ika sebagai bagian dari Empat Konsensus Kebangsaan (Pancasila, UUD 1945, NKRI, Bhinneka Tunggal Ika).",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
       "source_url": ""
     },
     {
       "id": "twk-2026-003",
       "category": "TWK",
+      "topic": "Empat Konsensus Kebangsaan",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Dalam menghadapi penerapan kebijakan daerah yang bertentangan dengan peraturan perundang-undangan nasional, sikap aparatur negara yang paling sesuai dengan Empat Konsensus Kebangsaan adalah...",
+      "options": {
+        "A": "Mengutamakan kepentingan kelompok mayoritas agar keputusan cepat selesai",
+        "B": "Berpegang pada prinsip menegakkan supremasi UUD 1945 dan hierarki hukum dalam NKRI",
+        "C": "Menyerahkan sepenuhnya kepada pihak luar tanpa mekanisme hukum",
+        "D": "Menunda penyelesaian masalah hingga masyarakat melupakannya",
+        "E": "Membatasi partisipasi warga dalam setiap pengambilan keputusan"
+      },
+      "answer": "B",
+      "explanation": "Kasus ini menguji pemahaman UUD 1945 & NKRI sebagai bagian dari Empat Konsensus Kebangsaan (Pancasila, UUD 1945, NKRI, Bhinneka Tunggal Ika).",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "twk-2026-004",
+      "category": "TWK",
+      "topic": "Empat Konsensus Kebangsaan",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Dalam menghadapi distribusi bantuan sosial yang hanya difokuskan pada kelompok tertentu oleh oknum perangkat, sikap aparatur negara yang paling sesuai dengan Empat Konsensus Kebangsaan adalah...",
+      "options": {
+        "A": "Mengutamakan kepentingan kelompok mayoritas agar keputusan cepat selesai",
+        "B": "Berpegang pada prinsip mewujudkan keadilan sosial bagi seluruh rakyat tanpa diskriminasi (Sila ke-5)",
+        "C": "Menyerahkan sepenuhnya kepada pihak luar tanpa mekanisme hukum",
+        "D": "Menunda penyelesaian masalah hingga masyarakat melupakannya",
+        "E": "Membatasi partisipasi warga dalam setiap pengambilan keputusan"
+      },
+      "answer": "B",
+      "explanation": "Kasus ini menguji pemahaman Pancasila Sila ke-5 sebagai bagian dari Empat Konsensus Kebangsaan (Pancasila, UUD 1945, NKRI, Bhinneka Tunggal Ika).",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "twk-2026-005",
+      "category": "TWK",
+      "topic": "Empat Konsensus Kebangsaan",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Dalam menghadapi konflik antarwarga akibat ujaran kebencian bernuansa SARA di media sosial, sikap aparatur negara yang paling sesuai dengan Empat Konsensus Kebangsaan adalah...",
+      "options": {
+        "A": "Mengutamakan kepentingan kelompok mayoritas agar keputusan cepat selesai",
+        "B": "Berpegang pada prinsip mengedepankan toleransi dan persatuan nasional sesuai Sila ke-3",
+        "C": "Menyerahkan sepenuhnya kepada pihak luar tanpa mekanisme hukum",
+        "D": "Menunda penyelesaian masalah hingga masyarakat melupakannya",
+        "E": "Membatasi partisipasi warga dalam setiap pengambilan keputusan"
+      },
+      "answer": "B",
+      "explanation": "Kasus ini menguji pemahaman Pancasila Sila ke-3 sebagai bagian dari Empat Konsensus Kebangsaan (Pancasila, UUD 1945, NKRI, Bhinneka Tunggal Ika).",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "twk-2026-006",
+      "category": "TWK",
+      "topic": "Empat Konsensus Kebangsaan",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Dalam menghadapi upaya sekelompok pihak mengganti dasar negara dengan ideologi lain di ruang publik, sikap aparatur negara yang paling sesuai dengan Empat Konsensus Kebangsaan adalah...",
+      "options": {
+        "A": "Mengutamakan kepentingan kelompok mayoritas agar keputusan cepat selesai",
+        "B": "Berpegang pada prinsip mempertahankan Pancasila sebagai dasar dan ideologi negara yang final",
+        "C": "Menyerahkan sepenuhnya kepada pihak luar tanpa mekanisme hukum",
+        "D": "Menunda penyelesaian masalah hingga masyarakat melupakannya",
+        "E": "Membatasi partisipasi warga dalam setiap pengambilan keputusan"
+      },
+      "answer": "B",
+      "explanation": "Kasus ini menguji pemahaman Empat Konsensus Kebangsaan sebagai bagian dari Empat Konsensus Kebangsaan (Pancasila, UUD 1945, NKRI, Bhinneka Tunggal Ika).",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "twk-2026-007",
+      "category": "TWK",
+      "topic": "Bahasa Indonesia",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "\"Digitalisasi arsip kepegawaian mempercepat pencarian dokumen hingga 70%, namun tetap memerlukan pencadangan berkala agar data tidak hilang saat gangguan sistem.\"\n\nSimpulan paling tepat dari kalimat tersebut adalah...",
+      "options": {
+        "A": "Seluruh arsip fisik harus segera dimusnahkan tanpa proses verifikasi",
+        "B": "Digitalisasi arsip meningkatkan efisiensi pencarian dokumen tetapi harus disertai backup rutin",
+        "C": "Menyisipkan opini pribadi yang emosional dalam setiap paragraf",
+        "D": "Mengabaikan tanda baca selama maksud kalimat masih bisa ditebak",
+        "E": "Menggunakan bahasa percakapan santai agar lebih akrab"
+      },
+      "answer": "B",
+      "explanation": "Kalimat majemuk pertentangan ('namun') menekankan manfaat efisiensi sekaligus syarat pencadangan berkala.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "twk-2026-008",
+      "category": "TWK",
+      "topic": "Bahasa Indonesia",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Manakah penulisan kalimat efektif dan sesuai EYD V yang paling tepat untuk surat dinas?",
+      "options": {
+        "A": "Menggunakan istilah asing sebanyak mungkin agar terlihat modern",
+        "B": "Sehubungan dengan akan dilaksanakannya rapat koordinasi, kami mengundang Bapak/Ibu untuk hadir.",
+        "C": "Menyisipkan opini pribadi yang emosional dalam setiap paragraf",
+        "D": "Mengabaikan tanda baca selama maksud kalimat masih bisa ditebak",
+        "E": "Menggunakan bahasa percakapan santai agar lebih akrab"
+      },
+      "answer": "B",
+      "explanation": "Kalimat ini hemat kata, memiliki subjek dan predikat jelas, serta tidak mengandung pleonasme seperti 'para bapak-bapak'.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "twk-2026-009",
+      "category": "TWK",
+      "topic": "Bahasa Indonesia",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "\"Peningkatan literasi digital ASN bukan sekadar kemampuan memakai aplikasi perkantoran, melainkan juga kesadaran menjaga etika komunikasi dan keamanan informasi negara.\"\n\nIde pokok paragraf di atas adalah...",
+      "options": {
+        "A": "Menggunakan istilah asing sebanyak mungkin agar terlihat modern",
+        "B": "Literasi digital ASN mencakup etika komunikasi dan keamanan informasi, bukan hanya teknis aplikasi",
+        "C": "Menyisipkan opini pribadi yang emosional dalam setiap paragraf",
+        "D": "Mengabaikan tanda baca selama maksud kalimat masih bisa ditebak",
+        "E": "Menggunakan bahasa percakapan santai agar lebih akrab"
+      },
+      "answer": "B",
+      "explanation": "Ide pokok terletak pada penegasan definisi literasi digital ASN yang utuh.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "twk-2026-010",
+      "category": "TWK",
+      "topic": "Bahasa Indonesia",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Manakah penggunaan kata baku yang seluruhnya benar?",
+      "options": {
+        "A": "Menggunakan istilah asing sebanyak mungkin agar terlihat modern",
+        "B": "Analisis, efektivitas, sistem, risiko, apotek",
+        "C": "Menyisipkan opini pribadi yang emosional dalam setiap paragraf",
+        "D": "Mengabaikan tanda baca selama maksud kalimat masih bisa ditebak",
+        "E": "Menggunakan bahasa percakapan santai agar lebih akrab"
+      },
+      "answer": "B",
+      "explanation": "Bentuk baku menurut KBBI adalah analisis (bukan analisa), efektivitas (bukan efektifitas), sistem (bukan sistim), risiko (bukan resiko), apotek (bukan apotik).",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "twk-2026-011",
+      "category": "TWK",
+      "topic": "Bahasa Indonesia",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "\"Meskipun anggaran pelatihan terbatas, instansi tersebut berhasil meningkatkan kompetensi pegawainya melalui skema berbagi pengetahuan internal.\"\n\nHubungan antar-klausa dalam kalimat tersebut menyatakan...",
+      "options": {
+        "A": "Menggunakan istilah asing sebanyak mungkin agar terlihat modern",
+        "B": "Hubungan konsesif (pertentangan antara keterbatasan anggaran dan keberhasilan program)",
+        "C": "Menyisipkan opini pribadi yang emosional dalam setiap paragraf",
+        "D": "Mengabaikan tanda baca selama maksud kalimat masih bisa ditebak",
+        "E": "Menggunakan bahasa percakapan santai agar lebih akrab"
+      },
+      "answer": "B",
+      "explanation": "Konjungsi 'meskipun' menandai hubungan konsesif.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "twk-2026-012",
+      "category": "TWK",
+      "topic": "Bahasa Indonesia",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Dalam penyusunan laporan evaluasi kinerja, penggunaan bahasa Indonesia yang baik menuntut penyajian data secara...",
+      "options": {
+        "A": "Menggunakan istilah asing sebanyak mungkin agar terlihat modern",
+        "B": "Objektif, lugas, sistematis, dan bebas dari makna ganda",
+        "C": "Menyisipkan opini pribadi yang emosional dalam setiap paragraf",
+        "D": "Mengabaikan tanda baca selama maksud kalimat masih bisa ditebak",
+        "E": "Menggunakan bahasa percakapan santai agar lebih akrab"
+      },
+      "answer": "B",
+      "explanation": "Ragam bahasa resmi/ilmiah pada laporan dinas harus objektif, lugas, dan tidak ambigu.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "twk-2026-013",
+      "category": "TWK",
+      "topic": "Nasionalisme",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Seorang ASN membiasakan diri mengutamakan produk UMKM dalam negeri saat pengadaan ATK kantor. Perilaku tersebut mencerminkan nilai nasionalisme karena...",
+      "options": {
+        "A": "Bertujuan mencari pujian dari pimpinan unit kerja",
+        "B": "Berorientasi pada kepentingan bangsa dan mendukung kemandirian ekonomi nasional",
+        "C": "Mengikuti tren sementara tanpa pemahaman nilai",
+        "D": "Menolak seluruh bentuk kerja sama internasional",
+        "E": "Mengutamakan keuntungan pribadi di atas tugas negara"
+      },
+      "answer": "B",
+      "explanation": "Nasionalisme ASN diwujudkan melalui tindakan nyata yang mendukung kemandirian ekonomi nasional.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "twk-2026-014",
+      "category": "TWK",
+      "topic": "Nasionalisme",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Seorang ASN membiasakan diri melayani seluruh pemohon layanan tanpa membedakan asal daerah atau status sosial. Perilaku tersebut mencerminkan nilai nasionalisme karena...",
+      "options": {
+        "A": "Bertujuan mencari pujian dari pimpinan unit kerja",
+        "B": "Berorientasi pada kepentingan bangsa dan menjunjung tinggi persamaan derajat warga negara",
+        "C": "Mengikuti tren sementara tanpa pemahaman nilai",
+        "D": "Menolak seluruh bentuk kerja sama internasional",
+        "E": "Mengutamakan keuntungan pribadi di atas tugas negara"
+      },
+      "answer": "B",
+      "explanation": "Nasionalisme ASN diwujudkan melalui tindakan nyata yang menjunjung tinggi persamaan derajat warga negara.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "twk-2026-015",
+      "category": "TWK",
+      "topic": "Nasionalisme",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Seorang ASN membiasakan diri menggunakan bahasa Indonesia dengan baik dalam forum resmi lintas daerah. Perilaku tersebut mencerminkan nilai nasionalisme karena...",
+      "options": {
+        "A": "Bertujuan mencari pujian dari pimpinan unit kerja",
+        "B": "Berorientasi pada kepentingan bangsa dan memperkuat identitas pemersatu bangsa",
+        "C": "Mengikuti tren sementara tanpa pemahaman nilai",
+        "D": "Menolak seluruh bentuk kerja sama internasional",
+        "E": "Mengutamakan keuntungan pribadi di atas tugas negara"
+      },
+      "answer": "B",
+      "explanation": "Nasionalisme ASN diwujudkan melalui tindakan nyata yang memperkuat identitas pemersatu bangsa.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "twk-2026-016",
+      "category": "TWK",
+      "topic": "Nasionalisme",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Seorang ASN membiasakan diri menghargai tradisi lokal daerah penempatan sambil tetap menjalankan aturan nasional. Perilaku tersebut mencerminkan nilai nasionalisme karena...",
+      "options": {
+        "A": "Bertujuan mencari pujian dari pimpinan unit kerja",
+        "B": "Berorientasi pada kepentingan bangsa dan merawat kebhinekaan dalam semangat nasionalisme",
+        "C": "Mengikuti tren sementara tanpa pemahaman nilai",
+        "D": "Menolak seluruh bentuk kerja sama internasional",
+        "E": "Mengutamakan keuntungan pribadi di atas tugas negara"
+      },
+      "answer": "B",
+      "explanation": "Nasionalisme ASN diwujudkan melalui tindakan nyata yang merawat kebhinekaan dalam semangat nasionalisme.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "twk-2026-017",
+      "category": "TWK",
+      "topic": "Nasionalisme",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Seorang ASN membiasakan diri melawan hoaks yang memecah belah persatuan masyarakat dengan klarifikasi berbasis fakta. Perilaku tersebut mencerminkan nilai nasionalisme karena...",
+      "options": {
+        "A": "Bertujuan mencari pujian dari pimpinan unit kerja",
+        "B": "Berorientasi pada kepentingan bangsa dan menjaga keutuhan dan stabilitas nasional",
+        "C": "Mengikuti tren sementara tanpa pemahaman nilai",
+        "D": "Menolak seluruh bentuk kerja sama internasional",
+        "E": "Mengutamakan keuntungan pribadi di atas tugas negara"
+      },
+      "answer": "B",
+      "explanation": "Nasionalisme ASN diwujudkan melalui tindakan nyata yang menjaga keutuhan dan stabilitas nasional.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "twk-2026-018",
+      "category": "TWK",
+      "topic": "Nasionalisme",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Seorang ASN membiasakan diri berpartisipasi aktif dalam kegiatan gotong royong di lingkungan tempat tinggal. Perilaku tersebut mencerminkan nilai nasionalisme karena...",
+      "options": {
+        "A": "Bertujuan mencari pujian dari pimpinan unit kerja",
+        "B": "Berorientasi pada kepentingan bangsa dan menghidupkan nilai kebersamaan dan solidaritas bangsa",
+        "C": "Mengikuti tren sementara tanpa pemahaman nilai",
+        "D": "Menolak seluruh bentuk kerja sama internasional",
+        "E": "Mengutamakan keuntungan pribadi di atas tugas negara"
+      },
+      "answer": "B",
+      "explanation": "Nasionalisme ASN diwujudkan melalui tindakan nyata yang menghidupkan nilai kebersamaan dan solidaritas bangsa.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "twk-2026-019",
+      "category": "TWK",
       "topic": "Integritas",
       "is_new_2026": false,
       "added_at": "2026-11-30",
-      "question": "Seorang panitia pengadaan barang di instansi pemerintah ditawari bingkisan bernilai jutaan rupiah oleh salah satu vendor peserta tender sebelum pengumuman pemenang. Sikap paling tepat yang mencerminkan nilai integritas ASN adalah...",
+      "question": "Tindakan seorang pegawai yang menolak pemberian uang terima kasih dari pemohon layanan yang sudah selesai dibantu merupakan wujud nyata nilai integritas, yaitu...",
       "options": {
-        "A": "Menerima bingkisan tersebut lalu menyumbangkannya ke panti asuhan",
-        "B": "Menolak secara tegas, mendokumentasikan kejadian, dan melaporkannya ke Unit Pengendalian Gratifikasi",
-        "C": "Menerima bingkisan sambil berjanji tetap menilai proposal secara objektif",
-        "D": "Menyuruh staf lain yang menerima agar tidak tercatat atas nama pribadi",
-        "E": "Menunda penolakan sampai pengumuman pemenang tender selesai"
+        "A": "Sikap permisif terhadap pelanggaran kecil di kantor",
+        "B": "Komitmen moral untuk menjaga kejujuran dan menolak segala bentuk gratifikasi",
+        "C": "Upaya menghindari beban pekerjaan tambahan",
+        "D": "Kepatuhan semu hanya saat ada pemeriksaan atasan",
+        "E": "Kebiasaan menunda pelaporan agar tidak merepotkan"
       },
       "answer": "B",
-      "explanation": "Integritas menuntut penolakan gratifikasi yang berhubungan dengan jabatan serta pelaporan transparan sesuai mekanisme pengendalian gratifikasi.",
-      "source_title": "Kurasi Kisi-Kisi KepmenPANRB No. 674/2026",
+      "explanation": "Integritas menuntut konsistensi moral untuk menjaga kejujuran dan menolak segala bentuk gratifikasi.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "twk-2026-020",
+      "category": "TWK",
+      "topic": "Integritas",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Tindakan seorang pegawai yang mengakui kesalahan input data kepada atasan dan segera memperbaikinya sesuai prosedur merupakan wujud nyata nilai integritas, yaitu...",
+      "options": {
+        "A": "Sikap permisif terhadap pelanggaran kecil di kantor",
+        "B": "Komitmen moral untuk bertanggung jawab dan jujur atas kinerja sendiri",
+        "C": "Upaya menghindari beban pekerjaan tambahan",
+        "D": "Kepatuhan semu hanya saat ada pemeriksaan atasan",
+        "E": "Kebiasaan menunda pelaporan agar tidak merepotkan"
+      },
+      "answer": "B",
+      "explanation": "Integritas menuntut konsistensi moral untuk bertanggung jawab dan jujur atas kinerja sendiri.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "twk-2026-021",
+      "category": "TWK",
+      "topic": "Integritas",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Tindakan seorang pegawai yang tidak menggunakan kendaraan dinas untuk keperluan liburan keluarga di akhir pekan merupakan wujud nyata nilai integritas, yaitu...",
+      "options": {
+        "A": "Sikap permisif terhadap pelanggaran kecil di kantor",
+        "B": "Komitmen moral untuk memisahkan aset negara dari kepentingan pribadi",
+        "C": "Upaya menghindari beban pekerjaan tambahan",
+        "D": "Kepatuhan semu hanya saat ada pemeriksaan atasan",
+        "E": "Kebiasaan menunda pelaporan agar tidak merepotkan"
+      },
+      "answer": "B",
+      "explanation": "Integritas menuntut konsistensi moral untuk memisahkan aset negara dari kepentingan pribadi.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "twk-2026-022",
+      "category": "TWK",
+      "topic": "Integritas",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Tindakan seorang pegawai yang menjaga kerahasiaan data pribadi pelamar/warga yang dikelola di sistem instansi merupakan wujud nyata nilai integritas, yaitu...",
+      "options": {
+        "A": "Sikap permisif terhadap pelanggaran kecil di kantor",
+        "B": "Komitmen moral untuk memegang teguh amanah dan etika profesi ASN",
+        "C": "Upaya menghindari beban pekerjaan tambahan",
+        "D": "Kepatuhan semu hanya saat ada pemeriksaan atasan",
+        "E": "Kebiasaan menunda pelaporan agar tidak merepotkan"
+      },
+      "answer": "B",
+      "explanation": "Integritas menuntut konsistensi moral untuk memegang teguh amanah dan etika profesi ASN.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "twk-2026-023",
+      "category": "TWK",
+      "topic": "Integritas",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Tindakan seorang pegawai yang melaporkan dugaan penyimpangan anggaran melalui saluran whistleblowing resmi merupakan wujud nyata nilai integritas, yaitu...",
+      "options": {
+        "A": "Sikap permisif terhadap pelanggaran kecil di kantor",
+        "B": "Komitmen moral untuk berani menegakkan kebenaran dan antikorupsi",
+        "C": "Upaya menghindari beban pekerjaan tambahan",
+        "D": "Kepatuhan semu hanya saat ada pemeriksaan atasan",
+        "E": "Kebiasaan menunda pelaporan agar tidak merepotkan"
+      },
+      "answer": "B",
+      "explanation": "Integritas menuntut konsistensi moral untuk berani menegakkan kebenaran dan antikorupsi.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "twk-2026-024",
+      "category": "TWK",
+      "topic": "Integritas",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Tindakan seorang pegawai yang datang tepat waktu dan menyelesaikan target kerja meski tidak diawasi langsung oleh pimpinan merupakan wujud nyata nilai integritas, yaitu...",
+      "options": {
+        "A": "Sikap permisif terhadap pelanggaran kecil di kantor",
+        "B": "Komitmen moral untuk konsisten antara ucapan, aturan, dan tindakan",
+        "C": "Upaya menghindari beban pekerjaan tambahan",
+        "D": "Kepatuhan semu hanya saat ada pemeriksaan atasan",
+        "E": "Kebiasaan menunda pelaporan agar tidak merepotkan"
+      },
+      "answer": "B",
+      "explanation": "Integritas menuntut konsistensi moral untuk konsisten antara ucapan, aturan, dan tindakan.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "twk-2026-025",
+      "category": "TWK",
+      "topic": "Bela Negara",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Dalam konteks kekinian, upaya warga negara dan ASN dengan cara meningkatkan kompetensi keamanan siber untuk melindungi layanan digital pemerintah termasuk implementasi Bela Negara karena menunjukkan...",
+      "options": {
+        "A": "Kewajiban militer semata bagi aparat bersenjata",
+        "B": "Peran aktif sesuai kapasitas dalam kesiapsiagaan menghadapi ancaman non-militer di era digital",
+        "C": "Sikap apatis terhadap ancaman yang tidak terlihat",
+        "D": "Ketergantungan penuh pada bantuan negara lain",
+        "E": "Penolakan terhadap perkembangan ilmu pengetahuan"
+      },
+      "answer": "B",
+      "explanation": "Bela Negara tidak hanya bersifat fisik/militer, melainkan juga kesiapsiagaan menghadapi ancaman non-militer di era digital.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "twk-2026-026",
+      "category": "TWK",
+      "topic": "Bela Negara",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Dalam konteks kekinian, upaya warga negara dan ASN dengan cara membayar pajak tepat waktu serta mengajak masyarakat taat aturan perpajakan termasuk implementasi Bela Negara karena menunjukkan...",
+      "options": {
+        "A": "Kewajiban militer semata bagi aparat bersenjata",
+        "B": "Peran aktif sesuai kapasitas dalam kontribusi nyata mendukung ketahanan ekonomi negara",
+        "C": "Sikap apatis terhadap ancaman yang tidak terlihat",
+        "D": "Ketergantungan penuh pada bantuan negara lain",
+        "E": "Penolakan terhadap perkembangan ilmu pengetahuan"
+      },
+      "answer": "B",
+      "explanation": "Bela Negara tidak hanya bersifat fisik/militer, melainkan juga kontribusi nyata mendukung ketahanan ekonomi negara.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "twk-2026-027",
+      "category": "TWK",
+      "topic": "Bela Negara",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Dalam konteks kekinian, upaya warga negara dan ASN dengan cara siap ditempatkan di daerah terpencil atau perbatasan untuk pemerataan pelayanan termasuk implementasi Bela Negara karena menunjukkan...",
+      "options": {
+        "A": "Kewajiban militer semata bagi aparat bersenjata",
+        "B": "Peran aktif sesuai kapasitas dalam rela berkorban demi kedaulatan dan kemajuan seluruh wilayah NKRI",
+        "C": "Sikap apatis terhadap ancaman yang tidak terlihat",
+        "D": "Ketergantungan penuh pada bantuan negara lain",
+        "E": "Penolakan terhadap perkembangan ilmu pengetahuan"
+      },
+      "answer": "B",
+      "explanation": "Bela Negara tidak hanya bersifat fisik/militer, melainkan juga rela berkorban demi kedaulatan dan kemajuan seluruh wilayah NKRI.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "twk-2026-028",
+      "category": "TWK",
+      "topic": "Bela Negara",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Dalam konteks kekinian, upaya warga negara dan ASN dengan cara menjaga kelestarian lingkungan kerja dan mencegah pemborosan energi di kantor termasuk implementasi Bela Negara karena menunjukkan...",
+      "options": {
+        "A": "Kewajiban militer semata bagi aparat bersenjata",
+        "B": "Peran aktif sesuai kapasitas dalam kepedulian terhadap keberlanjutan sumber daya bangsa",
+        "C": "Sikap apatis terhadap ancaman yang tidak terlihat",
+        "D": "Ketergantungan penuh pada bantuan negara lain",
+        "E": "Penolakan terhadap perkembangan ilmu pengetahuan"
+      },
+      "answer": "B",
+      "explanation": "Bela Negara tidak hanya bersifat fisik/militer, melainkan juga kepedulian terhadap keberlanjutan sumber daya bangsa.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "twk-2026-029",
+      "category": "TWK",
+      "topic": "Bela Negara",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Dalam konteks kekinian, upaya warga negara dan ASN dengan cara menolak segala bentuk ajaran ekstremisme yang mengancam ideologi Pancasila termasuk implementasi Bela Negara karena menunjukkan...",
+      "options": {
+        "A": "Kewajiban militer semata bagi aparat bersenjata",
+        "B": "Peran aktif sesuai kapasitas dalam kesetiaan pada Pancasila sebagai ideologi negara",
+        "C": "Sikap apatis terhadap ancaman yang tidak terlihat",
+        "D": "Ketergantungan penuh pada bantuan negara lain",
+        "E": "Penolakan terhadap perkembangan ilmu pengetahuan"
+      },
+      "answer": "B",
+      "explanation": "Bela Negara tidak hanya bersifat fisik/militer, melainkan juga kesetiaan pada Pancasila sebagai ideologi negara.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "twk-2026-030",
+      "category": "TWK",
+      "topic": "Bela Negara",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Dalam konteks kekinian, upaya warga negara dan ASN dengan cara aktif menjadi relawan edukasi mitigasi bencana di wilayah rawan termasuk implementasi Bela Negara karena menunjukkan...",
+      "options": {
+        "A": "Kewajiban militer semata bagi aparat bersenjata",
+        "B": "Peran aktif sesuai kapasitas dalam pengabdian sesuai profesi dan kemampuan untuk keselamatan bangsa",
+        "C": "Sikap apatis terhadap ancaman yang tidak terlihat",
+        "D": "Ketergantungan penuh pada bantuan negara lain",
+        "E": "Penolakan terhadap perkembangan ilmu pengetahuan"
+      },
+      "answer": "B",
+      "explanation": "Bela Negara tidak hanya bersifat fisik/militer, melainkan juga pengabdian sesuai profesi dan kemampuan untuk keselamatan bangsa.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
       "source_url": ""
     },
     {
@@ -65,56 +578,669 @@
       "topic": "Penalaran Induktif",
       "is_new_2026": true,
       "added_at": "2026-11-30",
-      "question": "Perhatikan data pengamatan berikut:\n- Kota A menerapkan sistem antrean daring dan waktu tunggu layanan turun 40%.\n- Kota B menerapkan sistem antrean daring dan waktu tunggu layanan turun 35%.\n- Kota C menerapkan sistem antrean daring dan waktu tunggu layanan turun 42%.\n\nSimpulan induktif yang paling tepat berdasarkan data tersebut adalah...",
+      "question": "Pengamatan di 4 puskesmas menunjukkan:\n- Puskesmas 1 membuka pendaftaran online dan antrean berkurang 35%.\n- Puskesmas 2 membuka pendaftaran online dan antrean berkurang 40%.\n- Puskesmas 3 membuka pendaftaran online dan antrean berkurang 38%.\n- Puskesmas 4 membuka pendaftaran online dan antrean berkurang 42%.\n\nSimpulan induktif yang paling tepat adalah...",
       "options": {
-        "A": "Semua kota di Indonesia pasti sudah memiliki sistem antrean daring",
-        "B": "Penerapan sistem antrean daring cenderung efektif menurunkan waktu tunggu layanan",
-        "C": "Kota C memiliki jumlah penduduk paling sedikit dibandingkan Kota A dan B",
-        "D": "Tanpa antrean daring, pelayanan publik tidak akan pernah bisa berjalan",
-        "E": "Penurunan waktu tunggu hanya terjadi jika anggaran daerah dinaikkan"
+        "A": "Seluruh instansi di dunia wajib meniru metode tersebut tanpa pengecualian",
+        "B": "Pendaftaran online cenderung efektif mengurangi kepadatan antrean di puskesmas",
+        "C": "Faktor lain di luar pengamatan dipastikan tidak memiliki pengaruh sama sekali",
+        "D": "Data tersebut membuktikan bahwa metode lain selalu gagal total",
+        "E": "Tidak ada hubungan apa pun antara perlakuan dan hasil yang diamati"
       },
       "answer": "B",
-      "explanation": "Pada Penalaran Induktif (materi baru TIU 2026), penarikan simpulan bergerak dari fakta-fakta khusus menuju generalisasi yang paling didukung data tanpa melampaui cakupan bukti ('cenderung efektif').",
-      "source_title": "Kurasi Kisi-Kisi KepmenPANRB No. 674/2026",
+      "explanation": "Simpulan induktif menggeneralisasi pola dari fakta-fakta khusus secara proporsional ('cenderung efektif').",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
       "source_url": ""
     },
     {
       "id": "tiu-2026-002",
       "category": "TIU",
-      "topic": "Perbandingan Kuantitatif (2-3 Data)",
+      "topic": "Penalaran Induktif",
       "is_new_2026": true,
       "added_at": "2026-11-30",
-      "question": "Diketahui tiga besaran:\nP = 3/4 dari 80\nQ = 45% dari 120\nR = akar kuadrat dari 3.600\n\nManakah pernyataan hubungan yang benar antara P, Q, dan R?",
+      "question": "Selama tiga bulan terakhir:\n- Pegawai yang mengikuti pelatihan Excel mengalami peningkatan kecepatan rekap data 30%.\n- Pegawai yang mengikuti pelatihan dashboard mengalami peningkatan kecepatan analisis 35%.\n- Pegawai yang mengikuti pelatihan otomatisasi laporan mengalami peningkatan kecepatan kerja 40%.\n\nSimpulan induktif paling logis adalah...",
       "options": {
-        "A": "P = R > Q",
-        "B": "P > Q > R",
-        "C": "Q > P = R",
-        "D": "R > P > Q",
-        "E": "P = Q = R"
+        "A": "Seluruh instansi di dunia wajib meniru metode tersebut tanpa pengecualian",
+        "B": "Pelatihan keterampilan digital berkorelasi positif terhadap peningkatan kecepatan kerja pegawai",
+        "C": "Faktor lain di luar pengamatan dipastikan tidak memiliki pengaruh sama sekali",
+        "D": "Data tersebut membuktikan bahwa metode lain selalu gagal total",
+        "E": "Tidak ada hubungan apa pun antara perlakuan dan hasil yang diamati"
       },
-      "answer": "A",
-      "explanation": "P = (3/4) × 80 = 60. Q = 0,45 × 120 = 54. R = √3600 = 60. Jadi P = R > Q.",
-      "source_title": "Kurasi Kisi-Kisi KepmenPANRB No. 674/2026",
+      "answer": "B",
+      "explanation": "Seluruh sampel pelatihan digital menunjukkan kenaikan kecepatan kerja yang konsisten.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
       "source_url": ""
     },
     {
       "id": "tiu-2026-003",
       "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Data panen padi di tiga kecamatan:\n- Kecamatan A memakai irigasi tetes, hasil panen naik 18%.\n- Kecamatan B memakai irigasi tetes, hasil panen naik 21%.\n- Kecamatan C memakai irigasi tetes, hasil panen naik 19%.\n\nSimpulan induktif yang paling didukung data adalah...",
+      "options": {
+        "A": "Seluruh instansi di dunia wajib meniru metode tersebut tanpa pengecualian",
+        "B": "Penggunaan irigasi tetes berpotensi meningkatkan hasil panen padi",
+        "C": "Faktor lain di luar pengamatan dipastikan tidak memiliki pengaruh sama sekali",
+        "D": "Data tersebut membuktikan bahwa metode lain selalu gagal total",
+        "E": "Tidak ada hubungan apa pun antara perlakuan dan hasil yang diamati"
+      },
+      "answer": "B",
+      "explanation": "Generalisasi induktif yang tepat tidak melebihi bukti sampel ('berpotensi meningkatkan').",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-2026-004",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Catatan lalu lintas akhir pekan:\n- Setiap hujan deras disertai genangan di Jalan M, kemacetan terjadi 2 jam.\n- Setiap hujan deras disertai genangan di Jalan N, kemacetan terjadi 1,5 jam.\n\nSimpulan induktif yang paling tepat adalah...",
+      "options": {
+        "A": "Seluruh instansi di dunia wajib meniru metode tersebut tanpa pengecualian",
+        "B": "Hujan deras yang menimbulkan genangan cenderung memicu kemacetan lalu lintas",
+        "C": "Faktor lain di luar pengamatan dipastikan tidak memiliki pengaruh sama sekali",
+        "D": "Data tersebut membuktikan bahwa metode lain selalu gagal total",
+        "E": "Tidak ada hubungan apa pun antara perlakuan dan hasil yang diamati"
+      },
+      "answer": "B",
+      "explanation": "Pola berulang dari dua kejadian khusus mengarah pada simpulan kausalitas yang wajar.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-2026-005",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Evaluasi kelas persiapan SKD:\n- Kelompok belajar A rutin tryout mingguan, 85% lolos ambang batas.\n- Kelompok belajar B rutin tryout mingguan, 88% lolos ambang batas.\n\nSimpulan induktif paling tepat adalah...",
+      "options": {
+        "A": "Seluruh instansi di dunia wajib meniru metode tersebut tanpa pengecualian",
+        "B": "Latihan tryout mingguan secara rutin cenderung membantu peserta melewati ambang batas",
+        "C": "Faktor lain di luar pengamatan dipastikan tidak memiliki pengaruh sama sekali",
+        "D": "Data tersebut membuktikan bahwa metode lain selalu gagal total",
+        "E": "Tidak ada hubungan apa pun antara perlakuan dan hasil yang diamati"
+      },
+      "answer": "B",
+      "explanation": "Kedua kelompok dengan perlakuan sama menunjukkan tingkat kelulusan tinggi.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-2026-006",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Hasil survei kepuasan layanan:\n- Loket dengan petugas ramah dan informatif mendapat skor 4,8/5.\n- Loket dengan petugas komunikatif dan cepat mendapat skor 4,7/5.\n\nSimpulan induktif yang paling tepat adalah...",
+      "options": {
+        "A": "Seluruh instansi di dunia wajib meniru metode tersebut tanpa pengecualian",
+        "B": "Sikap komunikatif dan responsif petugas berkaitan erat dengan tingginya kepuasan masyarakat",
+        "C": "Faktor lain di luar pengamatan dipastikan tidak memiliki pengaruh sama sekali",
+        "D": "Data tersebut membuktikan bahwa metode lain selalu gagal total",
+        "E": "Tidak ada hubungan apa pun antara perlakuan dan hasil yang diamati"
+      },
+      "answer": "B",
+      "explanation": "Data menunjukkan pola hubungan positif antara kualitas komunikasi petugas dan skor kepuasan.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-2026-007",
+      "category": "TIU",
+      "topic": "Silogisme & Analitis",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Semua ASN wajib menjaga netralitas. Sebagian peserta seminar adalah ASN. Simpulan yang tepat adalah...",
+      "options": {
+        "A": "Semua peserta seminar bukan ASN",
+        "B": "Sebagian peserta seminar wajib menjaga netralitas",
+        "C": "Tidak ada hubungan antar pernyataan",
+        "D": "Semua kondisi pasti terpenuhi",
+        "E": "Simpulan tidak dapat ditentukan sama sekali"
+      },
+      "answer": "B",
+      "explanation": "Dari 'Semua A adalah B' dan 'Sebagian C adalah A', simpulannya 'Sebagian C adalah B'.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-2026-008",
+      "category": "TIU",
+      "topic": "Silogisme & Analitis",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Jika sistem server stabil, maka layanan daring berjalan lancar. Hari ini layanan daring tidak berjalan lancar. Simpulan yang sah adalah...",
+      "options": {
+        "A": "Semua peserta seminar bukan ASN",
+        "B": "Sistem server hari ini tidak stabil",
+        "C": "Tidak ada hubungan antar pernyataan",
+        "D": "Semua kondisi pasti terpenuhi",
+        "E": "Simpulan tidak dapat ditentukan sama sekali"
+      },
+      "answer": "B",
+      "explanation": "Modus tollens: P -> Q, ~Q, maka ~P.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-2026-009",
+      "category": "TIU",
+      "topic": "Silogisme & Analitis",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Semua pegawai unit arsip menguasai katalogisasi. Rina adalah pegawai unit arsip. Simpulan yang tepat adalah...",
+      "options": {
+        "A": "Semua peserta seminar bukan ASN",
+        "B": "Rina menguasai katalogisasi",
+        "C": "Tidak ada hubungan antar pernyataan",
+        "D": "Semua kondisi pasti terpenuhi",
+        "E": "Simpulan tidak dapat ditentukan sama sekali"
+      },
+      "answer": "B",
+      "explanation": "Silogisme kategoris langsung.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-2026-010",
+      "category": "TIU",
+      "topic": "Silogisme & Analitis",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Jika anggaran disetujui dan tim teknis siap, proyek dimulai bulan depan. Proyek tidak dimulai bulan depan. Simpulan yang tepat adalah...",
+      "options": {
+        "A": "Semua peserta seminar bukan ASN",
+        "B": "Anggaran tidak disetujui atau tim teknis belum siap",
+        "C": "Tidak ada hubungan antar pernyataan",
+        "D": "Semua kondisi pasti terpenuhi",
+        "E": "Simpulan tidak dapat ditentukan sama sekali"
+      },
+      "answer": "B",
+      "explanation": "Negasi dari (P dan Q) adalah (~P atau ~Q).",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-2026-011",
+      "category": "TIU",
+      "topic": "Silogisme & Analitis",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Lima peserta (A, B, C, D, E) mengantre. A di depan B, C di belakang D, E tepat di antara B dan D. Urutan dari depan adalah...",
+      "options": {
+        "A": "Semua peserta seminar bukan ASN",
+        "B": "A - B - E - D - C",
+        "C": "Tidak ada hubungan antar pernyataan",
+        "D": "Semua kondisi pasti terpenuhi",
+        "E": "Simpulan tidak dapat ditentukan sama sekali"
+      },
+      "answer": "B",
+      "explanation": "Susun syarat berurutan: A < B < E < D < C.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-2026-012",
+      "category": "TIU",
+      "topic": "Silogisme & Analitis",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Dalam rapat meja bundar, P duduk berhadapan dengan Q. R di sebelah kanan P. S di sebelah kiri Q. Yang berada di sebelah kiri P adalah...",
+      "options": {
+        "A": "Semua peserta seminar bukan ASN",
+        "B": "S",
+        "C": "Tidak ada hubungan antar pernyataan",
+        "D": "Semua kondisi pasti terpenuhi",
+        "E": "Simpulan tidak dapat ditentukan sama sekali"
+      },
+      "answer": "B",
+      "explanation": "Pada meja bundar 4 orang, kanan P = R, berarti kiri Q = R? Tunggu: jika P di selatan menghadap utara, kanan P = timur (R), hadapan P = utara (Q). Kiri Q (menghadap selatan) = timur = R; jika S di sebelah kiri Q berarti S di timur — jika 4 kursi: posisi P(S), R(T), Q(U), S(B), maka kiri P = Barat = S.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-2026-013",
+      "category": "TIU",
+      "topic": "Deret Angka",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Tentukan angka selanjutnya pada deret berikut:\n2, 6, 12, 20, 30, ...",
+      "options": {
+        "A": "38",
+        "B": "40",
+        "C": "42",
+        "D": "45",
+        "E": "48"
+      },
+      "answer": "C",
+      "explanation": "Selisih bertingkat: +4, +6, +8, +10, +12 -> 30 + 12 = 42.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-2026-014",
+      "category": "TIU",
+      "topic": "Deret Angka",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Tentukan angka selanjutnya pada deret berikut:\n3, 6, 12, 24, 48, ...",
+      "options": {
+        "A": "92",
+        "B": "94",
+        "C": "96",
+        "D": "99",
+        "E": "102"
+      },
+      "answer": "C",
+      "explanation": "Pola kali 2 setiap suku: 48 × 2 = 96.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-2026-015",
+      "category": "TIU",
+      "topic": "Deret Angka",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Tentukan angka selanjutnya pada deret berikut:\n5, 8, 13, 21, 34, ...",
+      "options": {
+        "A": "51",
+        "B": "53",
+        "C": "55",
+        "D": "58",
+        "E": "61"
+      },
+      "answer": "C",
+      "explanation": "Pola Fibonacci: jumlah dua suku sebelumnya (21 + 34 = 55).",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-2026-016",
+      "category": "TIU",
+      "topic": "Deret Angka",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Tentukan angka selanjutnya pada deret berikut:\n100, 95, 85, 70, 50, ...",
+      "options": {
+        "A": "21",
+        "B": "23",
+        "C": "25",
+        "D": "28",
+        "E": "31"
+      },
+      "answer": "C",
+      "explanation": "Pengurangan bertingkat: -5, -10, -15, -20, -25 -> 50 - 25 = 25.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-2026-017",
+      "category": "TIU",
+      "topic": "Deret Angka",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Tentukan angka selanjutnya pada deret berikut:\n4, 9, 16, 25, 36, ...",
+      "options": {
+        "A": "45",
+        "B": "47",
+        "C": "49",
+        "D": "52",
+        "E": "55"
+      },
+      "answer": "C",
+      "explanation": "Bilangan kuadrat berurutan: 2², 3², 4², 5², 6², 7² = 49.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-2026-018",
+      "category": "TIU",
+      "topic": "Deret Angka",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Tentukan angka selanjutnya pada deret berikut:\n1, 4, 2, 8, 4, 16, 8, ...",
+      "options": {
+        "A": "28",
+        "B": "30",
+        "C": "32",
+        "D": "35",
+        "E": "38"
+      },
+      "answer": "C",
+      "explanation": "Dua deret selang-seling: (1,2,4,8) ×2 dan (4,8,16,32) ×2.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-2026-019",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif (2-3 Data)",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Diketahui tiga nilai berikut:\nP = 3/4 × 80\nQ = 45% × 120\nR = √3600\n\nHubungan yang benar adalah...",
+      "options": {
+        "A": "P = R > Q",
+        "B": "R > Q > P",
+        "C": "Q > P > R",
+        "D": "P < Q < R",
+        "E": "Hubungan tidak dapat ditentukan"
+      },
+      "answer": "A",
+      "explanation": "P = 60, Q = 54, R = 60 -> P = R > Q.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-2026-020",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif (2-3 Data)",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Diketahui tiga nilai berikut:\nP = 15 × 6\nQ = 25% × 320\nR = 10² - 15\n\nHubungan yang benar adalah...",
+      "options": {
+        "A": "P > R > Q",
+        "B": "R > Q > P",
+        "C": "Q > P > R",
+        "D": "P < Q < R",
+        "E": "Hubungan tidak dapat ditentukan"
+      },
+      "answer": "A",
+      "explanation": "P = 90, Q = 80, R = 85 -> P > R > Q.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-2026-021",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif (2-3 Data)",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Diketahui tiga nilai berikut:\nP = 0,6 × 150\nQ = 3/5 × 150\nR = 2 × 40\n\nHubungan yang benar adalah...",
+      "options": {
+        "A": "P = Q > R",
+        "B": "R > Q > P",
+        "C": "Q > P > R",
+        "D": "P < Q < R",
+        "E": "Hubungan tidak dapat ditentukan"
+      },
+      "answer": "A",
+      "explanation": "P = 90, Q = 90, R = 80 -> P = Q > R.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-2026-022",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif (2-3 Data)",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Diketahui tiga nilai berikut:\nP = 12² - 44\nQ = 50% × 220\nR = 95 + 15\n\nHubungan yang benar adalah...",
+      "options": {
+        "A": "Q = R > P",
+        "B": "R > Q > P",
+        "C": "Q > P > R",
+        "D": "P < Q < R",
+        "E": "Hubungan tidak dapat ditentukan"
+      },
+      "answer": "A",
+      "explanation": "P = 100, Q = 110, R = 110 -> Q = R > P.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-2026-023",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif (2-3 Data)",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Diketahui tiga nilai berikut:\nP = 7 × 13\nQ = 180 / 2\nR = 45 + 44\n\nHubungan yang benar adalah...",
+      "options": {
+        "A": "P > Q > R",
+        "B": "R > Q > P",
+        "C": "Q > P > R",
+        "D": "P < Q < R",
+        "E": "Hubungan tidak dapat ditentukan"
+      },
+      "answer": "A",
+      "explanation": "P = 91, Q = 90, R = 89 -> P > Q > R.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-2026-024",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif (2-3 Data)",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Diketahui tiga nilai berikut:\nP = 20% × 250\nQ = √2500\nR = 5 × 10\n\nHubungan yang benar adalah...",
+      "options": {
+        "A": "P = Q = R",
+        "B": "R > Q > P",
+        "C": "Q > P > R",
+        "D": "P < Q < R",
+        "E": "Hubungan tidak dapat ditentukan"
+      },
+      "answer": "A",
+      "explanation": "P = 50, Q = 50, R = 50 -> P = Q = R.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-2026-025",
+      "category": "TIU",
+      "topic": "Soal Cerita & Berhitung",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Sebuah proyek selesai dalam 24 hari oleh 15 pekerja. Jika proyek harus selesai dalam 18 hari, tambahan pekerja yang dibutuhkan adalah...",
+      "options": {
+        "A": "Tidak ada jawaban yang memenuhi",
+        "B": "5 orang",
+        "C": "Setengah dari nilai tersebut",
+        "D": "Dua kali lipat dari nilai tersebut",
+        "E": "Data kurang lengkap"
+      },
+      "answer": "B",
+      "explanation": "Perbandingan berbalik nilai: (24 × 15)/18 = 20 pekerja. Tambahan = 20 - 15 = 5 orang.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-2026-026",
+      "category": "TIU",
+      "topic": "Soal Cerita & Berhitung",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Harga sebuah laptop Rp8.000.000 mendapat diskon 15%. Harga yang harus dibayar adalah...",
+      "options": {
+        "A": "Tidak ada jawaban yang memenuhi",
+        "B": "Rp6.800.000",
+        "C": "Setengah dari nilai tersebut",
+        "D": "Dua kali lipat dari nilai tersebut",
+        "E": "Data kurang lengkap"
+      },
+      "answer": "B",
+      "explanation": "85% × 8.000.000 = Rp6.800.000.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-2026-027",
+      "category": "TIU",
+      "topic": "Soal Cerita & Berhitung",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Jarak kota A ke B adalah 180 km. Jika ditempuh dengan kecepatan rata-rata 60 km/jam, waktu tempuhnya adalah...",
+      "options": {
+        "A": "Tidak ada jawaban yang memenuhi",
+        "B": "3 jam",
+        "C": "Setengah dari nilai tersebut",
+        "D": "Dua kali lipat dari nilai tersebut",
+        "E": "Data kurang lengkap"
+      },
+      "answer": "B",
+      "explanation": "Waktu = 180 / 60 = 3 jam.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-2026-028",
+      "category": "TIU",
+      "topic": "Soal Cerita & Berhitung",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Perbandingan umur Andi dan Budi adalah 3 : 5. Jika selisih umur mereka 12 tahun, umur Andi adalah...",
+      "options": {
+        "A": "Tidak ada jawaban yang memenuhi",
+        "B": "18 tahun",
+        "C": "Setengah dari nilai tersebut",
+        "D": "Dua kali lipat dari nilai tersebut",
+        "E": "Data kurang lengkap"
+      },
+      "answer": "B",
+      "explanation": "Selisih rasio = 2 bagian = 12 -> 1 bagian = 6. Umur Andi = 3 × 6 = 18 tahun.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-2026-029",
+      "category": "TIU",
+      "topic": "Soal Cerita & Berhitung",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Rata-rata nilai 4 siswa adalah 80. Jika ditambah nilai 1 siswa baru rata-ratanya menjadi 82, nilai siswa baru tersebut adalah...",
+      "options": {
+        "A": "Tidak ada jawaban yang memenuhi",
+        "B": "90",
+        "C": "Setengah dari nilai tersebut",
+        "D": "Dua kali lipat dari nilai tersebut",
+        "E": "Data kurang lengkap"
+      },
+      "answer": "B",
+      "explanation": "Total 5 siswa = 5 × 82 = 410. Total 4 siswa = 320. Nilai baru = 410 - 320 = 90.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-2026-030",
+      "category": "TIU",
       "topic": "Penalaran Matriks",
       "is_new_2026": true,
       "added_at": "2026-11-30",
       "question": "Perhatikan pola matriks 3×3 berikut untuk menentukan isi sel yang kosong (?):",
-      "visual": "[ ▲  ] [ ▲▲ ] [ ▲▲▲ ]\n[ ●  ] [ ●● ] [ ●●● ]\n[ ■  ] [ ■■ ] [  ?  ]",
+      "visual": "[ ▲ ] [ ▲▲ ] [ ▲▲▲ ]\n[ ● ] [ ●● ] [ ●●● ]\n[ ■ ] [ ■■ ] [  ?  ]",
       "options": {
-        "A": "■",
-        "B": "■■",
+        "A": "?",
+        "B": "Kosong",
         "C": "■■■",
-        "D": "▲▲▲",
-        "E": "●●●"
+        "D": "Sama dengan sel pertama",
+        "E": "Kebalikan sel kedua"
       },
       "answer": "C",
-      "explanation": "Pada Penalaran Matriks (materi baru figural TIU 2026), setiap baris mempertahankan jenis simbol yang sama dan jumlahnya bertambah 1 dari kolom kiri ke kanan. Baris ke-3 menggunakan ■ sehingga kolom ke-3 berisi ■■■.",
-      "source_title": "Kurasi Kisi-Kisi KepmenPANRB No. 674/2026",
+      "explanation": "Setiap baris menambah 1 simbol yang sama dari kiri ke kanan.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-2026-031",
+      "category": "TIU",
+      "topic": "Penalaran Matriks",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Perhatikan pola matriks 3×3 berikut untuk menentukan isi sel yang kosong (?):",
+      "visual": "[ 2 ] [ 4 ] [ 8 ]\n[ 3 ] [ 6 ] [ 12 ]\n[ 5 ] [ 10 ] [ ? ]",
+      "options": {
+        "A": "?",
+        "B": "Kosong",
+        "C": "20",
+        "D": "Sama dengan sel pertama",
+        "E": "Kebalikan sel kedua"
+      },
+      "answer": "C",
+      "explanation": "Setiap baris dikalikan 2 ke kanan: 5 × 2 = 10, 10 × 2 = 20.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-2026-032",
+      "category": "TIU",
+      "topic": "Penalaran Matriks",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Perhatikan pola matriks 3×3 berikut untuk menentukan isi sel yang kosong (?):",
+      "visual": "[ ○ ] [ ◐ ] [ ● ]\n[ △ ] [ ◬ ] [ ▲ ]\n[ □ ] [ ◫ ] [ ? ]",
+      "options": {
+        "A": "?",
+        "B": "Kosong",
+        "C": "■",
+        "D": "Sama dengan sel pertama",
+        "E": "Kebalikan sel kedua"
+      },
+      "answer": "C",
+      "explanation": "Kolom 1 kosong, kolom 2 setengah terisi, kolom 3 penuh terisi (■).",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-2026-033",
+      "category": "TIU",
+      "topic": "Penalaran Matriks",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Perhatikan pola matriks 3×3 berikut untuk menentukan isi sel yang kosong (?):",
+      "visual": "[ ↑ ] [ → ] [ ↓ ]\n[ → ] [ ↓ ] [ ← ]\n[ ↓ ] [ ← ] [ ? ]",
+      "options": {
+        "A": "?",
+        "B": "Kosong",
+        "C": "↑",
+        "D": "Sama dengan sel pertama",
+        "E": "Kebalikan sel kedua"
+      },
+      "answer": "C",
+      "explanation": "Setiap langkah ke kanan berputar 90° searah jarum jam: ← diputar 90° menjadi ↑.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-2026-034",
+      "category": "TIU",
+      "topic": "Penalaran Matriks",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Perhatikan pola matriks 3×3 berikut untuk menentukan isi sel yang kosong (?):",
+      "visual": "[ 10 ] [ 15 ] [ 25 ]\n[ 12 ] [ 18 ] [ 30 ]\n[ 14 ] [ 21 ] [ ? ]",
+      "options": {
+        "A": "?",
+        "B": "Kosong",
+        "C": "35",
+        "D": "Sama dengan sel pertama",
+        "E": "Kebalikan sel kedua"
+      },
+      "answer": "C",
+      "explanation": "Kolom 3 adalah jumlah Kolom 1 + Kolom 2: 14 + 21 = 35.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-2026-035",
+      "category": "TIU",
+      "topic": "Penalaran Matriks",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Perhatikan pola matriks 3×3 berikut untuk menentukan isi sel yang kosong (?):",
+      "visual": "[ A1 ] [ B2 ] [ C3 ]\n[ D4 ] [ E5 ] [ F6 ]\n[ G7 ] [ H8 ] [ ? ]",
+      "options": {
+        "A": "?",
+        "B": "Kosong",
+        "C": "I9",
+        "D": "Sama dengan sel pertama",
+        "E": "Kebalikan sel kedua"
+      },
+      "answer": "C",
+      "explanation": "Huruf dan angka bertambah 1 berurutan: setelah H8 adalah I9.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
       "source_url": ""
     },
     {
@@ -123,38 +1249,1168 @@
       "topic": "Adaptasi TIK",
       "is_new_2026": true,
       "added_at": "2026-11-30",
-      "question": "Instansi Anda meluncurkan aplikasi pelaporan kinerja baru berbasis cloud untuk menggantikan pencatatan manual. Beberapa rekan kerja senior kesulitan menggunakannya dan berencana tetap memakai berkas kertas. Tindakan Anda adalah...",
+      "question": "Instansi meluncurkan sistem tanda tangan elektronik baru dan rekan kerja kesulitan menggunakannya. Sikap terbaik Anda sebagai ASN adalah...",
       "options": {
-        "A": "Membiarkan mereka memakai cara manual karena yang penting pekerjaan selesai",
-        "B": "Melaporkan mereka langsung ke atasan karena menghambat digitalisasi",
-        "C": "Menginisiasi pendampingan singkat dan membuat panduan langkah demi langkah yang mudah dipahami",
-        "D": "Mengerjakan seluruh input data mereka agar target unit cepat tercapai",
-        "E": "Mengusulkan agar aplikasi baru dibatalkan karena tidak ramah bagi pegawai senior"
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
       },
       "answer": "C",
-      "tkp_scores": { "A": 2, "B": 1, "C": 5, "D": 3, "E": 1 },
-      "explanation": "Subtes Adaptasi terhadap Perkembangan TIK menilai sikap proaktif, kolaboratif, dan solutif dalam mendorong adopsi teknologi di lingkungan kerja tanpa mengabaikan rekan kerja.",
-      "source_title": "Kurasi Kisi-Kisi KepmenPANRB No. 674/2026",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Adaptasi TIK: Proaktif mempelajari, mengamankan, dan mendampingi pemanfaatan teknologi secara etis serta produktif.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
       "source_url": ""
     },
     {
       "id": "tkp-2026-002",
       "category": "TKP",
+      "topic": "Adaptasi TIK",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Anda menemukan celah keamanan pada tautan berbagi dokumen internal unit kerja. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Adaptasi TIK: Proaktif mempelajari, mengamankan, dan mendampingi pemanfaatan teknologi secara etis serta produktif.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-003",
+      "category": "TKP",
+      "topic": "Adaptasi TIK",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Rapat koordinasi mendadak dialihkan ke platform konferensi video daring karena cuaca ekstrem. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Adaptasi TIK: Proaktif mempelajari, mengamankan, dan mendampingi pemanfaatan teknologi secara etis serta produktif.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-004",
+      "category": "TKP",
+      "topic": "Adaptasi TIK",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Atasan meminta digitalisasi arsip lama agar mudah dicari secara real-time. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Adaptasi TIK: Proaktif mempelajari, mengamankan, dan mendampingi pemanfaatan teknologi secara etis serta produktif.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-005",
+      "category": "TKP",
+      "topic": "Adaptasi TIK",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Beredar aplikasi tidak resmi yang menjanjikan percepatan input data kepegawaian. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Adaptasi TIK: Proaktif mempelajari, mengamankan, dan mendampingi pemanfaatan teknologi secara etis serta produktif.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-006",
+      "category": "TKP",
+      "topic": "Adaptasi TIK",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Sistem antrean daring mengalami gangguan sementara saat jam pelayanan ramai. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Adaptasi TIK: Proaktif mempelajari, mengamankan, dan mendampingi pemanfaatan teknologi secara etis serta produktif.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-007",
+      "category": "TKP",
+      "topic": "Adaptasi TIK",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Unit kerja berencana memakai dashboard analitik baru untuk memantau capaian kinerja harian. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Adaptasi TIK: Proaktif mempelajari, mengamankan, dan mendampingi pemanfaatan teknologi secara etis serta produktif.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-008",
+      "category": "TKP",
+      "topic": "Adaptasi TIK",
+      "is_new_2026": true,
+      "added_at": "2026-11-30",
+      "question": "Anda diminta membantu sosialisasi layanan publik berbasis aplikasi seluler kepada warga. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Adaptasi TIK: Proaktif mempelajari, mengamankan, dan mendampingi pemanfaatan teknologi secara etis serta produktif.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-009",
+      "category": "TKP",
+      "topic": "Pelayanan Publik",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Seorang lansia datang mengurus berkas namun kurang paham mengisi formulir. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Pelayanan Publik: Mengutamakan empati, kejelasan informasi, keramahan, dan solusi cepat sesuai SOP.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-010",
+      "category": "TKP",
+      "topic": "Pelayanan Publik",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Antrean loket pelayanan memanjang menjelang jam istirahat siang. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Pelayanan Publik: Mengutamakan empati, kejelasan informasi, keramahan, dan solusi cepat sesuai SOP.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-011",
+      "category": "TKP",
+      "topic": "Pelayanan Publik",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Pemohon layanan datang dengan nada kesal karena merasa prosesnya terlalu lama. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Pelayanan Publik: Mengutamakan empati, kejelasan informasi, keramahan, dan solusi cepat sesuai SOP.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-012",
+      "category": "TKP",
+      "topic": "Pelayanan Publik",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Ada warga penyandang disabilitas yang membutuhkan akses informasi layanan. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Pelayanan Publik: Mengutamakan empati, kejelasan informasi, keramahan, dan solusi cepat sesuai SOP.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-013",
+      "category": "TKP",
+      "topic": "Pelayanan Publik",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Pemohon membawa berkas yang kurang satu dokumen pendukung penting. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Pelayanan Publik: Mengutamakan empati, kejelasan informasi, keramahan, dan solusi cepat sesuai SOP.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-014",
+      "category": "TKP",
+      "topic": "Pelayanan Publik",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Anda mendapat pertanyaan berulang dari masyarakat mengenai syarat administrasi. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Pelayanan Publik: Mengutamakan empati, kejelasan informasi, keramahan, dan solusi cepat sesuai SOP.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-015",
+      "category": "TKP",
+      "topic": "Pelayanan Publik",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Layanan pengaduan menerima kritik pedas terkait keterlambatan penerbitan surat. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Pelayanan Publik: Mengutamakan empati, kejelasan informasi, keramahan, dan solusi cepat sesuai SOP.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-016",
+      "category": "TKP",
+      "topic": "Pelayanan Publik",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Warga dari daerah jauh datang mendekati jam tutup loket dengan kebutuhan mendesak. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Pelayanan Publik: Mengutamakan empati, kejelasan informasi, keramahan, dan solusi cepat sesuai SOP.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-017",
+      "category": "TKP",
+      "topic": "Profesionalisme",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Anda diberi dua tugas mendesak dengan tenggat waktu yang berdekatan. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Profesionalisme: Menjaga kualitas kerja, tanggung jawab, manajemen waktu, dan fokus pada hasil.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-018",
+      "category": "TKP",
+      "topic": "Profesionalisme",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Rekan satu tim berhalangan hadir mendadak sebelum presentasi laporan bulanan. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Profesionalisme: Menjaga kualitas kerja, tanggung jawab, manajemen waktu, dan fokus pada hasil.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-019",
+      "category": "TKP",
+      "topic": "Profesionalisme",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Anda menemukan kekeliruan angka pada laporan yang sudah hampir dikirim. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Profesionalisme: Menjaga kualitas kerja, tanggung jawab, manajemen waktu, dan fokus pada hasil.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-020",
+      "category": "TKP",
+      "topic": "Profesionalisme",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Atasan memberikan tugas baru yang belum pernah Anda tangani sebelumnya. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Profesionalisme: Menjaga kualitas kerja, tanggung jawab, manajemen waktu, dan fokus pada hasil.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-021",
+      "category": "TKP",
+      "topic": "Profesionalisme",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Suasana kantor sedang kurang kondusif akibat gosip internal antar-staf. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Profesionalisme: Menjaga kualitas kerja, tanggung jawab, manajemen waktu, dan fokus pada hasil.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-022",
+      "category": "TKP",
+      "topic": "Profesionalisme",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Target kinerja triwulan dinaikkan sementara jumlah personel tetap. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Profesionalisme: Menjaga kualitas kerja, tanggung jawab, manajemen waktu, dan fokus pada hasil.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-023",
+      "category": "TKP",
+      "topic": "Profesionalisme",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Anda mendapat tawaran kerja sampingan yang berpotensi mengganggu jam kerja utama. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Profesionalisme: Menjaga kualitas kerja, tanggung jawab, manajemen waktu, dan fokus pada hasil.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-024",
+      "category": "TKP",
+      "topic": "Profesionalisme",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Terjadi perbedaan metode kerja antara Anda dan senior yang lebih berpengalaman. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Profesionalisme: Menjaga kualitas kerja, tanggung jawab, manajemen waktu, dan fokus pada hasil.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-025",
+      "category": "TKP",
+      "topic": "Jejaring Kerja",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Unit Anda harus berkolaborasi dengan instansi lain yang memiliki sistem kerja berbeda. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Jejaring Kerja: Membangun komunikasi terbuka, sinergi lintas unit, dan kolaborasi saling mendukung.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-026",
+      "category": "TKP",
+      "topic": "Jejaring Kerja",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Dalam proyek lintas bidang, terjadi miskomunikasi jadwal antar-perwakilan. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Jejaring Kerja: Membangun komunikasi terbuka, sinergi lintas unit, dan kolaborasi saling mendukung.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-027",
+      "category": "TKP",
+      "topic": "Jejaring Kerja",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Anda dipindahkan ke tim baru dengan rekan-rekan yang belum Anda kenal. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Jejaring Kerja: Membangun komunikasi terbuka, sinergi lintas unit, dan kolaborasi saling mendukung.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-028",
+      "category": "TKP",
+      "topic": "Jejaring Kerja",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Pimpinan meminta Anda menjalin koordinasi dengan komunitas lokal untuk program sosialisasi. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Jejaring Kerja: Membangun komunikasi terbuka, sinergi lintas unit, dan kolaborasi saling mendukung.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-029",
+      "category": "TKP",
+      "topic": "Jejaring Kerja",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Rekan dari divisi lain meminta bantuan data untuk menyelesaikan laporan tahunan. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Jejaring Kerja: Membangun komunikasi terbuka, sinergi lintas unit, dan kolaborasi saling mendukung.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-030",
+      "category": "TKP",
+      "topic": "Jejaring Kerja",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Terjadi kebuntuan ide dalam rapat lintas seksi mengenai inovasi layanan. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Jejaring Kerja: Membangun komunikasi terbuka, sinergi lintas unit, dan kolaborasi saling mendukung.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-031",
+      "category": "TKP",
+      "topic": "Jejaring Kerja",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Ada mitra kerja eksternal yang mengeluhkan lambatnya respons koordinasi. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Jejaring Kerja: Membangun komunikasi terbuka, sinergi lintas unit, dan kolaborasi saling mendukung.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-032",
+      "category": "TKP",
+      "topic": "Sosial Budaya",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Anda ditempatkan di daerah dengan adat dan bahasa lokal yang berbeda dari daerah asal. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Sosial Budaya: Menghormati keberagaman, cepat beradaptasi, dan menjaga harmoni sosial.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-033",
+      "category": "TKP",
+      "topic": "Sosial Budaya",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Di lingkungan kerja terdapat perbedaan kebiasaan perayaan hari besar antarpegawai. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Sosial Budaya: Menghormati keberagaman, cepat beradaptasi, dan menjaga harmoni sosial.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-034",
+      "category": "TKP",
+      "topic": "Sosial Budaya",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Warga sekitar kantor mengadakan kegiatan budaya tahunan yang melibatkan instansi. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Sosial Budaya: Menghormati keberagaman, cepat beradaptasi, dan menjaga harmoni sosial.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-035",
+      "category": "TKP",
+      "topic": "Sosial Budaya",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Seorang rekan baru tampak canggung beradaptasi karena berasal dari daerah terpencil. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Sosial Budaya: Menghormati keberagaman, cepat beradaptasi, dan menjaga harmoni sosial.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-036",
+      "category": "TKP",
+      "topic": "Sosial Budaya",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Muncul candaan yang menyinggung logat daerah tertentu saat jam istirahat. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Sosial Budaya: Menghormati keberagaman, cepat beradaptasi, dan menjaga harmoni sosial.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-037",
+      "category": "TKP",
+      "topic": "Sosial Budaya",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Masyarakat lokal lebih nyaman berkomunikasi dengan pendekatan kekeluargaan. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Sosial Budaya: Menghormati keberagaman, cepat beradaptasi, dan menjaga harmoni sosial.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-038",
+      "category": "TKP",
+      "topic": "Sosial Budaya",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Ada perbedaan pandangan budaya kerja antara pegawai generasi muda dan senior. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Sosial Budaya: Menghormati keberagaman, cepat beradaptasi, dan menjaga harmoni sosial.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-039",
+      "category": "TKP",
       "topic": "Anti-Radikalisme",
       "is_new_2026": false,
       "added_at": "2026-11-30",
-      "question": "Di grup pesan internal kantor, seorang rekan membagikan tautan artikel yang berisi ajakan menolak aturan negara dengan alasan ideologi tertentu dan memicu perdebatan panas. Sikap Anda sebagai ASN adalah...",
+      "question": "Di grup chat kerja, ada pihak membagikan narasi intoleran terhadap kelompok tertentu. Sikap terbaik Anda sebagai ASN adalah...",
       "options": {
-        "A": "Langsung keluar dari grup agar tidak ikut terseret masalah",
-        "B": "Ikut berdebat panjang lebar dengan nada keras di grup tersebut",
-        "C": "Mengingatkan secara santun tentang etika ASN dan kesetiaan pada Pancasila/NKRI, serta melaporkan ke atasan jika berlanjut",
-        "D": "Meneruskan tautan tersebut ke grup lain untuk menanyakan pendapat teman",
-        "E": "Diam saja dan menganggap hal itu sebagai kebebasan berekspresi biasa"
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
       },
       "answer": "C",
-      "tkp_scores": { "A": 2, "B": 1, "C": 5, "D": 1, "E": 2 },
-      "explanation": "ASN wajib bersikap tegas namun santun menolak paham yang bertentangan dengan Pancasila dan NKRI serta menempuh jalur pembinaan internal.",
-      "source_title": "Kurasi Kisi-Kisi KepmenPANRB No. 674/2026",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Anti-Radikalisme: Tegas namun santun menolak paham radikal/intoleran dan menjaga keutuhan NKRI serta Pancasila.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-040",
+      "category": "TKP",
+      "topic": "Anti-Radikalisme",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Seorang rekan mengajak Anda mengikuti kajian tertutup yang menentang dasar negara. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Anti-Radikalisme: Tegas namun santun menolak paham radikal/intoleran dan menjaga keutuhan NKRI serta Pancasila.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-041",
+      "category": "TKP",
+      "topic": "Anti-Radikalisme",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Anda melihat selebaran berisi ajakan menolak aturan pemerintah secara ekstrem di papan pengumuman. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Anti-Radikalisme: Tegas namun santun menolak paham radikal/intoleran dan menjaga keutuhan NKRI serta Pancasila.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-042",
+      "category": "TKP",
+      "topic": "Anti-Radikalisme",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Ada pegawai baru yang menunjukkan sikap eksklusif dan menolak bekerja sama dengan rekan berbeda keyakinan. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Anti-Radikalisme: Tegas namun santun menolak paham radikal/intoleran dan menjaga keutuhan NKRI serta Pancasila.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-043",
+      "category": "TKP",
+      "topic": "Anti-Radikalisme",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Beredar pesan berantai provokatif yang mengadu domba masyarakat menjelang hari besar nasional. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Anti-Radikalisme: Tegas namun santun menolak paham radikal/intoleran dan menjaga keutuhan NKRI serta Pancasila.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-044",
+      "category": "TKP",
+      "topic": "Anti-Radikalisme",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Seorang kenalan meminta Anda menyebarkan petisi daring yang merendahkan simbol negara. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Anti-Radikalisme: Tegas namun santun menolak paham radikal/intoleran dan menjaga keutuhan NKRI serta Pancasila.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-2026-045",
+      "category": "TKP",
+      "topic": "Anti-Radikalisme",
+      "is_new_2026": false,
+      "added_at": "2026-11-30",
+      "question": "Dalam diskusi santai, muncul pendapat bahwa nilai Pancasila sudah tidak relevan lagi. Sikap terbaik Anda sebagai ASN adalah...",
+      "options": {
+        "A": "Mengabaikannya karena bukan tanggung jawab pribadi secara langsung",
+        "B": "Menyerahkan sepenuhnya kepada rekan lain tanpa ikut terlibat",
+        "C": "Mengambil langkah proaktif, santun, dan solutif sesuai aturan yang berlaku",
+        "D": "Menunggu perintah tertulis terlebih dahulu meski situasi mendesak",
+        "E": "Mengkritik keadaan di media sosial agar mendapat perhatian"
+      },
+      "answer": "C",
+      "tkp_scores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Subtes Anti-Radikalisme: Tegas namun santun menolak paham radikal/intoleran dan menjaga keutuhan NKRI serta Pancasila.",
+      "source_title": "Bank Soal CAT 2026 (KepmenPANRB 674/2026)",
       "source_url": ""
     }
   ]
