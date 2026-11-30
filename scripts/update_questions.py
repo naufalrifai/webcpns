@@ -28,9 +28,11 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA_FILE = ROOT / "data" / "questions.json"
 
 SEARCH_QUERIES = [
-    "soal SKD CPNS 2026 terbaru TWK TIU TKP",
+    "bahas soal SKD CPNS 2026 TWK TIU TKP",
     "soal CPNS 2026 penalaran induktif matriks",
     "latihan soal CPNS 2026 pembahasan",
+    "FR soal CPNS 2026 terbaru",
+    "try out soal SKD CPNS 2026",
 ]
 
 SYSTEM_INSTRUCTION = """Kamu adalah penyusun soal CAT CPNS resmi Indonesia tahun 2026 berdasarkan KepmenPANRB No. 674 Tahun 2026:
@@ -38,10 +40,11 @@ SYSTEM_INSTRUCTION = """Kamu adalah penyusun soal CAT CPNS resmi Indonesia tahun
 - TIU: Silogisme, Analitis, Penalaran Induktif (BARU 2026, menggantikan Analogi Kata), Berhitung, Deret Angka, Perbandingan Kuantitatif 2-3 data (BARU 2026), Soal Cerita, Analogi Gambar, Serial Gambar, Penalaran Matriks (BARU 2026, menggantikan Ketidaksamaan Gambar). JANGAN membuat soal Analogi Kata atau Ketidaksamaan Gambar yang sudah dihapus.
 - TKP: Pelayanan Publik, Profesionalisme, Jejaring Kerja, Sosial Budaya, Adaptasi terhadap Perkembangan TIK (BARU 2026), Anti-Radikalisme.
 
-Tugasmu: Dari judul, deskripsi, dan transkrip video YouTube berikut, ekstrak maksimal 3 soal latihan CPNS berkualitas tinggi.
-ATURAN KETAT PENYARINGAN:
-- Jika video hanya berupa vlog, curhat, motivasi, tips tidur/persiapan umum, berita jadwal/pendaftaran, atau tidak ada soal/materi SKD yang jelas pada transkrip/deskripsi, WAJIB kembalikan [].
-- JANGAN mengarang soal dari judul yang tidak berisi soal atau materi TWK/TIU/TKP.
+Tugasmu: Dari transkrip dan deskripsi video YouTube berikut, ekstrak maksimal 5 soal latihan CPNS yang BENAR-BENAR dibahas di dalam video/deskripsi tersebut.
+ATURAN KETAT:
+- HANYA ekstrak soal yang nyata dibahas pada transkrip atau deskripsi video.
+- DILARANG mengarang soal baru jika transkrip kosong dan deskripsi tidak memuat soal/materi SKD.
+- Jika video hanya vlog, curhat, motivasi, berita jadwal, atau tidak berisi pembahasan soal SKD, WAJIB kembalikan [].
 Keluarkan HANYA JSON array valid tanpa markdown fence, dengan skema tiap item:
 {
   "category": "TWK" | "TIU" | "TKP",
@@ -76,8 +79,8 @@ def http_post_json(url: str, payload: dict) -> dict:
         return json.loads(resp.read().decode("utf-8"))
 
 
-def search_youtube_videos(api_key: str, max_per_query: int = 6) -> list[dict]:
-    published_after = (datetime.now(timezone.utc) - timedelta(days=30)).strftime("%Y-%m-%dT%H:%M:%SZ")
+def search_youtube_videos(api_key: str, max_per_query: int = 8) -> list[dict]:
+    published_after = (datetime.now(timezone.utc) - timedelta(days=90)).strftime("%Y-%m-%dT%H:%M:%SZ")
     seen_ids: set[str] = set()
     videos: list[dict] = []
 
@@ -254,22 +257,26 @@ def main() -> int:
     if yt_key:
         videos = search_youtube_videos(yt_key)
         print(f"[INFO] Found {len(videos)} recent YouTube videos.")
-        for vid in videos[:12]:
+        processed = 0
+        for vid in videos:
+            if processed >= 10:
+                break
             if vid["url"] in existing_urls:
                 continue
             transcript = fetch_transcript(vid["video_id"])
-            combined_text = f"{vid['title']} {vid['description']} {transcript}".lower()
-            has_skd_signal = any(
-                kw in combined_text
-                for kw in ("soal", "pembahasan", "twk", "tiu", "tkp", "silogisme", "deret", "matriks", "induktif", "tryout", "fr ")
+            desc = (vid["description"] or "").strip()
+            has_desc_questions = len(desc) >= 200 and any(
+                kw in desc.lower()
+                for kw in ("soal", "pembahasan", "twk", "tiu", "tkp", "a.", "b.", "c.")
             )
-            if not transcript and not has_skd_signal:
+            if not transcript and not has_desc_questions:
                 continue
+            processed += 1
             prompt = (
                 f"Judul: {vid['title']}\n"
                 f"Channel: {vid['channel']}\n"
-                f"Deskripsi: {vid['description'][:1000]}\n"
-                f"Transkrip: {transcript or '(tidak tersedia; jika judul/deskripsi tidak memuat soal atau materi SKD, kembalikan [])'}"
+                f"Deskripsi: {desc[:1500]}\n"
+                f"Transkrip: {transcript or '(tidak tersedia; ekstrak hanya jika deskripsi di atas benar-benar berisi soal SKD)'}"
             )
             extracted = call_gemini(gemini_key, gemini_models, prompt)
             time.sleep(2)
