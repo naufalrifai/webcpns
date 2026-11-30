@@ -17,9 +17,10 @@ function loadProgress() {
     return {
       tryoutCount: Number(raw.tryoutCount || 0),
       seenIds: Array.isArray(raw.seenIds) ? raw.seenIds : [],
+      history: Array.isArray(raw.history) ? raw.history : [],
     };
   } catch {
-    return { tryoutCount: 0, seenIds: [] };
+    return { tryoutCount: 0, seenIds: [], history: [] };
   }
 }
 
@@ -59,10 +60,15 @@ const els = {
   qSource: document.getElementById("q-source"),
   questionGrid: document.getElementById("question-grid"),
   resTotalScore: document.getElementById("res-total-score"),
+  resAnsweredSummary: document.getElementById("res-answered-summary"),
   resStatusBadge: document.getElementById("res-status-badge"),
   resTwk: document.getElementById("res-twk"),
   resTiu: document.getElementById("res-tiu"),
   resTkp: document.getElementById("res-tkp"),
+  resTwkDetail: document.getElementById("res-twk-detail"),
+  resTiuDetail: document.getElementById("res-tiu-detail"),
+  resTkpDetail: document.getElementById("res-tkp-detail"),
+  historyList: document.getElementById("history-list"),
 };
 
 async function init() {
@@ -88,6 +94,32 @@ function renderDashboard() {
   populateTopics(qs);
   updateFilteredCount();
   renderSources(state.bank.sources || []);
+  renderHistory();
+}
+
+function renderHistory() {
+  const { history } = loadProgress();
+  if (!history.length) {
+    els.historyList.innerHTML = `<p class="muted">Belum ada riwayat skor. Selesaikan latihan atau Simulasi CAT untuk mencatat skor Anda.</p>`;
+    return;
+  }
+  els.historyList.innerHTML = history
+    .slice(0, 15)
+    .map(
+      (h) => `
+      <div class="history-item">
+        <div>
+          <strong>${escapeHtml(h.label)}</strong>
+          <span class="muted"> • ${formatDate(h.date)}</span>
+        </div>
+        <div>
+          TWK: <strong>${h.twk}</strong> | TIU: <strong>${h.tiu}</strong> | TKP: <strong>${h.tkp}</strong>
+          &nbsp;•&nbsp; <span class="history-score">Total ${h.total}</span>
+          (${h.passed ? "Lulus PG" : "Belum PG"})
+        </div>
+      </div>`
+    )
+    .join("");
 }
 
 function populateTopics(qs) {
@@ -280,19 +312,34 @@ function finishQuiz() {
   let twk = 0;
   let tiu = 0;
   let tkp = 0;
+  let twkCorrect = 0;
+  let tiuCorrect = 0;
+  let answeredCount = 0;
 
   for (const q of state.activeQuestions) {
     const ans = state.answers[q.id];
     if (!ans) continue;
-    if (q.category === "TWK" && ans === q.answer) twk += 5;
-    if (q.category === "TIU" && ans === q.answer) tiu += 5;
+    answeredCount += 1;
+    if (q.category === "TWK" && ans === q.answer) {
+      twk += 5;
+      twkCorrect += 1;
+    }
+    if (q.category === "TIU" && ans === q.answer) {
+      tiu += 5;
+      tiuCorrect += 1;
+    }
     if (q.category === "TKP") tkp += (q.tkp_scores && q.tkp_scores[ans]) || 0;
   }
 
+  const total = twk + tiu + tkp;
   els.resTwk.textContent = twk;
   els.resTiu.textContent = tiu;
   els.resTkp.textContent = tkp;
-  els.resTotalScore.textContent = twk + tiu + tkp;
+  els.resTotalScore.textContent = total;
+  els.resAnsweredSummary.textContent = `Terjawab ${answeredCount} dari ${state.activeQuestions.length} soal`;
+  els.resTwkDetail.textContent = `Benar ${twkCorrect} • PG: 65`;
+  els.resTiuDetail.textContent = `Benar ${tiuCorrect} • PG: 80`;
+  els.resTkpDetail.textContent = `PG: 166`;
 
   const passed = twk >= 65 && tiu >= 80 && tkp >= 166;
   els.resStatusBadge.textContent = passed
@@ -310,7 +357,18 @@ function finishQuiz() {
   if (state.currentModeIsTryout) {
     progress.tryoutCount += 1;
   }
+  progress.history.unshift({
+    label: els.quizModeBadge.textContent || "Latihan",
+    date: new Date().toISOString(),
+    twk,
+    tiu,
+    tkp,
+    total,
+    passed,
+  });
+  progress.history = progress.history.slice(0, 30);
   saveProgress(progress);
+  renderHistory();
 
   switchView("result");
 }
@@ -419,7 +477,15 @@ document.getElementById("btn-review-answers").addEventListener("click", () => {
 
 document.getElementById("btn-back-home").addEventListener("click", () => {
   stopTimer();
+  renderHistory();
   switchView("home");
+});
+
+document.getElementById("btn-clear-history").addEventListener("click", () => {
+  const progress = loadProgress();
+  progress.history = [];
+  saveProgress(progress);
+  renderHistory();
 });
 
 init();

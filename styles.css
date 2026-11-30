@@ -582,6 +582,30 @@ select {
   font-size: 13px;
 }
 
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.history-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #f8fafc;
+  font-size: 13px;
+}
+
+.history-score {
+  font-weight: 800;
+  color: var(--primary);
+}
+
 .footer {
   text-align: center;
   padding: 20px 0 32px;

@@ -98,6 +98,17 @@
           <p class="muted">Memuat daftar sumber...</p>
         </div>
       </div>
+
+      <!-- Score History -->
+      <div class="panel">
+        <div class="panel-header">
+          <h3>Riwayat Skor Tryout</h3>
+          <button id="btn-clear-history" class="btn btn-outline" style="padding:6px 12px;font-size:12px;">Reset Riwayat</button>
+        </div>
+        <div id="history-list" class="history-list">
+          <p class="muted">Belum ada riwayat skor. Selesaikan latihan atau Simulasi CAT untuk mencatat skor Anda.</p>
+        </div>
+      </div>
     </section>
 
     <!-- Quiz / CAT View -->
@@ -156,24 +167,25 @@
         <div id="res-status-badge" class="pill pill-info" style="display:inline-block;margin-top:8px;">-</div>
         <div class="score-summary">
           <div class="score-main">
-            <span class="muted">Total Skor</span>
+            <span class="muted">Total Skor (Maks 550)</span>
             <strong id="res-total-score">0</strong>
+            <small id="res-answered-summary" class="muted"></small>
           </div>
           <div class="score-breakdown">
             <div class="sub-score">
               <span>TWK</span>
               <strong id="res-twk">0</strong>
-              <small>PG: 65</small>
+              <small id="res-twk-detail">PG: 65</small>
             </div>
             <div class="sub-score">
               <span>TIU</span>
               <strong id="res-tiu">0</strong>
-              <small>PG: 80</small>
+              <small id="res-tiu-detail">PG: 80</small>
             </div>
             <div class="sub-score">
               <span>TKP</span>
               <strong id="res-tkp">0</strong>
-              <small>PG: 166</small>
+              <small id="res-tkp-detail">PG: 166</small>
             </div>
           </div>
         </div>
