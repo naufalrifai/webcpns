@@ -1,0 +1,43 @@
+name: Auto-Update Soal CPNS 2026
+
+on:
+  schedule:
+    # Jalan otomatis setiap hari pukul 05:00 WIB (22:00 UTC hari sebelumnya)
+    - cron: "0 22 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-questions:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch latest YouTube CPNS 2026 & generate questions
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/update_questions.py
+
+      - name: Commit & push updated questions
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/questions.json
+          if git diff --staged --quiet; then
+            echo "Tidak ada soal baru hari ini."
+          else
+            git commit -m "chore: auto-update soal CPNS 2026 harian"
+            git push
+          fi
