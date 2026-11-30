@@ -12,6 +12,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -143,17 +144,29 @@ def resolve_gemini_models(api_key: str, preferred: str = "") -> list[str]:
             name
             for name in candidates
             if "gemini" in name.lower()
-            and not any(x in name.lower() for x in ("image", "tts", "audio", "robotics", "embedding", "lite"))
+            and not any(
+                x in name.lower()
+                for x in ("image", "tts", "audio", "robotics", "embedding", "lite", "omni", "preview")
+            )
         ]
-        # Urutkan dari versi terbaru (terbesar) dan utamakan varian flash
-        filtered.sort(key=lambda n: ("flash" in n.lower(), n), reverse=True)
+        # Prioritaskan gemini-3.8-flash / gemini-flash-latest lalu versi terbesar
+        def model_rank(n: str) -> tuple:
+            low = n.lower()
+            return (
+                low == "gemini-3.8-flash",
+                low == "gemini-flash-latest",
+                "flash" in low,
+                low,
+            )
+
+        filtered.sort(key=model_rank, reverse=True)
         if filtered:
             return filtered[:5]
         if candidates:
             return candidates[:5]
     except Exception as exc:
         print(f"[WARN] Could not list Gemini models: {exc}")
-    return ["gemini-3.8-flash"]
+    return ["gemini-3.8-flash", "gemini-flash-latest"]
 
 
 def call_gemini(api_key: str, models: list[str], user_prompt: str) -> list[dict]:
@@ -173,7 +186,7 @@ def call_gemini(api_key: str, models: list[str], user_prompt: str) -> list[dict]
         except urllib.error.HTTPError as exc:
             body = exc.read().decode("utf-8", errors="ignore")[:300]
             print(f"[WARN] Gemini HTTP {exc.code} ({model}): {body}")
-            if exc.code == 404:
+            if exc.code in (400, 403, 404, 429):
                 continue
             return []
         except Exception as exc:
@@ -248,6 +261,7 @@ def main() -> int:
                 f"Transkrip: {transcript or '(tidak tersedia, gunakan konteks judul/deskripsi jika cukup)'}"
             )
             extracted = call_gemini(gemini_key, gemini_models, prompt)
+            time.sleep(2)
             added_from_vid = 0
             for raw in extracted:
                 norm = normalize_question(raw, vid, today_str, seq)
