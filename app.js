@@ -36,6 +36,7 @@ const els = {
   qSource: document.getElementById("q-source"),
   questionGrid: document.getElementById("question-grid"),
   resTotalScore: document.getElementById("res-total-score"),
+  resStatusBadge: document.getElementById("res-status-badge"),
   resTwk: document.getElementById("res-twk"),
   resTiu: document.getElementById("res-tiu"),
   resTkp: document.getElementById("res-tkp"),
@@ -124,8 +125,8 @@ function startQuiz(questions, modeLabel, withTimer = false) {
 
   stopTimer();
   if (withTimer) {
-    // 100 menit untuk 110 soal -> proporsional ~55 detik per soal
-    state.timerSeconds = Math.max(300, Math.round(questions.length * 55));
+    // Standar CAT BKN: 100 menit (6000 detik) untuk 110 soal, atau proporsional jika lebih sedikit
+    state.timerSeconds = questions.length === 110 ? 6000 : Math.max(300, Math.round(questions.length * 55));
     startTimer();
   } else {
     state.timerSeconds = 0;
@@ -268,6 +269,14 @@ function finishQuiz() {
   els.resTiu.textContent = tiu;
   els.resTkp.textContent = tkp;
   els.resTotalScore.textContent = twk + tiu + tkp;
+
+  const passed = twk >= 65 && tiu >= 80 && tkp >= 166;
+  els.resStatusBadge.textContent = passed
+    ? "LULUS AMBANG BATAS (PG: TWK ≥65, TIU ≥80, TKP ≥166)"
+    : "BELUM MEMENUHI AMBANG BATAS (PG: TWK ≥65, TIU ≥80, TKP ≥166)";
+  els.resStatusBadge.style.background = passed ? "#dcfce7" : "#fee2e2";
+  els.resStatusBadge.style.color = passed ? "#15803d" : "#b91c1c";
+
   switchView("result");
 }
 
@@ -304,9 +313,26 @@ document.getElementById("btn-start-daily").addEventListener("click", () => {
   startQuiz(sorted.slice(0, 20), "Soal Terbaru", false);
 });
 
+function pickCatSet(questions) {
+  const sortNewest = (arr) =>
+    [...arr].sort((a, b) => (b.added_at || "").localeCompare(a.added_at || ""));
+  const shuffle = (arr) => {
+    const copy = [...arr];
+    for (let i = copy.length - 1; i > 0; i -= 1) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    return copy;
+  };
+  const twk = shuffle(sortNewest(questions.filter((q) => q.category === "TWK")).slice(0, 60)).slice(0, 30);
+  const tiu = shuffle(sortNewest(questions.filter((q) => q.category === "TIU")).slice(0, 70)).slice(0, 35);
+  const tkp = shuffle(sortNewest(questions.filter((q) => q.category === "TKP")).slice(0, 90)).slice(0, 45);
+  return [...twk, ...tiu, ...tkp];
+}
+
 document.getElementById("btn-start-tryout").addEventListener("click", () => {
-  const all = [...(state.bank.questions || [])];
-  startQuiz(all, "Simulasi CAT", true);
+  const catSet = pickCatSet(state.bank.questions || []);
+  startQuiz(catSet, `Simulasi CAT (${catSet.length} Soal)`, true);
 });
 
 document.getElementById("btn-start-filtered").addEventListener("click", () => {
