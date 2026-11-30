@@ -146,24 +146,25 @@ def resolve_gemini_models(api_key: str, preferred: str = "") -> list[str]:
             if "gemini" in name.lower()
             and not any(
                 x in name.lower()
-                for x in ("image", "tts", "audio", "robotics", "embedding", "lite", "omni", "preview")
+                for x in ("image", "tts", "audio", "robotics", "embedding", "omni", "preview")
             )
         ]
-        # Prioritaskan gemini-3.8-flash / gemini-flash-latest lalu versi terbesar
+        # Prioritaskan flash standar, lalu flash-lite (lebih jarang 503), lalu versi terbesar
         def model_rank(n: str) -> tuple:
             low = n.lower()
             return (
                 low == "gemini-3.8-flash",
                 low == "gemini-flash-latest",
-                "flash" in low,
+                "flash" in low and "lite" not in low,
+                "lite" in low,
                 low,
             )
 
         filtered.sort(key=model_rank, reverse=True)
         if filtered:
-            return filtered[:5]
+            return filtered[:8]
         if candidates:
-            return candidates[:5]
+            return candidates[:8]
     except Exception as exc:
         print(f"[WARN] Could not list Gemini models: {exc}")
     return ["gemini-3.8-flash", "gemini-flash-latest"]
