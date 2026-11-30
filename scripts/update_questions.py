@@ -38,7 +38,10 @@ SYSTEM_INSTRUCTION = """Kamu adalah penyusun soal CAT CPNS resmi Indonesia tahun
 - TIU: Silogisme, Analitis, Penalaran Induktif (BARU 2026, menggantikan Analogi Kata), Berhitung, Deret Angka, Perbandingan Kuantitatif 2-3 data (BARU 2026), Soal Cerita, Analogi Gambar, Serial Gambar, Penalaran Matriks (BARU 2026, menggantikan Ketidaksamaan Gambar). JANGAN membuat soal Analogi Kata atau Ketidaksamaan Gambar yang sudah dihapus.
 - TKP: Pelayanan Publik, Profesionalisme, Jejaring Kerja, Sosial Budaya, Adaptasi terhadap Perkembangan TIK (BARU 2026), Anti-Radikalisme.
 
-Tugasmu: Dari judul, deskripsi, dan transkrip video YouTube berikut, ekstrak maksimal 3 soal latihan CPNS berkualitas tinggi (atau susun ulang menjadi soal lengkap jika di transkrip hanya dibahas konsepnya).
+Tugasmu: Dari judul, deskripsi, dan transkrip video YouTube berikut, ekstrak maksimal 3 soal latihan CPNS berkualitas tinggi.
+ATURAN KETAT PENYARINGAN:
+- Jika video hanya berupa vlog, curhat, motivasi, tips tidur/persiapan umum, berita jadwal/pendaftaran, atau tidak ada soal/materi SKD yang jelas pada transkrip/deskripsi, WAJIB kembalikan [].
+- JANGAN mengarang soal dari judul yang tidak berisi soal atau materi TWK/TIU/TKP.
 Keluarkan HANYA JSON array valid tanpa markdown fence, dengan skema tiap item:
 {
   "category": "TWK" | "TIU" | "TKP",
@@ -255,11 +258,18 @@ def main() -> int:
             if vid["url"] in existing_urls:
                 continue
             transcript = fetch_transcript(vid["video_id"])
+            combined_text = f"{vid['title']} {vid['description']} {transcript}".lower()
+            has_skd_signal = any(
+                kw in combined_text
+                for kw in ("soal", "pembahasan", "twk", "tiu", "tkp", "silogisme", "deret", "matriks", "induktif", "tryout", "fr ")
+            )
+            if not transcript and not has_skd_signal:
+                continue
             prompt = (
                 f"Judul: {vid['title']}\n"
                 f"Channel: {vid['channel']}\n"
                 f"Deskripsi: {vid['description'][:1000]}\n"
-                f"Transkrip: {transcript or '(tidak tersedia, gunakan konteks judul/deskripsi jika cukup)'}"
+                f"Transkrip: {transcript or '(tidak tersedia; jika judul/deskripsi tidak memuat soal atau materi SKD, kembalikan [])'}"
             )
             extracted = call_gemini(gemini_key, gemini_models, prompt)
             time.sleep(2)
