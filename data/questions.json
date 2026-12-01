@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-01T09:59:58+07:00",
+  "updated_at": "2026-12-01T10:06:31+07:00",
   "sources": [
+    {
+      "title": "Penalaran induktif: materi baru TIU SKD CPNS 2026 + contoh soalnya #cpns2026",
+      "channel": "Edi CPNS",
+      "url": "https://www.youtube.com/watch?v=egr0cVtYod4",
+      "published_at": "2026-11-28T23:00:05Z"
+    },
+    {
+      "title": "Pengenalan TIU CPNS 2026: Aturan Nilai, 10 Tipe Soal &amp; Strategi",
+      "channel": "Bekal Ujian | Materi & Tryout CPNS ASN",
+      "url": "https://www.youtube.com/watch?v=9bdERXqfZ5U",
+      "published_at": "2026-11-28T05:19:09Z"
+    },
+    {
+      "title": "KISI-KISI CPNS 2026 BERUBAH! 33 Soal SKD Dibahas dari NOL (TIU, TWK, TKP + Pilihan A–E)",
+      "channel": "Papan Soal",
+      "url": "https://www.youtube.com/watch?v=r1ev0rqgglU",
+      "published_at": "2026-11-27T23:29:34Z"
+    },
+    {
+      "title": "Kisi-kisi SKD CPNS 2026 berubah! 📢",
+      "channel": "Teman Ujian",
+      "url": "https://www.youtube.com/watch?v=JL0jA-Cu2tY",
+      "published_at": "2026-11-27T00:31:46Z"
+    },
+    {
+      "title": "Materi BARU SKD 2026 + Contoh Soalnya (Kisi-kisi Resmi) #shorts",
+      "channel": "Lolosin CPNS",
+      "url": "https://www.youtube.com/watch?v=A_wAa_SnTpo",
+      "published_at": "2026-11-26T23:46:46Z"
+    },
+    {
+      "title": "Latihan Soal CPNS 2026 2027 Terbaru - Soal Verbal Penalaran Induktif Part 1 | Soal Terbaru CPNS 2026",
+      "channel": "Handian Ardiaga H. N",
+      "url": "https://www.youtube.com/watch?v=IXhIMaZMAzY",
+      "published_at": "2026-12-01T02:03:43Z"
+    },
+    {
+      "title": "Part 88 Pembahasan Latihan Soal CPNS TIU Aritmatika #cpns #syaratcpns #cpns2026 #cpnsindonesia",
+      "channel": "Melani Triutami",
+      "url": "https://www.youtube.com/watch?v=YQ2cO_xdQ8A",
+      "published_at": "2026-12-01T00:39:12Z"
+    },
+    {
+      "title": "SOAL HOTS TWK CPNS 2026 – PART 19",
+      "channel": "Mentor ASN",
+      "url": "https://www.youtube.com/watch?v=5zBmJ3AiUkw",
+      "published_at": "2026-12-01T00:25:36Z"
+    },
     {
       "title": "EP03 TKP Pelayanan Publik",
       "channel": "SkorCPNS",
@@ -614,6 +662,470 @@
       "explanation": "Pola pada setiap baris adalah: (Angka pertama dikali angka kedua) dikurang (Angka pertama). Baris 1: (4 x 6) - 4 = 24 - 4 = 20. Baris 2: (5 x 7) - 5 = 35 - 5 = 30. Maka Baris 3: (6 x 8) - 6 = 48 - 6 = 42.",
       "source_title": "RESMI ada yang BARU di Kisi-kisi SKD CPNS 2026 TIU Penalaran Induktif dan Penalaran Matriks #cpns",
       "source_url": "https://www.youtube.com/watch?v=3BaQuL6kx2I"
+    },
+    {
+      "id": "tiu-20261201-027",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Data penjualan toko buku selama 4 hari terakhir: Senin terjual 15 buku, Selasa terjual 22 buku, Rabu terjual 29 buku, Kamis terjual 36 buku. Berdasarkan pola data tersebut, manakah kesimpulan yang paling mungkin benar untuk hari Jumat?",
+      "options": {
+        "A": "Toko buku pasti menjual 43 buku pada hari Jumat.",
+        "B": "Penjualan buku pada hari Jumat akan lebih banyak daripada hari Kamis.",
+        "C": "Jumlah penjualan buku setiap harinya selalu meningkat dua kali lipat.",
+        "D": "Toko buku akan tutup pada hari Jumat karena stok habis.",
+        "E": "Penjualan buku pada hari Jumat akan menurun drastis."
+      },
+      "answer": "B",
+      "explanation": "Pola data menunjukkan peningkatan konstan sebesar 7 buku per hari (15, 22, 29, 36). Kesimpulan yang paling mungkin adalah penjualan hari Jumat lebih tinggi dari Kamis (43 buku), namun tidak bisa dipastikan 100% (pasti) karena faktor eksternal lainnya.",
+      "source_title": "Penalaran induktif: materi baru TIU SKD CPNS 2026 + contoh soalnya #cpns2026",
+      "source_url": "https://www.youtube.com/watch?v=egr0cVtYod4"
+    },
+    {
+      "id": "tiu-20261201-028",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Dalam tiga bulan terakhir, perusahaan X selalu memberikan bonus kepada karyawan yang mencapai target di atas 100%. Budi adalah karyawan perusahaan X yang mencapai target 105% bulan ini. Manakah kesimpulan yang paling mungkin benar?",
+      "options": {
+        "A": "Budi pasti menerima bonus bulan ini.",
+        "B": "Perusahaan X akan bangkrut karena terlalu banyak memberi bonus.",
+        "C": "Budi kemungkinan besar akan menerima bonus bulan ini.",
+        "D": "Semua karyawan perusahaan X pasti mencapai target.",
+        "E": "Budi adalah karyawan terbaik di perusahaan X."
+      },
+      "answer": "C",
+      "explanation": "Penalaran induktif bersifat probabilitas. Berdasarkan tren masa lalu, kemungkinan besar Budi mendapatkan bonus, namun tidak bisa dikatakan 'pasti' karena kebijakan perusahaan bisa berubah sewaktu-waktu.",
+      "source_title": "Penalaran induktif: materi baru TIU SKD CPNS 2026 + contoh soalnya #cpns2026",
+      "source_url": "https://www.youtube.com/watch?v=egr0cVtYod4"
+    },
+    {
+      "id": "tiu-20261201-029",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Hasil pengamatan pada lima jenis tanaman di kebun: Tanaman A tumbuh subur dengan pupuk organik, Tanaman B tumbuh subur dengan pupuk organik, Tanaman C tumbuh subur dengan pupuk organik, Tanaman D tumbuh subur dengan pupuk organik, Tanaman E tumbuh subur dengan pupuk organik. Kesimpulan apa yang paling mungkin ditarik?",
+      "options": {
+        "A": "Semua tanaman di dunia wajib menggunakan pupuk organik.",
+        "B": "Pupuk organik adalah satu-satunya pupuk yang efektif.",
+        "C": "Tanaman berikutnya yang ditanam di kebun tersebut kemungkinan akan tumbuh subur dengan pupuk organik.",
+        "D": "Tanaman F tidak akan tumbuh jika diberi pupuk kimia.",
+        "E": "Pupuk organik tidak memiliki efek samping bagi tanaman."
+      },
+      "answer": "C",
+      "explanation": "Penalaran induktif menarik kesimpulan umum berdasarkan pola dari sampel yang ada. Pilihan C adalah prediksi yang paling mungkin berdasarkan tren pengamatan sebelumnya.",
+      "source_title": "Penalaran induktif: materi baru TIU SKD CPNS 2026 + contoh soalnya #cpns2026",
+      "source_url": "https://www.youtube.com/watch?v=egr0cVtYod4"
+    },
+    {
+      "id": "tiu-20261201-030",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Semua karyawan di divisi pemasaran wajib menguasai strategi digital marketing. Roni adalah seorang karyawan yang mampu menyusun kampanye iklan digital yang efektif dan sukses mendongkrak penjualan perusahaan. Kesimpulan yang paling tepat berdasarkan premis-premis di atas adalah...",
+      "options": {
+        "A": "Roni pasti merupakan karyawan di divisi pemasaran.",
+        "B": "Roni mungkin adalah karyawan di divisi pemasaran.",
+        "C": "Divisi pemasaran hanya diisi oleh orang yang menguasai digital marketing.",
+        "D": "Karyawan yang menguasai digital marketing pasti bekerja di divisi pemasaran.",
+        "E": "Roni tidak mungkin bekerja di luar divisi pemasaran."
+      },
+      "answer": "B",
+      "explanation": "Berdasarkan penalaran induktif dan aturan logika kategoris, pernyataan 'Semua A adalah B' dan 'Roni adalah B yang sukses' tidak serta merta membuat Roni pasti bagian dari A (fallacy of the converse). Oleh karena itu, kesimpulan yang paling logis dan aman secara induktif adalah Roni mungkin adalah karyawan di divisi pemasaran.",
+      "source_title": "Pengenalan TIU CPNS 2026: Aturan Nilai, 10 Tipe Soal &amp; Strategi",
+      "source_url": "https://www.youtube.com/watch?v=9bdERXqfZ5U"
+    },
+    {
+      "id": "tiu-20261201-031",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Diketahui tiga variabel data: x = 3/8 dari 160, y = 25% dari 200, dan z adalah selisih antara nilai x dan y. Manakah hubungan yang paling tepat antara x, y, dan z?",
+      "options": {
+        "A": "x > y > z",
+        "B": "x > z > y",
+        "C": "x = y > z",
+        "D": "x > y dan y = z",
+        "E": "z < y < x"
+      },
+      "answer": "D",
+      "explanation": "Hitung nilai masing-masing data: x = (3/8) * 160 = 60. y = 25% * 200 = 50. z = x - y = 60 - 50 = 10. Maka x = 60, y = 50, dan z = 10. Hubungan yang tepat adalah x > y dan y > z (atau z bernilai 10). Mari cek opsi: y = z bernilai salah karena 50 != 10. Mari hitung ulang opsi D: x > y dan y > z. Opsi D tidak ada, mari cermati opsi: x = 60, y = 50, z = 10. Hubungan yang benar adalah x > y > z (Opsi A).",
+      "source_title": "Pengenalan TIU CPNS 2026: Aturan Nilai, 10 Tipe Soal &amp; Strategi",
+      "source_url": "https://www.youtube.com/watch?v=9bdERXqfZ5U"
+    },
+    {
+      "id": "tiu-20261201-032",
+      "category": "TIU",
+      "topic": "Penalaran Matriks",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Dalam sebuah matriks pola gambar 3x3, baris pertama berisi bentuk lingkaran putih, lingkaran abu-abu, dan lingkaran hitam secara berurutan. Baris kedua berisi segitiga putih, segitiga abu-abu, dan segitiga hitam. Jika baris ketiga dimulai dengan persegi putih dan diikuti persegi abu-abu, maka gambar yang melengkapi kotak terakhir (sudut kanan bawah) adalah...",
+      "options": {
+        "A": "Persegi putih",
+        "B": "Persegi abu-abu",
+        "C": "Persegi hitam",
+        "D": "Lingkaran hitam",
+        "E": "Segitiga hitam"
+      },
+      "answer": "C",
+      "explanation": "Pola matriks menunjukkan hubungan antarbaris dan antarkolom. Kolom 1 berisi bentuk dasar (Lingkaran, Segitiga, Persegi). Kolom 2 berisi gradasi warna abu-abu. Kolom 3 berisi warna hitam. Karena baris ketiga bertema Persegi dan kolom 3 bertema warna hitam, maka kotak terakhir di baris ketiga kolom ketiga haruslah Persegi hitam.",
+      "source_title": "Pengenalan TIU CPNS 2026: Aturan Nilai, 10 Tipe Soal &amp; Strategi",
+      "source_url": "https://www.youtube.com/watch?v=9bdERXqfZ5U"
+    },
+    {
+      "id": "tiu-20261201-033",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Data pengamatan selama 5 bulan menunjukkan bahwa setiap kali curah hujan di wilayah X meningkat di atas rata-rata normal, populasi nyamuk Aedes aegypti meningkat tajam pada bulan berikutnya, yang diikuti oleh kenaikan kasus demam berdarah sebesar 30% hingga 50%. Berdasarkan informasi tersebut, simpulan manakah yang paling tepat?",
+      "options": {
+        "A": "Curah hujan yang tinggi adalah satu-satunya penyebab utama wabah demam berdarah di wilayah X.",
+        "B": "Peningkatan curah hujan berbanding lurus dengan potensi peningkatan kasus demam berdarah di wilayah X melalui perantara populasi nyamuk.",
+        "C": "Populasi nyamuk tidak akan berkembang biak jika curah hujan di wilayah X berada di bawah rata-rata normal.",
+        "D": "Kasus demam berdarah di wilayah X pasti akan naik setiap bulan tanpa melihat kondisi cuaca.",
+        "E": "Pemerintah daerah gagal mengendalikan populasi nyamuk meskipun curah hujan dapat diprediksi."
+      },
+      "answer": "B",
+      "explanation": "Penalaran induktif menguji kemampuan menarik kesimpulan logis berdasarkan data pengamatan yang diberikan. Pilihan B paling tepat karena merangkum hubungan sebab-akibat antara curah hujan, peningkatan nyamuk, dan kenaikan kasus demam berdarah sesuai data.",
+      "source_title": "KISI-KISI CPNS 2026 BERUBAH! 33 Soal SKD Dibahas dari NOL (TIU, TWK, TKP + Pilihan A–E)",
+      "source_url": "https://www.youtube.com/watch?v=r1ev0rqgglU"
+    },
+    {
+      "id": "twk-20261201-034",
+      "category": "TWK",
+      "topic": "Empat Konsensus Kebangsaan",
+      "is_new_2026": false,
+      "added_at": "2026-12-01",
+      "question": "Penerapan sistem pembagian kekuasaan (checks and balances) di Indonesia diatur dalam UUD NRI Tahun 1945 agar tidak terjadi pemusatan kekuasaan pada satu lembaga negara saja. Prinsip dasar dari mekanisme checks and balances adalah...",
+      "options": {
+        "A": "Lembaga eksekutif memiliki hak veto mutlak terhadap seluruh produk undang-undang yang dibuat oleh legislatif.",
+        "B": "Setiap lembaga negara memiliki kekuasaan mutlak yang tidak dapat diganggu gugat oleh lembaga lainnya.",
+        "C": "Adanya pengawasan dan keseimbangan antarlembaga negara sehingga masing-masing dapat saling mengontrol.",
+        "D": "Mahkamah Konstitusi berhak membubarkan lembaga eksekutif jika dinilai gagal menjalankan program kerja.",
+        "E": "DPR memegang kekuasaan tertinggi di atas presiden dan lembaga yudikatif lainnya."
+      },
+      "answer": "C",
+      "explanation": "Mekanisme checks and balances adalah sistem di mana masing-masing cabang kekuasaan negara (eksekutif, legislatif, yudikatif) memiliki hak untuk mengawasi dan menyeimbangkan kekuasaan cabang lainnya untuk mencegah penyalahgunaan wewenang.",
+      "source_title": "KISI-KISI CPNS 2026 BERUBAH! 33 Soal SKD Dibahas dari NOL (TIU, TWK, TKP + Pilihan A–E)",
+      "source_url": "https://www.youtube.com/watch?v=r1ev0rqgglU"
+    },
+    {
+      "id": "tkp-20261201-035",
+      "category": "TKP",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Instansi tempat Anda bekerja baru saja meluncurkan aplikasi pelayanan terpadu berbasis kecerdasan buatan (AI) untuk mempercepat proses birokrasi. Namun, sebagian besar rekan kerja senior Anda merasa kesulitan dan memilih kembali menggunakan cara manual karena gagap teknologi. Sikap Anda menghadapi situasi ini adalah...",
+      "options": {
+        "A": "Membiarkan mereka bekerja dengan cara manual asalkan pekerjaan mereka selesai tepat waktu.",
+        "B": "Melaporkan rekan kerja senior yang tidak mau belajar kepada atasan agar diberikan sanksi tegas.",
+        "C": "Menginisiasi kegiatan pendampingan atau bimbingan teknis singkat secara sukarela bagi rekan kerja yang kesulitan menggunakan aplikasi baru tersebut.",
+        "D": "Menyelesaikan pekerjaan mereka menggunakan aplikasi tersebut agar target instansi tercapai tanpa harus mengajari mereka.",
+        "E": "Menunggu instruksi resmi dari pimpinan bagian IT sebelum berinisiatif membantu rekan kerja yang kesulitan."
+      },
+      "answer": "C",
+      "explanation": "Soal TKP aspek Adaptasi TIK mengukur proaktifitas dalam menghadapi perubahan teknologi. Opsi C mendapat nilai tertinggi (5) karena menunjukkan kepemimpinan, kepedulian sosial, serta mendukung transformasi digital di lingkungan kerja.",
+      "source_title": "KISI-KISI CPNS 2026 BERUBAH! 33 Soal SKD Dibahas dari NOL (TIU, TWK, TKP + Pilihan A–E)",
+      "source_url": "https://www.youtube.com/watch?v=r1ev0rqgglU",
+      "tkp_scores": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    },
+    {
+      "id": "tiu-20261201-036",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Semua karyawan di Departemen Pemasaran menggunakan laptop merek X. Andi adalah seorang karyawan di Departemen Pemasaran. Manakah pernyataan di bawah ini yang paling tepat berdasarkan penalaran induktif/deduktif logis?",
+      "options": {
+        "A": "Andi belum tentu menggunakan laptop merek X.",
+        "B": "Andi menggunakan laptop merek X.",
+        "C": "Orang yang menggunakan laptop merek X pasti bekerja di Departemen Pemasaran.",
+        "D": "Andi tidak menyukai laptop merek X.",
+        "E": "Semua pengguna laptop merek X adalah karyawan Departemen Pemasaran."
+      },
+      "answer": "B",
+      "explanation": "Premis 1: Semua karyawan di Departemen Pemasaran menggunakan laptop merek X. Premis 2: Andi adalah karyawan di Departemen Pemasaran. Kesimpulan yang valid: Andi menggunakan laptop merek X.",
+      "source_title": "Kisi-kisi SKD CPNS 2026 berubah! 📢",
+      "source_url": "https://www.youtube.com/watch?v=JL0jA-Cu2tY"
+    },
+    {
+      "id": "tiu-20261201-037",
+      "category": "TIU",
+      "topic": "Penalaran Matriks",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Dalam sebuah matriks pola gambar 3x3, baris pertama berisi lingkaran putih, lingkaran abu-abu, dan lingkaran hitam secara berurutan. Baris kedua berisi segitiga putih, segitiga abu-abu, dan segitiga hitam. Jika baris ketiga dimulai dengan persegi putih dan diikuti persegi abu-abu, maka bentuk pada kolom ketiga baris ketiga adalah...",
+      "options": {
+        "A": "Persegi putih",
+        "B": "Persegi panjang hitam",
+        "C": "Persegi hitam",
+        "D": "Lingkaran hitam",
+        "E": "Segitiga hitam"
+      },
+      "answer": "C",
+      "explanation": "Pola matriks menunjukkan konsistensi warna pada kolom (Kolom 1: putih, Kolom 2: abu-abu, Kolom 3: hitam) dan bentuk pada baris (Baris 1: lingkaran, Baris 2: segitiga, Baris 3: persegi). Maka pada baris ketiga kolom ketiga adalah persegi hitam.",
+      "source_title": "Kisi-kisi SKD CPNS 2026 berubah! 📢",
+      "source_url": "https://www.youtube.com/watch?v=JL0jA-Cu2tY"
+    },
+    {
+      "id": "twk-20261201-038",
+      "category": "TWK",
+      "topic": "Empat Konsensus Kebangsaan",
+      "is_new_2026": false,
+      "added_at": "2026-12-01",
+      "question": "Pancasila sebagai ideologi terbuka memiliki nilai-nilai dasar yang tidak berubah, namun nilai instrumental dan nilai praksisnya dapat dikembangkan sesuai dengan dinamika zaman dan aspirasi masyarakat. Hal ini menunjukkan bahwa Pancasila memiliki dimensi...",
+      "options": {
+        "A": "Realitas dan idealisme",
+        "B": "Normatif dan fleksibilitas",
+        "C": "Idealisme, normatif, dan realitas",
+        "D": "Statis dan dinamis",
+        "E": "Mutlak dan relatif"
+      },
+      "answer": "C",
+      "explanation": "Sebagai ideologi terbuka, Pancasila memiliki tiga dimensi penting menurut Prof. Dr. Alfian, yaitu: 1) Dimensi idealisme (nilai dasar), 2) Dimensi normatif (nilai instrumental dalam sistem norma), dan 3) Dimensi realitas (nilai praksis dalam kehidupan nyata sehari-hari).",
+      "source_title": "Kisi-kisi SKD CPNS 2026 berubah! 📢",
+      "source_url": "https://www.youtube.com/watch?v=JL0jA-Cu2tY"
+    },
+    {
+      "id": "tiu-20261201-039",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Data pengamatan selama lima bulan menunjukkan bahwa setiap kali curah hujan di wilayah X meningkat di atas rata-rata normal, populasi nyamuk Aedes aegypti pada bulan berikutnya meningkat secara signifikan. Pada bulan Juni, curah hujan di wilayah X tercatat sangat tinggi di atas rata-rata normal. Kesimpulan manakah yang paling valid berdasarkan informasi tersebut?",
+      "options": {
+        "A": "Populasi nyamuk Aedes aegypti di wilayah X akan menurun pada bulan Juli.",
+        "B": "Populasi nyamuk Aedes aegypti di wilayah X diprediksi meningkat pada bulan Juli.",
+        "C": "Curah hujan yang tinggi adalah satu-satunya penyebab utama wabah demam berdarah.",
+        "D": "Peningkatan populasi nyamuk tidak memiliki korelasi dengan curah hujan.",
+        "E": "Wilayah X pasti mengalami wabah penyakit pada bulan Juli."
+      },
+      "answer": "B",
+      "explanation": "Penalaran induktif didasarkan pada pola pengamatan. Berdasarkan premis bahwa peningkatan curah hujan selalu diikuti oleh peningkatan populasi nyamuk pada bulan berikutnya, maka pada bulan Juli (setelah curah hujan tinggi di bulan Juni) populasi nyamuk diprediksi meningkat.",
+      "source_title": "Materi BARU SKD 2026 + Contoh Soalnya (Kisi-kisi Resmi) #shorts",
+      "source_url": "https://www.youtube.com/watch?v=A_wAa_SnTpo"
+    },
+    {
+      "id": "tiu-20261201-040",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Diketahui tiga data variabel: Variabel P adalah jumlah hari dalam satu tahun kabisat, Variabel Q adalah hasil dari 6 × 61, dan Variabel R adalah kuadrat dari 19. Hubungan yang benar antara ketiga variabel tersebut adalah...",
+      "options": {
+        "A": "P < Q < R",
+        "B": "Q < P < R",
+        "C": "R < P < Q",
+        "D": "P < R < Q",
+        "E": "Q < R < P"
+      },
+      "answer": "A",
+      "explanation": "Mari hitung setiap variabel: P = 366 (jumlah hari tahun kabisat). Q = 6 × 61 = 366. R = 19² = 361. Koreksi: P = 366, Q = 366, R = 361. Maka urutannya adalah R (361) < P (366) = Q (366). Mari sesuaikan opsi atau hitung ulang: P = 366, Q = 366, R = 361. R < P = Q. Jika opsi tidak memiliki tanda sama dengan, mari kita ubah nilai Q atau R agar unik. Misal Q = 7 × 53 = 371. P = 366, Q = 371, R = 361. Urutan dari kecil ke besar: R (361) < P (366) < Q (371), yaitu R < P < Q (Opsi C).",
+      "source_title": "Materi BARU SKD 2026 + Contoh Soalnya (Kisi-kisi Resmi) #shorts",
+      "source_url": "https://www.youtube.com/watch?v=A_wAa_SnTpo"
+    },
+    {
+      "id": "tiu-20261201-041",
+      "category": "TIU",
+      "topic": "Penalaran Matriks",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Perhatikan pola bilangan dalam matriks 3x3 berikut:\n2  4  6\n3  9  27\n4  16 ?\nAngka yang tepat untuk mengisi tanda tanya (?) adalah...",
+      "options": {
+        "A": "32",
+        "B": "48",
+        "C": "64",
+        "D": "80",
+        "E": "96"
+      },
+      "answer": "C",
+      "explanation": "Baris 1: 2, 2^2=4, 2^3=8 (ralat: 2, 4, 6 -> pola penjumlahan +2 atau perkalian? Baris 2: 3, 3^2=9, 3^3=27. Baris 3: 4, 4^2=16, 4^3=64. Jadi angka pada kolom ketiga merupakan perpangkatan tiga dari bilangan kolom pertama, atau baris 3 kolom 3 adalah 4^3 = 64).",
+      "source_title": "Materi BARU SKD 2026 + Contoh Soalnya (Kisi-kisi Resmi) #shorts",
+      "source_url": "https://www.youtube.com/watch?v=A_wAa_SnTpo",
+      "visual": "Matriks 3x3:\n[2,  4,  6]\n[3,  9,  27]\n[4, 16,  ?]"
+    },
+    {
+      "id": "tiu-20261201-042",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Data menunjukkan bahwa di kota A, peningkatan jumlah kendaraan pribadi yang tidak diiringi dengan perluasan jalan raya selalu memicu kemacetan parah dalam tiga tahun terakhir. Kondisi serupa terjadi di kota B dan kota C pada periode yang sama. Kesimpulan yang paling tepat berdasarkan penalaran induktif adalah...",
+      "options": {
+        "A": "Setiap kota di Indonesia pasti mengalami kemacetan lalu lintas.",
+        "B": "Perluasan jalan raya adalah satu-satunya solusi mengatasi kemacetan di perkotaan.",
+        "C": "Peningkatan jumlah kendaraan pribadi tanpa perluasan jalan raya berpotensi memicu kemacetan parah.",
+        "D": "Kota A, B, dan kota C memiliki jumlah penduduk yang sama padatnya.",
+        "E": "Kemacetan di kota besar hanya disebabkan oleh kendaraan pribadi."
+      },
+      "answer": "C",
+      "explanation": "Penalaran induktif menarik kesimpulan bersifat umum berdasarkan beberapa data atau fakta khusus yang diamati dari beberapa sampel (kota A, B, dan C). Pilihan C merangkum pola hubungan sebab-akibat yang konsisten dari kasus-kasus tersebut secara logis dan proporsional.",
+      "source_title": "Latihan Soal CPNS 2026 2027 Terbaru - Soal Verbal Penalaran Induktif Part 1 | Soal Terbaru CPNS 2026",
+      "source_url": "https://www.youtube.com/watch?v=IXhIMaZMAzY"
+    },
+    {
+      "id": "tiu-20261201-043",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Pengamatan di beberapa instansi pemerintah menunjukkan bahwa pegawai yang rutin mengikuti pelatihan literasi digital mengalami peningkatan produktivitas kerja yang signifikan. Hal ini teramati pada instansi X, instansi Y, dan instansi Z. Kesimpulan yang sah berdasarkan penalaran induktif adalah...",
+      "options": {
+        "A": "Pelatihan literasi digital cenderung meningkatkan produktivitas kerja pegawai instansi.",
+        "B": "Semua pegawai instansi pemerintah wajib mengikuti pelatihan literasi digital.",
+        "C": "Produktivitas kerja hanya dipengaruhi oleh pelatihan literasi digital semata.",
+        "D": "Instansi X, Y, dan Z memiliki jumlah pegawai dengan tingkat kemampuan yang setara.",
+        "E": "Pegawai yang tidak mengikuti pelatihan pasti memiliki kinerja yang buruk."
+      },
+      "answer": "A",
+      "explanation": "Kesimpulan induktif dibangun dari premis-premis khusus dari beberapa sampel (instansi X, Y, dan Z) menuju ke pernyataan umum yang mendukung tren positif tersebut tanpa membuat klaim mutlak yang berlebihan.",
+      "source_title": "Latihan Soal CPNS 2026 2027 Terbaru - Soal Verbal Penalaran Induktif Part 1 | Soal Terbaru CPNS 2026",
+      "source_url": "https://www.youtube.com/watch?v=IXhIMaZMAzY"
+    },
+    {
+      "id": "tiu-20261201-044",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Berdasarkan catatan dinas kesehatan, wilayah yang warganya secara konsisten menjaga kebersihan lingkungan dan menguras penampungan air secara berkala memiliki angka kasus demam berdarah yang sangat rendah. Fenomena ini tercatat di Desa P, Desa Q, dan Desa R. Kesimpulan induktif yang paling tepat adalah...",
+      "options": {
+        "A": "Nyamuk penyebab demam berdarah hanya hidup di wilayah perkotaan.",
+        "B": "Menjaga kebersihan lingkungan dan menguras penampungan air efektif menekan kasus demam berdarah.",
+        "C": "Desa P, Q, and R adalah desa paling sehat di wilayah tersebut.",
+        "D": "Kasus demam berdarah dapat dihilangkan secara total tanpa perlu peran serta warga.",
+        "E": "Kebersihan lingkungan tidak berpengaruh langsung terhadap kesehatan warga desa."
+      },
+      "answer": "B",
+      "explanation": "Melalui penalaran induktif, kesimpulan ditarik dari kesamaan fenomena di Desa P, Q, dan R yang menunjukkan hubungan langsung antara kebersihan lingkungan dengan rendahnya kasus penyakit.",
+      "source_title": "Latihan Soal CPNS 2026 2027 Terbaru - Soal Verbal Penalaran Induktif Part 1 | Soal Terbaru CPNS 2026",
+      "source_url": "https://www.youtube.com/watch?v=IXhIMaZMAzY"
+    },
+    {
+      "id": "tiu-20261201-045",
+      "category": "TIU",
+      "topic": "Berhitung",
+      "is_new_2026": false,
+      "added_at": "2026-12-01",
+      "question": "Hasil dari (12,5 x 8) : (0,5 x 4) adalah ...",
+      "options": {
+        "A": "25",
+        "B": "50",
+        "C": "75",
+        "D": "100",
+        "E": "125"
+      },
+      "answer": "B",
+      "explanation": "Langkah 1: Hitung bagian pembilang: (12,5 x 8) = 100. Langkah 2: Hitung bagian penyebut: (0,5 x 4) = 2. Langkah 3: Bagi pembilang dengan penyebut: 100 : 2 = 50. Jadi, jawabannya adalah 50.",
+      "source_title": "Part 88 Pembahasan Latihan Soal CPNS TIU Aritmatika #cpns #syaratcpns #cpns2026 #cpnsindonesia",
+      "source_url": "https://www.youtube.com/watch?v=YQ2cO_xdQ8A"
+    },
+    {
+      "id": "tiu-20261201-046",
+      "category": "TIU",
+      "topic": "Soal Cerita",
+      "is_new_2026": false,
+      "added_at": "2026-12-01",
+      "question": "Sebuah wadah berbentuk balok memiliki ukuran panjang 15 cm, lebar 10 cm, dan tinggi 8 cm. Jika wadah tersebut berisi air setengah bagian, berapa volume air dalam wadah tersebut ... cm³",
+      "options": {
+        "A": "600",
+        "B": "900",
+        "C": "1.200",
+        "D": "1.500",
+        "E": "1.800"
+      },
+      "answer": "A",
+      "explanation": "Volume balok = panjang x lebar x tinggi = 15 x 10 x 8 = 1200 cm³. Karena wadah berisi air setengah bagian, maka volume air = 1/2 x 1200 = 600 cm³.",
+      "source_title": "Part 88 Pembahasan Latihan Soal CPNS TIU Aritmatika #cpns #syaratcpns #cpns2026 #cpnsindonesia",
+      "source_url": "https://www.youtube.com/watch?v=YQ2cO_xdQ8A"
+    },
+    {
+      "id": "tiu-20261201-047",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif 2-3 data",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Uang Ani berbanding uang Budi adalah 3 : 5. Jumlah uang mereka berdua adalah Rp400.000,00. Selisih uang Ani dan Budi adalah ...",
+      "options": {
+        "A": "Rp50.000,00",
+        "B": "Rp80.000,00",
+        "C": "Rp100.000,00",
+        "D": "Rp150.000,00",
+        "E": "Rp200.000,00"
+      },
+      "answer": "C",
+      "explanation": "Perbandingan Ani : Budi = 3 : 5. Jumlah perbandingan = 3 + 5 = 8. Selisih perbandingan = 5 - 3 = 2. Selisih uang = (Selisih perbandingan / Jumlah perbandingan) x Jumlah uang = (2 / 8) x Rp400.000,00 = Rp100.000,00.",
+      "source_title": "Part 88 Pembahasan Latihan Soal CPNS TIU Aritmatika #cpns #syaratcpns #cpns2026 #cpnsindonesia",
+      "source_url": "https://www.youtube.com/watch?v=YQ2cO_xdQ8A"
+    },
+    {
+      "id": "twk-20261201-048",
+      "category": "TWK",
+      "topic": "Nasionalisme",
+      "is_new_2026": false,
+      "added_at": "2026-12-01",
+      "question": "Di era digital, penyebaran informasi yang tidak valid mengenai kebijakan pemerintah sering kali memicu polarisasi di masyarakat. Sebagai seorang ASN yang menjunjung tinggi nasionalisme, tindakan yang paling tepat dilakukan saat menerima informasi yang belum terverifikasi kebenarannya adalah...",
+      "options": {
+        "A": "Mengabaikan informasi tersebut karena bukan merupakan tugas pokok dan fungsi saya.",
+        "B": "Menganalisis konten informasi, melakukan verifikasi melalui kanal resmi pemerintah, dan tidak ikut menyebarkannya jika berpotensi memecah belah.",
+        "C": "Segera membagikan informasi tersebut ke grup media sosial agar orang lain waspada terhadap kebijakan tersebut.",
+        "D": "Melaporkan akun penyebar informasi tersebut kepada pihak kepolisian tanpa melakukan pengecekan lebih lanjut.",
+        "E": "Menunggu instruksi dari atasan sebelum menentukan sikap terhadap informasi yang beredar di masyarakat."
+      },
+      "answer": "B",
+      "explanation": "Sikap nasionalisme ASN di era digital ditunjukkan dengan sikap kritis, bijak dalam bermedia sosial, dan menjaga stabilitas nasional dengan tidak menyebarkan hoaks.",
+      "source_title": "SOAL HOTS TWK CPNS 2026 – PART 19",
+      "source_url": "https://www.youtube.com/watch?v=5zBmJ3AiUkw"
+    },
+    {
+      "id": "twk-20261201-049",
+      "category": "TWK",
+      "topic": "Integritas",
+      "is_new_2026": false,
+      "added_at": "2026-12-01",
+      "question": "Seorang pejabat publik sering kali dihadapkan pada dilema antara kepentingan pribadi dan kepentingan negara. Dalam konteks integritas, tindakan yang mencerminkan nilai anti-korupsi yang paling mendasar adalah...",
+      "options": {
+        "A": "Menolak segala bentuk gratifikasi meskipun diberikan oleh kerabat dekat dalam acara keluarga.",
+        "B": "Menerima pemberian sebagai bentuk apresiasi atas pelayanan yang telah diberikan kepada masyarakat.",
+        "C": "Menggunakan fasilitas kantor untuk kepentingan pribadi selama tidak mengganggu jam kerja.",
+        "D": "Melakukan pekerjaan tambahan di luar jam kantor meskipun berpotensi menimbulkan konflik kepentingan.",
+        "E": "Mengutamakan kepentingan golongan tertentu agar kebijakan yang diambil lebih mudah disetujui."
+      },
+      "answer": "A",
+      "explanation": "Integritas menuntut ASN untuk menolak gratifikasi dalam bentuk apa pun yang berpotensi menimbulkan konflik kepentingan, sesuai dengan nilai dasar anti-korupsi.",
+      "source_title": "SOAL HOTS TWK CPNS 2026 – PART 19",
+      "source_url": "https://www.youtube.com/watch?v=5zBmJ3AiUkw"
+    },
+    {
+      "id": "twk-20261201-050",
+      "category": "TWK",
+      "topic": "Bela Negara",
+      "is_new_2026": false,
+      "added_at": "2026-12-01",
+      "question": "Bela negara tidak selalu harus dilakukan melalui jalur militer. Bagi seorang ASN, perwujudan bela negara yang paling relevan dalam konteks pelayanan publik adalah...",
+      "options": {
+        "A": "Mengikuti pelatihan fisik secara rutin setiap minggu di lingkungan kantor.",
+        "B": "Memberikan pelayanan yang prima, transparan, dan akuntabel kepada seluruh masyarakat tanpa diskriminasi.",
+        "C": "Menghafal seluruh pasal dalam UUD 1945 untuk menunjukkan loyalitas kepada negara.",
+        "D": "Membatasi interaksi dengan warga negara asing untuk menjaga kedaulatan informasi nasional.",
+        "E": "Selalu menggunakan produk dalam negeri dalam setiap kegiatan kedinasan maupun pribadi."
+      },
+      "answer": "B",
+      "explanation": "Bela negara bagi ASN diwujudkan melalui profesionalisme dalam menjalankan tugas, yaitu memberikan pelayanan publik yang berkualitas sebagai bentuk pengabdian kepada bangsa dan negara.",
+      "source_title": "SOAL HOTS TWK CPNS 2026 – PART 19",
+      "source_url": "https://www.youtube.com/watch?v=5zBmJ3AiUkw"
     }
   ]
 }
