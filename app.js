@@ -165,13 +165,15 @@ function renderSources(sources) {
     summaryMap.set(key, cur);
   }
 
-  const ytCards = (sources || []).slice(0, 12).map(
-    (s) => `
+  const ytCards = (sources || []).slice(0, 12).map((s) => {
+    const isYt = /youtube\.com|youtu\.be/i.test(s.url || "");
+    const prefix = isYt ? "YouTube" : "Web";
+    return `
       <div class="source-item">
         <a href="${escapeHtml(s.url)}" target="_blank" rel="noopener">${escapeHtml(s.title)}</a>
-        <div class="source-meta">YouTube: ${escapeHtml(s.channel)} • ${formatDate(s.published_at)}</div>
-      </div>`
-  );
+        <div class="source-meta">${prefix}: ${escapeHtml(s.channel)} • ${formatDate(s.published_at)}</div>
+      </div>`;
+  });
 
   const summaryCards = [...summaryMap.values()]
     .filter((item) => !item.url)
@@ -249,8 +251,9 @@ function renderQuestion() {
   els.qCategory.textContent = q.category;
   els.qTopic.textContent = q.topic || "Umum";
   els.qNewBadge.hidden = !q.is_new_2026;
+  const isYtSource = /youtube\.com|youtu\.be/i.test(q.source_url || "");
   els.qSourceBadge.textContent = q.source_url
-    ? `Sumber: YouTube (${q.source_title || "Video"})`
+    ? `Sumber: ${isYtSource ? "YouTube" : "Web"} (${q.source_title || "Referensi"})`
     : `Sumber: ${q.source_title || "Kisi-Kisi 2026"}`;
   els.qText.textContent = q.question;
 
