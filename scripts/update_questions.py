@@ -75,7 +75,7 @@ def http_post_json(url: str, payload: dict) -> dict:
         headers={"Content-Type": "application/json"},
         method="POST",
     )
-    with urllib.request.urlopen(req, timeout=60) as resp:
+    with urllib.request.urlopen(req, timeout=25) as resp:
         return json.loads(resp.read().decode("utf-8"))
 
 
@@ -173,22 +173,28 @@ def resolve_gemini_models(api_key: str, preferred: str = "") -> list[str]:
                 for x in ("image", "tts", "audio", "robotics", "embedding", "omni", "preview")
             )
         ]
-        # Prioritaskan flash standar, lalu flash-lite (lebih jarang 503), lalu versi terbesar
+        # Prioritaskan flash-lite dulu (paling jarang 503), lalu 3.8-flash / flash-latest; hindari 2.x/3.5/3.6 yang sering 404/hang
         def model_rank(n: str) -> tuple:
             low = n.lower()
             return (
+                "flash-lite" in low,
                 low == "gemini-3.8-flash",
                 low == "gemini-flash-latest",
-                "flash" in low and "lite" not in low,
-                "lite" in low,
+                "flash" in low,
                 low,
             )
 
+        filtered = [
+            n
+            for n in filtered
+            if not any(old in n.lower() for old in ("1.5", "2.0", "2.5", "3.5", "3.6"))
+        ] or filtered
+
         filtered.sort(key=model_rank, reverse=True)
         if filtered:
-            return filtered[:8]
+            return filtered[:5]
         if candidates:
-            return candidates[:8]
+            return candidates[:5]
     except Exception as exc:
         print(f"[WARN] Could not list Gemini models: {exc}")
     return ["gemini-3.8-flash", "gemini-flash-latest"]
@@ -200,7 +206,7 @@ def call_gemini(api_key: str, models: list[str], user_prompt: str) -> list[dict]
         "contents": [{"role": "user", "parts": [{"text": user_prompt}]}],
         "generationConfig": {"temperature": 0.4, "responseMimeType": "application/json"},
     }
-    for model in models:
+    for model in list(models):
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
         try:
             res = http_post_json(url, payload)
@@ -211,6 +217,8 @@ def call_gemini(api_key: str, models: list[str], user_prompt: str) -> list[dict]
         except urllib.error.HTTPError as exc:
             body = exc.read().decode("utf-8", errors="ignore")[:300]
             print(f"[WARN] Gemini HTTP {exc.code} ({model}): {body}")
+            if exc.code == 404 and model in models:
+                models.remove(model)
             if exc.code in (400, 403, 404, 429, 500, 502, 503, 504):
                 continue
             return []
