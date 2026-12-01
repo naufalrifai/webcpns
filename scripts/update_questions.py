@@ -8,6 +8,7 @@ Automatic daily updater for CPNS 2026 CAT questions.
 
 from __future__ import annotations
 
+import html
 import json
 import os
 import re
@@ -16,6 +17,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -27,6 +29,16 @@ except ImportError:
 ROOT = Path(__file__).resolve().parent.parent
 DATA_FILE = ROOT / "data" / "questions.json"
 
+SHORT_QUERIES = [
+    "soal CPNS 2026 TWK TIU TKP",
+    "latihan soal SKD CPNS 2026",
+]
+
+WEB_RSS_QUERIES = [
+    "contoh soal SKD CPNS 2026 dan pembahasan",
+    "latihan soal TIU penalaran induktif matriks CPNS 2026",
+]
+
 SEARCH_QUERIES = [
     "bahas soal SKD CPNS 2026 TWK TIU TKP",
     "soal CPNS 2026 penalaran induktif matriks",
@@ -35,7 +47,7 @@ SEARCH_QUERIES = [
     "try out soal SKD CPNS 2026",
 ]
 
-SYSTEM_INSTRUCTION = """Kamu adalah penyusun soal CAT CPNS resmi Indonesia tahun 2026 berdasarkan KepmenPANRB No. 674 Tahun 2026:
+SYSTEM_INSTRUCTION = """Kamu adalah penyusun & ekstraktor soal CAT CPNS resmi Indonesia tahun 2026 berdasarkan KepmenPANRB No. 674 Tahun 2026:
 - TWK: Empat Konsensus Kebangsaan (Pancasila, UUD 1945, NKRI, Bhinneka Tunggal Ika), Bahasa Indonesia (analisis bacaan), Nasionalisme, Integritas, Bela Negara.
 - TIU: Silogisme, Analitis, Penalaran Induktif (BARU 2026, menggantikan Analogi Kata), Berhitung, Deret Angka, Perbandingan Kuantitatif 2-3 data (BARU 2026), Soal Cerita, Analogi Gambar, Serial Gambar, Penalaran Matriks (BARU 2026, menggantikan Ketidaksamaan Gambar). JANGAN membuat soal Analogi Kata atau Ketidaksamaan Gambar yang sudah dihapus.
 - TKP: Pelayanan Publik, Profesionalisme, Jejaring Kerja, Sosial Budaya, Adaptasi terhadap Perkembangan TIK (BARU 2026), Anti-Radikalisme.
@@ -77,6 +89,103 @@ def http_post_json(url: str, payload: dict) -> dict:
     )
     with urllib.request.urlopen(req, timeout=25) as resp:
         return json.loads(resp.read().decode("utf-8"))
+
+
+def http_get_text(url: str) -> str:
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) CPNS-2026-Updater/1.0"
+        },
+    )
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        return resp.read().decode("utf-8", errors="ignore")
+
+
+def search_youtube_shorts(api_key: str, max_per_query: int = 3) -> list[dict]:
+    published_after = (datetime.now(timezone.utc) - timedelta(days=90)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    seen_ids: set[str] = set()
+    shorts: list[dict] = []
+    for query in SHORT_QUERIES:
+        params = urllib.parse.urlencode(
+            {
+                "part": "snippet",
+                "q": query,
+                "type": "video",
+                "videoDuration": "short",
+                "order": "date",
+                "publishedAfter": published_after,
+                "relevanceLanguage": "id",
+                "maxResults": max_per_query,
+                "key": api_key,
+            }
+        )
+        try:
+            res = http_get_json(f"https://www.googleapis.com/youtube/v3/search?{params}")
+        except urllib.error.URLError:
+            continue
+        for item in res.get("items", []):
+            vid = item.get("id", {}).get("videoId")
+            if not vid or vid in seen_ids:
+                continue
+            seen_ids.add(vid)
+            snippet = item.get("snippet", {})
+            shorts.append(
+                {
+                    "video_id": vid,
+                    "title": snippet.get("title", ""),
+                    "description": snippet.get("description", ""),
+                    "channel": snippet.get("channelTitle", ""),
+                    "published_at": snippet.get("publishedAt", ""),
+                    "url": f"https://www.youtube.com/watch?v={vid}",
+                    "is_short": True,
+                }
+            )
+    return shorts
+
+
+def fetch_web_cpns_articles(max_articles: int = 3) -> list[dict]:
+    articles: list[dict] = []
+    seen_urls: set[str] = set()
+    for q in WEB_RSS_QUERIES:
+        rss_url = (
+            "https://news.google.com/rss/search?q="
+            + urllib.parse.quote(q)
+            + "&hl=id&gl=ID&ceid=ID:id"
+        )
+        try:
+            xml_text = http_get_text(rss_url)
+            root = ET.fromstring(xml_text)
+        except Exception:
+            continue
+        for item in root.findall("./channel/item"):
+            link = (item.findtext("link") or "").strip()
+            title = (item.findtext("title") or "").strip()
+            pub_date = (item.findtext("pubDate") or "").strip()
+            if not link or link in seen_urls:
+                continue
+            seen_urls.add(link)
+            try:
+                raw_html = http_get_text(link)
+                cleaned = re.sub(r"(?is)<(script|style|noscript).*?>.*?</\1>", " ", raw_html)
+                cleaned = re.sub(r"<[^>]+>", " ", cleaned)
+                cleaned = re.sub(r"\s+", " ", html.unescape(cleaned)).strip()
+            except Exception:
+                continue
+            if len(cleaned) < 400:
+                continue
+            articles.append(
+                {
+                    "title": title,
+                    "channel": "Portal Web CPNS 2026",
+                    "url": link,
+                    "published_at": pub_date,
+                    "content": cleaned[:6000],
+                }
+            )
+            if len(articles) >= max_articles:
+                return articles
+    return articles
 
 
 def search_youtube_videos(api_key: str, max_per_query: int = 8) -> list[dict]:
@@ -200,11 +309,15 @@ def resolve_gemini_models(api_key: str, preferred: str = "") -> list[str]:
     return ["gemini-3.8-flash", "gemini-flash-latest"]
 
 
-def call_gemini(api_key: str, models: list[str], user_prompt: str) -> list[dict]:
+def call_gemini(api_key: str, models: list[str], user_prompt: str, video_url: str = "") -> list[dict]:
+    parts: list[dict] = []
+    if video_url:
+        parts.append({"fileData": {"fileUri": video_url}})
+    parts.append({"text": user_prompt})
     payload = {
         "systemInstruction": {"parts": [{"text": SYSTEM_INSTRUCTION}]},
-        "contents": [{"role": "user", "parts": [{"text": user_prompt}]}],
-        "generationConfig": {"temperature": 0.4, "responseMimeType": "application/json"},
+        "contents": [{"role": "user", "parts": parts}],
+        "generationConfig": {"temperature": 0.3, "responseMimeType": "application/json"},
     }
     for model in list(models):
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
@@ -281,11 +394,50 @@ def main() -> int:
     seq = len(existing_questions) + 1
 
     if yt_key:
+        # Opsi A: YouTube Shorts (<= 1 menit) dibaca langsung videonya agar soal persis sama
+        shorts = search_youtube_shorts(yt_key)
+        print(f"[INFO] Found {len(shorts)} recent YouTube Shorts.")
+        for sh in shorts[:3]:
+            if sh["url"] in existing_urls:
+                continue
+            short_prompt = (
+                f"Judul Shorts: {sh['title']}\nChannel: {sh['channel']}\n"
+                "Tonton video Shorts ini dan SALIN PERSIS soal CPNS 2026 (beserta opsi A-E, jawaban, dan pembahasan) "
+                "yang tampil di layar atau dibacakan di video. Jika bukan soal SKD, kembalikan []."
+            )
+            extracted = call_gemini(gemini_key, gemini_models, short_prompt, video_url=sh["url"])
+            if not extracted:
+                # Fallback jika endpoint/model menolak video fileData
+                extracted = call_gemini(gemini_key, gemini_models, short_prompt)
+            time.sleep(2)
+            added_from_sh = 0
+            for raw in extracted:
+                norm = normalize_question(raw, sh, today_str, seq)
+                if not norm:
+                    continue
+                prefix = norm["question"][:80].lower()
+                if prefix in existing_prefixes:
+                    continue
+                existing_prefixes.add(prefix)
+                new_questions.append(norm)
+                seq += 1
+                added_from_sh += 1
+            if added_from_sh > 0:
+                existing_urls.add(sh["url"])
+                new_sources.append(
+                    {
+                        "title": f"[Shorts] {sh['title']}",
+                        "channel": sh["channel"],
+                        "url": sh["url"],
+                        "published_at": sh["published_at"],
+                    }
+                )
+
         videos = search_youtube_videos(yt_key)
         print(f"[INFO] Found {len(videos)} recent YouTube videos.")
         processed = 0
         for vid in videos:
-            if processed >= 10:
+            if processed >= 6:
                 break
             if vid["url"] in existing_urls:
                 continue
@@ -334,6 +486,42 @@ def main() -> int:
                         "published_at": vid["published_at"],
                     }
                 )
+
+    # Opsi C: Sumber teks terbuka (artikel/portal latihan soal CPNS 2026)
+    web_articles = fetch_web_cpns_articles(max_articles=3)
+    print(f"[INFO] Found {len(web_articles)} open web CPNS 2026 articles.")
+    for art in web_articles:
+        if art["url"] in existing_urls:
+            continue
+        art_prompt = (
+            f"Judul Artikel: {art['title']}\n"
+            f"Isi Teks Halaman Web:\n{art['content']}\n\n"
+            "Ekstrak soal-soal latihan CPNS 2026 asli yang tertulis pada teks halaman web di atas."
+        )
+        extracted = call_gemini(gemini_key, gemini_models, art_prompt)
+        time.sleep(2)
+        added_from_art = 0
+        for raw in extracted:
+            norm = normalize_question(raw, art, today_str, seq)
+            if not norm:
+                continue
+            prefix = norm["question"][:80].lower()
+            if prefix in existing_prefixes:
+                continue
+            existing_prefixes.add(prefix)
+            new_questions.append(norm)
+            seq += 1
+            added_from_art += 1
+        if added_from_art > 0:
+            existing_urls.add(art["url"])
+            new_sources.append(
+                {
+                    "title": art["title"],
+                    "channel": art["channel"],
+                    "url": art["url"],
+                    "published_at": art["published_at"],
+                }
+            )
     else:
         print("[INFO] YOUTUBE_API_KEY not set. Generating 2026 HOTS fallback questions via Gemini.")
         fallback_prompt = (
