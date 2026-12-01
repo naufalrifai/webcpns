@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-01T10:06:31+07:00",
+  "updated_at": "2026-12-01T10:45:43+07:00",
   "sources": [
+    {
+      "title": "[Shorts] Latihan Soal SKD CPNS 2026 - TIU TWK TKP",
+      "channel": "PPL TIMUR UJIKOM",
+      "url": "https://www.youtube.com/watch?v=rsRx0TolbyU",
+      "published_at": "2026-11-30T12:24:22Z"
+    },
+    {
+      "title": "Latihan Soal SKD CPNS 2026 TWK | Tes Wawasan Kebangsaan #SKDCPNS2026 #TWK #Shorts",
+      "channel": "Persona Channel Test",
+      "url": "https://www.youtube.com/watch?v=tHsjUI0kuNw",
+      "published_at": "2026-11-30T23:00:30Z"
+    },
+    {
+      "title": "Latihan Soal TIU CPNS HOTS | Soal + Pembahasan dan Trik Cepat! #latihansoalcpns #tutorial #cpns",
+      "channel": "BelajarYuk!",
+      "url": "https://www.youtube.com/watch?v=QC06QlX2UMk",
+      "published_at": "2026-11-30T22:44:45Z"
+    },
     {
       "title": "Penalaran induktif: materi baru TIU SKD CPNS 2026 + contoh soalnya #cpns2026",
       "channel": "Edi CPNS",
@@ -1126,6 +1144,241 @@
       "explanation": "Bela negara bagi ASN diwujudkan melalui profesionalisme dalam menjalankan tugas, yaitu memberikan pelayanan publik yang berkualitas sebagai bentuk pengabdian kepada bangsa dan negara.",
       "source_title": "SOAL HOTS TWK CPNS 2026 – PART 19",
       "source_url": "https://www.youtube.com/watch?v=5zBmJ3AiUkw"
+    },
+    {
+      "id": "twk-20261201-051",
+      "category": "TWK",
+      "topic": "Pilar NKRI & Otonomi",
+      "is_new_2026": false,
+      "added_at": "2026-12-01",
+      "question": "Dalam sistem Negara Kesatuan Republik Indonesia yang menganut asas desentralisasi, urusan pemerintahan absolut yang sepenuhnya tetap menjadi kewenangan Pemerintah Pusat adalah...",
+      "options": {
+        "A": "Pendidikan dasar, kesehatan, dan pekerjaan umum",
+        "B": "Politik luar negeri, pertahanan, keamanan, yustisi, moneter, dan agama",
+        "C": "Perhubungan daerah, kelautan, dan pengelolaan sampah",
+        "D": "Koperasi, usaha kecil menengah, dan pariwisata daerah",
+        "E": "Penataan ruang wilayah provinsi dan perumahan rakyat"
+      },
+      "answer": "B",
+      "explanation": "Urusan pemerintahan absolut adalah urusan pemerintahan yang sepenuhnya menjadi kewenangan Pemerintah Pusat, yang meliputi politik luar negeri, pertahanan, keamanan, yustisi, moneter nasional, dan agama.",
+      "source_title": "Latihan Soal SKD CPNS 2026 - TIU TWK TKP",
+      "source_url": "https://www.youtube.com/watch?v=rsRx0TolbyU"
+    },
+    {
+      "id": "tiu-20261201-052",
+      "category": "TIU",
+      "topic": "Penalaran Numerikal",
+      "is_new_2026": false,
+      "added_at": "2026-12-01",
+      "question": "Sebuah proyek digitalisasi arsip dapat diselesaikan oleh 12 pegawai dalam waktu 15 hari. Jika setelah bekerja 5 hari, proyek terhenti selama 2 hari karena gangguan server, berapa tambahan pegawai agar selesai tepat waktu?",
+      "options": {
+        "A": "2 orang",
+        "B": "3 orang",
+        "C": "4 orang",
+        "D": "5 orang",
+        "E": "6 orang"
+      },
+      "answer": "B",
+      "explanation": "Sisa waktu normal = 15 - 5 = 10 hari dengan 12 pegawai. Karena libur 2 hari, sisa waktu efektif menjadi 10 - 2 = 8 hari. Menggunakan perbandingan berbalik nilai: (12 pegawai * 10 hari) = x * 8 hari => x = 120 / 8 = 15 pegawai. Tambahan pegawai = 15 - 12 = 3 orang.",
+      "source_title": "Latihan Soal SKD CPNS 2026 - TIU TWK TKP",
+      "source_url": "https://www.youtube.com/watch?v=rsRx0TolbyU"
+    },
+    {
+      "id": "twk-20261201-053",
+      "category": "TWK",
+      "topic": "Integritas & Anti korupsi",
+      "is_new_2026": false,
+      "added_at": "2026-12-01",
+      "question": "Seorang kepala dinas menggunakan mobil dinas berpelat merah untuk mengantar keluarganya berlibur ke luar kota saat akhir pekan dengan alasan bensin dibayar pribadi. Perilaku tersebut termasuk pelanggaran...",
+      "options": {
+        "A": "Gratifikasi terselubung kepada pihak swasta",
+        "B": "Penyalahgunaan wewenang dan fasilitas negara",
+        "C": "Suap-menyuap dalam pelayanan publik",
+        "D": "Pemerasan terhadap bawahan di instansi",
+        "E": "Penggelapan pajak kendaraan bermotor"
+      },
+      "answer": "B",
+      "explanation": "Kendaraan dinas adalah fasilitas negara yang peruntukannya hanya untuk kepentingan kedinasan, bukan kepentingan pribadi atau keluarga. Penggunaannya di luar kedinasan termasuk tindakan penyalahgunaan wewenang dan fasilitas negara.",
+      "source_title": "Latihan Soal SKD CPNS 2026 - TIU TWK TKP",
+      "source_url": "https://www.youtube.com/watch?v=rsRx0TolbyU"
+    },
+    {
+      "id": "twk-20261201-054",
+      "category": "TWK",
+      "topic": "Nasionalisme",
+      "is_new_2026": false,
+      "added_at": "2026-12-01",
+      "question": "Nasionalisme adalah suatu paham yang menganggap bahwa kesetiaan tertinggi atas setiap pribadi harus diserahkan kepada negara kebangsaan. Sikap nasionalisme yang tinggi di dalam diri seorang pegawai negeri sipil sangat diperlukan guna memperkokoh persatuan dan kesatuan bangsa. Tindakan berikut yang paling mencerminkan wujud nasionalisme dalam kehidupan sehari-hari adalah...",
+      "options": {
+        "A": "Membeli produk-produk luar negeri yang memiliki kualitas lebih unggul demi gengsi",
+        "B": "Lebih mengutamakan kepentingan pribadi atau golongan di atas kepentingan bangsa",
+        "C": "Bangga menggunakan produk buatan dalam negeri dan mencintai budaya sendiri",
+        "D": "Mempelajari kebudayaan asing agar bisa dianggap sebagai orang yang modern",
+        "E": "Menolak segala bentuk kerja sama dengan negara asing di berbagai bidang"
+      },
+      "answer": "C",
+      "explanation": "Nasionalisme tercermin dari rasa bangga terhadap bangsa sendiri, salah satunya dibuktikan dengan menggunakan produk buatan dalam negeri dan melestarikan budaya bangsa sendiri tanpa harus menutup diri dari pergaulan internasional.",
+      "source_title": "Latihan Soal SKD CPNS 2026 TWK | Tes Wawasan Kebangsaan #SKDCPNS2026 #TWK #Shorts",
+      "source_url": "https://www.youtube.com/watch?v=tHsjUI0kuNw"
+    },
+    {
+      "id": "twk-20261201-055",
+      "category": "TWK",
+      "topic": "Integritas",
+      "is_new_2026": false,
+      "added_at": "2026-12-01",
+      "question": "Sebagai seorang Aparatur Sipil Negara (ASN), nilai integritas merupakan hal mutlak yang harus dimiliki dalam menjalankan tugas pelayanan publik sehari-hari. Ketika seorang ASN dihadapkan pada situasi di mana rekan kerjanya melakukan tindakan kecurangan absensi demi keuntungan pribadi, sikap yang menunjukkan integritas tinggi adalah...",
+      "options": {
+        "A": "Ikut melakukan hal serupa karena merasa hal tersebut sudah biasa dilakukan",
+        "B": "Membiarkannya karena bukan urusan pribadi kita untuk menegur",
+        "C": "Mengingatkan rekan kerja tersebut secara baik-baik agar tidak mengulanginya dan melaporkan sesuai prosedur jika tidak diindahkan",
+        "D": "Menyebarkan tindakan rekan kerja tersebut di media sosial agar mendapat sanksi sosial",
+        "E": "Meminta bagian keuntungan atau imbalan agar rahasia kecurangan tersebut tetap aman"
+      },
+      "answer": "C",
+      "explanation": "Integritas berkaitan dengan konsistensi antara tindakan dengan nilai dan prinsip moral. Mengingatkan rekan yang berbuat curang secara persuasif dan menjunjung tinggi aturan instansi mencerminkan sikap integritas seorang ASN.",
+      "source_title": "Latihan Soal SKD CPNS 2026 TWK | Tes Wawasan Kebangsaan #SKDCPNS2026 #TWK #Shorts",
+      "source_url": "https://www.youtube.com/watch?v=tHsjUI0kuNw"
+    },
+    {
+      "id": "twk-20261201-056",
+      "category": "TWK",
+      "topic": "Bela Negara",
+      "is_new_2026": false,
+      "added_at": "2026-12-01",
+      "question": "Bela negara tidak hanya dilakukan dengan mengangkat senjata menghadapi ancaman militer dari negara lain, tetapi juga dapat diwujudkan dalam berbagai bentuk sesuai dengan bidang profesi masing-masing warga negara. Wujud nyata upaya bela negara bagi seorang warga negara yang berprofesi sebagai guru adalah...",
+      "options": {
+        "A": "Mengajarkan ilmu pengetahuan dan menanamkan nilai-nilai pancasila kepada peserta didik dengan penuh tanggung jawab",
+        "B": "Mengikuti wajib militer di negara tetangga untuk menambah pengalaman mengajar",
+        "C": "Meliburkan sekolah setiap kali ada peringatan hari besar nasional",
+        "D": "Meminta kenaikan tunjangan profesi secara terus-menerus kepada pemerintah",
+        "E": "Membedakan perlakuan terhadap siswa berdasarkan latar belakang suku dan agamanya"
+      },
+      "answer": "A",
+      "explanation": "Bela negara dalam profesi guru diwujudkan melalui dedikasi dalam mendidik generasi penerus bangsa, mentransfer ilmu, serta menanamkan nilai-nilai kebangsaan seperti Pancasila kepada peserta didik.",
+      "source_title": "Latihan Soal SKD CPNS 2026 TWK | Tes Wawasan Kebangsaan #SKDCPNS2026 #TWK #Shorts",
+      "source_url": "https://www.youtube.com/watch?v=tHsjUI0kuNw"
+    },
+    {
+      "id": "tiu-20261201-057",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Semua karyawan di departemen pemasaran harus menguasai digital marketing. Sebagian karyawan di departemen pemasaran memiliki sertifikasi Google Ads. Kesimpulan yang paling tepat adalah...",
+      "options": {
+        "A": "Semua karyawan yang memiliki sertifikasi Google Ads bekerja di departemen pemasaran.",
+        "B": "Sebagian karyawan departemen pemasaran yang menguasai digital marketing memiliki sertifikasi Google Ads.",
+        "C": "Sebagian karyawan yang menguasai digital marketing memiliki sertifikasi Google Ads.",
+        "D": "Semua karyawan yang menguasai digital marketing bekerja di departemen pemasaran.",
+        "E": "Sebagian karyawan departemen pemasaran tidak memiliki sertifikasi Google Ads tetapi menguasai digital marketing."
+      },
+      "answer": "B",
+      "explanation": "Premis 1 menyatakan seluruh karyawan pemasaran menguasai digital marketing. Premis 2 menyatakan sebagian karyawan pemasaran bersertifikasi Google Ads. Dengan penalaran induktif/silogisme kategoris yang tepat, irisan ketiganya menunjukkan bahwa sebagian karyawan pemasaran yang menguasai digital marketing tersebut juga memiliki sertifikasi Google Ads.",
+      "source_title": "Latihan Soal TIU CPNS HOTS | Soal + Pembahasan dan Trik Cepat! #latihansoalcpns #tutorial #cpns",
+      "source_url": "https://www.youtube.com/watch?v=QC06QlX2UMk"
+    },
+    {
+      "id": "tiu-20261201-058",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Diketahui tiga variabel data: P = 3^(40), Q = 4^(30), dan R = 2^(60). Manakah hubungan yang benar antara ketiga nilai tersebut?",
+      "options": {
+        "A": "P > Q > R",
+        "B": "P = R > Q",
+        "C": "Q > P > R",
+        "D": "P = R < Q",
+        "E": "R > P > Q"
+      },
+      "answer": "B",
+      "explanation": "Sederhanakan pangkat dengan mencari FPB dari eksponen (40, 30, 60), yaitu 10. \nP = (3^4)^10 = 81^10\nQ = (4^3)^10 = 64^10\nR = (2^6)^10 = 64^10\nSehingga nilai P = 81^10, dan Q = R = 64^10. Maka P > Q = R (atau P = R > Q).",
+      "source_title": "Latihan Soal TIU CPNS HOTS | Soal + Pembahasan dan Trik Cepat! #latihansoalcpns #tutorial #cpns",
+      "source_url": "https://www.youtube.com/watch?v=QC06QlX2UMk"
+    },
+    {
+      "id": "tiu-20261201-059",
+      "category": "TIU",
+      "topic": "Penalaran Analitis",
+      "is_new_2026": false,
+      "added_at": "2026-12-01",
+      "question": "Dalam sebuah seleksi pegawai, nilai peserta A lebih tinggi daripada B. Nilai peserta C sama dengan D, tetapi lebih rendah daripada B. Nilai peserta E lebih tinggi daripada A. Urutan peserta dari nilai yang terendah ke yang tertinggi adalah...",
+      "options": {
+        "A": "C, D, B, A, E",
+        "B": "D, C, B, A, E",
+        "C": "C, D, A, B, E",
+        "D": "E, A, B, C, D",
+        "E": "D, C, A, B, E"
+      },
+      "answer": "B",
+      "explanation": "Mari urutkan dari informasi yang ada:\n- A > B\n- C = D\n- C < B (maka D < B juga)\n- E > A\nGabungan urutan dari terendah ke tertinggi: C dan D (sama di bawah B), lalu B, lalu A, dan tertinggi E. Karena C dan D nilainya sama, opsi B (D, C, B, A, E atau C, D, B, A, E) memenuhi. Berdasarkan opsi yang tersedia, D, C, B, A, E adalah jawaban yang tepat.",
+      "source_title": "Latihan Soal TIU CPNS HOTS | Soal + Pembahasan dan Trik Cepat! #latihansoalcpns #tutorial #cpns",
+      "source_url": "https://www.youtube.com/watch?v=QC06QlX2UMk"
+    },
+    {
+      "id": "twk-20261201-060",
+      "category": "TWK",
+      "topic": "Empat Konsensus Kebangsaan",
+      "is_new_2026": false,
+      "added_at": "2026-12-01",
+      "question": "Pancasila sebagai dasar negara dan ideologi nasional memiliki kedudukan yang fundamental bagi bangsa Indonesia. Salah satu fungsi utama Pancasila sebagai ideologi terbuka adalah...",
+      "options": {
+        "A": "Menutup diri terhadap pengaruh budaya asing yang masuk ke Indonesia",
+        "B": "Mampu menyesuaikan diri dengan perkembangan zaman tanpa mengubah nilai dasarnya",
+        "C": "Mengganti nilai-nilai dasar sesuai dengan tuntutan kekuasaan yang sedang berlaku",
+        "D": "Menjadikan budaya lokal sebagai satu-satunya acuan dalam kehidupan berbangsa",
+        "E": "Menerima seluruh ideologi luar secara mutlak demi kemajuan teknologi"
+      },
+      "answer": "B",
+      "explanation": "Pancasila sebagai ideologi terbuka bersifat dinamis dan mampu menyesuaikan diri dengan perkembangan zaman, ilmu pengetahuan, serta aspirasi masyarakat, namun tetap mempertahankan nilai-nilai dasarnya.",
+      "source_title": "Generator HOTS Kisi-Kisi 2026",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-20261201-061",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Setiap kali intensitas curah hujan di wilayah perkotaan X meningkat secara signifikan pada musim penghujan, sistem drainase utama di kawasan tersebut selalu meluap dan menyebabkan kemacetan lalu lintas. Berdasarkan informasi tersebut, simpulan yang paling tepat secara penalaran induktif adalah...",
+      "options": {
+        "A": "Kemacetan lalu lintas di perkotaan X hanya disebabkan oleh curah hujan yang tinggi",
+        "B": "Peningkatan curah hujan selalu berbanding lurus dengan keparahan kemacetan di seluruh kota",
+        "C": "Curah hujan tinggi yang disertai luapan drainase cenderung memicu kemacetan di perkotaan X",
+        "D": "Sistem drainase perkotaan X tidak pernah berfungsi dengan baik sepanjang tahun",
+        "E": "Kemacetan lalu lintas di perkotaan X pasti terjadi setiap hari tanpa mengenal musim"
+      },
+      "answer": "C",
+      "explanation": "Penalaran induktif menarik kesimpulan umum berdasarkan fakta-fakta khusus yang diamati. Berdasarkan premis, curah hujan tinggi dan luapan drainase secara konsisten memicu kemacetan, sehingga opsi C adalah simpulan induktif yang paling logis dan tidak berlebihan.",
+      "source_title": "Generator HOTS Kisi-Kisi 2026",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-20261201-062",
+      "category": "TKP",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Instansi tempat Anda bekerja baru saja meluncurkan sistem administrasi digital berbasis kecerdasan buatan (AI) untuk mempercepat pelayanan publik. Sebagian besar rekan kerja senior merasa kesulitan dan gagap teknologi dalam mengoperasikan sistem baru tersebut, sehingga pekerjaan mulai menumpuk. Sikap Anda adalah...",
+      "options": {
+        "A": "Mengerjakan seluruh pekerjaan bagian lain yang tertunda agar pelayanan tetap berjalan lancar",
+        "B": "Menunggu instruksi resmi dari pimpinan untuk mengadakan pelatihan bagi seluruh pegawai",
+        "C": "Berinisiatif membuat panduan praktis sederhana dan mendampingi rekan senior belajar menggunakan sistem tersebut",
+        "D": "Fokus menyelesaikan pekerjaan sendiri agar tidak ikut terdampak oleh keterlambatan rekan kerja",
+        "E": "Menyemangati rekan kerja senior dan melaporkan kepada atasan bahwa sistem baru terlalu sulit bagi mereka"
+      },
+      "answer": "C",
+      "explanation": "Aspek Adaptasi terhadap Perkembangan TIK menuntut kecepatan belajar, keterbukaan terhadap teknologi baru, serta kemampuan membantu lingkungan sekitar beradaptasi secara proaktif dan solutif.",
+      "source_title": "Generator HOTS Kisi-Kisi 2026",
+      "source_url": "",
+      "tkp_scores": {
+        "A": 3,
+        "B": 2,
+        "C": 5,
+        "D": 1,
+        "E": 4
+      }
     }
   ]
 }
