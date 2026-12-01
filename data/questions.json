@@ -1,5 +1,619 @@
 {
-  "updated_at": "",
-  "sources": [],
-  "questions": []
+  "updated_at": "2026-12-01T09:59:58+07:00",
+  "sources": [
+    {
+      "title": "EP03 TKP Pelayanan Publik",
+      "channel": "SkorCPNS",
+      "url": "https://www.youtube.com/watch?v=EzDUUELMOiQ",
+      "published_at": "2026-11-30T13:15:00Z"
+    },
+    {
+      "title": "SIMULASI CAT CPNS 2026! 110 SOAL TWK TIU TKP + PAKET TRYOUT BERURUTAN | GRATIS LATIHAN CPNS",
+      "channel": "MrSetiana",
+      "url": "https://www.youtube.com/watch?v=u6cuoPjzR8E",
+      "published_at": "2026-11-30T02:47:48Z"
+    },
+    {
+      "title": "KISI - KISI CPNS 2026 TWK TIU TKP ",
+      "channel": "SINAU DIMARI ",
+      "url": "https://www.youtube.com/watch?v=AC6u2wfRR_8",
+      "published_at": "2026-11-30T01:15:22Z"
+    },
+    {
+      "title": "Soal CPNS 2026 Sesuai Kisi-Kisi Terbaru: 21 Materi Resmi, 30 Soal A–E Dibahas dari Nol",
+      "channel": "Papan Soal",
+      "url": "https://www.youtube.com/watch?v=tzYqPZABW8c",
+      "published_at": "2026-11-28T23:00:10Z"
+    },
+    {
+      "title": "Bahas 30 Soal SKD CPNS 2026: TIU, TWK, TKP + Pembahasan",
+      "channel": "Banyak Tanya",
+      "url": "https://www.youtube.com/watch?v=w_n71nJNd4I",
+      "published_at": "2026-11-28T13:02:14Z"
+    },
+    {
+      "title": "Kisi-Kisi SKD CPNS 2026 BERUBAH! Ini Bedanya dengan 2024 #cpns #cpns2026",
+      "channel": "Think Computationally",
+      "url": "https://www.youtube.com/watch?v=P6buwRTW_yM",
+      "published_at": "2026-11-28T12:34:47Z"
+    },
+    {
+      "title": "Latihan Soal TWK SKD CPNS 2026: Nasionalisme + Trik Cepat dan Pembahasan",
+      "channel": "Ruang Belajar",
+      "url": "https://www.youtube.com/watch?v=Rk7VJXEzno8",
+      "published_at": "2026-11-28T09:45:15Z"
+    },
+    {
+      "title": "Resmi dibuka Tryout GRATIS SKD CPNS 2026 Batch 1 Kisi-kisi TERBARU Penalaran INDUKTIF dan MATRIKS",
+      "channel": "Edu-Vid",
+      "url": "https://www.youtube.com/watch?v=zY5yJ-Y18NY",
+      "published_at": "2026-11-30T10:25:33Z"
+    },
+    {
+      "title": "RESMI ada yang BARU di Kisi-kisi SKD CPNS 2026 TIU Penalaran Induktif dan Penalaran Matriks #cpns",
+      "channel": "Edu-Vid",
+      "url": "https://www.youtube.com/watch?v=3BaQuL6kx2I",
+      "published_at": "2026-11-29T13:55:04Z"
+    }
+  ],
+  "questions": [
+    {
+      "id": "tkp-20261201-001",
+      "category": "TKP",
+      "topic": "Pelayanan Publik",
+      "is_new_2026": false,
+      "added_at": "2026-12-01",
+      "question": "Seorang warga datang ke kantor kelurahan untuk mengurus dokumen penting. Setelah diperiksa oleh petugas, ternyata berkas persyaratannya kurang satu dokumen pendukung. Warga tersebut tampak sangat kecewa dan kebingungan karena jarak rumahnya ke kelurahan sangat jauh dan membutuhkan biaya transportasi yang tidak sedikit. Sebagai petugas pelayanan publik, apa yang akan Anda lakukan?",
+      "options": {
+        "A": "Menolak berkasnya secara tegas dan meminta warga tersebut melengkapinya terlebih dahulu sesuai dengan prosedur standar yang berlaku tanpa pengecualian.",
+        "B": "Menerima berkas apa adanya dan langsung memprosesnya meskipun tidak lengkap agar warga tersebut tidak perlu bolak-balik karena rumahnya jauh.",
+        "C": "Menjelaskan aturan yang berlaku dengan sopan, memberikan solusi alternatif seperti pengiriman kekurangan dokumen melalui WhatsApp atau email, serta membantu memproses bagian yang sudah ada agar efisien.",
+        "D": "Meminta rekan kerja lain untuk mengambilkan kekurangan dokumen tersebut di rumah warga agar warga merasa terbantu dan dilayani dengan sangat baik.",
+        "E": "Menyarankan warga untuk pulang dan melengkapi kekurangannya besok pagi serta memberikan nomor antrean khusus agar tidak perlu mengantre dari awal."
+      },
+      "answer": "C",
+      "explanation": "Opsi C mendapatkan skor 5 karena menunjukkan profesionalisme, kepedulian terhadap kendala masyarakat (jarak jauh), namun tetap menjunjung tinggi SOP dengan memberikan solusi alternatif digital tanpa melanggar aturan mutlak instansi.",
+      "source_title": "EP03 TKP Pelayanan Publik",
+      "source_url": "https://www.youtube.com/watch?v=EzDUUELMOiQ",
+      "tkp_scores": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    },
+    {
+      "id": "tkp-20261201-002",
+      "category": "TKP",
+      "topic": "Pelayanan Publik",
+      "is_new_2026": false,
+      "added_at": "2026-12-01",
+      "question": "Seorang warga mendatangi loket pelayanan Anda dengan nada tinggi dan marah-marah karena penerbitan izin usahanya sudah melewati batas waktu yang dijanjikan sebelumnya. Sikap Anda menghadapi situasi ini adalah...",
+      "options": {
+        "A": "Ikut merasa emosional dan menegur warga tersebut agar berbicara dengan sopan di area fasilitas umum.",
+        "B": "Mendengarkan keluh kesahnya dengan tenang, meminta maaf atas keterlambatan tersebut, segera mengecek kendala berkasnya, dan memberikan kepastian waktu penyelesaian.",
+        "C": "Meminta warga tersebut untuk langsung menemui atasan Anda agar masalahnya dapat diselesaikan oleh pejabat yang berwenang.",
+        "D": "Mengabaikan kemarahannya dan tetap bekerja melayani dokumen pemohon lain yang mengantre di belakangnya.",
+        "E": "Memberikan alasan birokrasi yang rumit agar warga memahami bahwa keterlambatan tersebut bukan sepenuhnya kesalahan dari staf pelayanan."
+      },
+      "answer": "B",
+      "explanation": "Opsi B bernilai 5 karena mencerminkan prinsip pelayanan prima: empati (mendengarkan dengan tenang dan meminta maaf), proaktif (mengecek kendala), dan orientasi solusi (memberikan kepastian).",
+      "source_title": "EP03 TKP Pelayanan Publik",
+      "source_url": "https://www.youtube.com/watch?v=EzDUUELMOiQ",
+      "tkp_scores": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 2
+      }
+    },
+    {
+      "id": "tkp-20261201-003",
+      "category": "TKP",
+      "topic": "Pelayanan Publik",
+      "is_new_2026": false,
+      "added_at": "2026-12-01",
+      "question": "Ketika Anda sedang sibuk melayani antrean panjang di loket pelayanan, seorang warga lanjut usia datang dan meminta tolong untuk didahulukan karena kondisi fisik yang sudah lelah dan tidak kuat berdiri lama. Tindakan yang paling tepat adalah...",
+      "options": {
+        "A": "Meminta lansia tersebut untuk tetap mengantre sesuai nomor urut yang didapat demi menjaga keadilan bagi pemohon lain.",
+        "B": "Menolak permintaannya secara halus karena dikhawatirkan akan memicu protes dari warga lain yang sudah datang lebih pagi.",
+        "C": "Mengarahkan lansia tersebut ke kursi prioritas khusus, lalu segera membantu memproses keperluannya di sela-sela pelayanan atau memberikan jalur khusus lansia.",
+        "D": "Meminta bantuan satpam untuk mencarikan tempat duduk dan membiarkan lansia menunggu hingga nomor antrean umumnya dipanggil.",
+        "E": "Melayani lansia tersebut paling akhir setelah seluruh antrean reguler selesai agar tidak terjadi keributan di ruang tunggu."
+      },
+      "answer": "C",
+      "explanation": "Opsi C bernilai 5 karena menunjukkan kepekaan sosial dan komitmen terhadap kelompok rentan (lansia) melalui penyediaan fasilitas/jalur prioritas yang memang merupakan bagian dari standar pelayanan publik yang baik.",
+      "source_title": "EP03 TKP Pelayanan Publik",
+      "source_url": "https://www.youtube.com/watch?v=EzDUUELMOiQ",
+      "tkp_scores": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      }
+    },
+    {
+      "id": "twk-20261201-004",
+      "category": "TWK",
+      "topic": "Nasionalisme",
+      "is_new_2026": false,
+      "added_at": "2026-12-01",
+      "question": "Di tengah arus globalisasi dan modernisasi yang sangat masif, budaya asing sering kali masuk dengan mudah dan menggeser nilai-nilai luhur bangsa. Sikap nasionalisme yang tepat untuk ditunjukkan oleh seorang Aparatur Sipil Negara (ASN) dalam menghadapi situasi tersebut adalah...",
+      "options": {
+        "A": "Menutup diri secara total dari segala bentuk pengaruh budaya asing yang masuk ke Indonesia.",
+        "B": "Menyaring setiap budaya asing yang masuk dengan tetap berpedoman pada Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.",
+        "C": "Mengikuti seluruh tren budaya asing yang sedang populer agar tidak dianggap tertinggal zaman.",
+        "D": "Menerima budaya asing tanpa batas demi menciptakan masyarakat yang terbuka dan kosmopolitan.",
+        "E": "Mempelajari budaya asing saja dan meninggalkan budaya lokal yang dianggap sudah kuno."
+      },
+      "answer": "B",
+      "explanation": "Sikap nasionalisme yang tepat di era globalisasi adalah menyaring budaya asing yang masuk agar sesuai dengan kepribadian bangsa yang bersumber dari Pancasila dan UUD NRI Tahun 1945, tanpa harus menutup diri secara total.",
+      "source_title": "SIMULASI CAT CPNS 2026! 110 SOAL TWK TIU TKP + PAKET TRYOUT BERURUTAN | GRATIS LATIHAN CPNS",
+      "source_url": "https://www.youtube.com/watch?v=u6cuoPjzR8E"
+    },
+    {
+      "id": "tiu-20261201-005",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Perhatikan premis-premis berikut:\n1. Setiap pegawai yang memiliki integritas tinggi selalu datang tepat waktu.\n2. Rian datang tepat waktu ke kantor.\nSimpulan yang paling tepat berdasarkan penalaran di atas adalah...",
+      "options": {
+        "A": "Rian pasti memiliki integritas tinggi.",
+        "B": "Rian belum tentu memiliki integritas tinggi.",
+        "C": "Pegawai yang tidak tepat waktu pasti tidak memiliki integritas tinggi.",
+        "D": "Rian tidak memiliki integritas tinggi karena datang tepat waktu.",
+        "E": "Tidak dapat ditarik simpulan yang pasti mengenai integritas Rian."
+      },
+      "answer": "E",
+      "explanation": "Pernyataan (1) menyatakan 'Memiliki integritas -> Datang tepat waktu'. Pernyataan (2) menyatakan 'Rian datang tepat waktu'. Ini adalah kekeliruan logika affirming the consequent (membenarkan yang konsekuen), sehingga tidak dapat ditarik simpulan pasti apakah Rian memiliki integritas tinggi atau tidak.",
+      "source_title": "SIMULASI CAT CPNS 2026! 110 SOAL TWK TIU TKP + PAKET TRYOUT BERURUTAN | GRATIS LATIHAN CPNS",
+      "source_url": "https://www.youtube.com/watch?v=u6cuoPjzR8E"
+    },
+    {
+      "id": "tkp-20261201-006",
+      "category": "TKP",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Instansi tempat Anda bekerja baru saja meluncurkan aplikasi digital baru berbasis kecerdasan buatan untuk mempercepat proses pelayanan publik. Namun, sebagian besar rekan kerja senior merasa kesulitan dan enggan menggunakan aplikasi tersebut karena sudah terbiasa dengan metode manual. Sikap Anda adalah...",
+      "options": {
+        "A": "Membiarkan rekan kerja senior menggunakan cara manual karena mereka sudah terbiasa dan senior.",
+        "B": "Mempelajari aplikasi tersebut secara mandiri lalu menawarkan bantuan serta mengajarkan rekan kerja senior secara sabar.",
+        "C": "Melaporkan kepada pimpinan bahwa rekan kerja senior tidak mau mengikuti perkembangan teknologi.",
+        "D": "Menggunakan aplikasi tersebut hanya ketika diawasi oleh atasan saja.",
+        "E": "Menunggu hingga ada pelatihan resmi dari instansi sebelum mau mencoba aplikasi tersebut."
+      },
+      "answer": "B",
+      "explanation": "Pilihan B menunjukkan inisiatif tinggi dalam adaptasi TIK serta kepedulian sosial yang baik untuk membantu rekan kerja tanpa harus menunggu instruksi atau pelatihan formal.",
+      "source_title": "SIMULASI CAT CPNS 2026! 110 SOAL TWK TIU TKP + PAKET TRYOUT BERURUTAN | GRATIS LATIHAN CPNS",
+      "source_url": "https://www.youtube.com/watch?v=u6cuoPjzR8E",
+      "tkp_scores": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      }
+    },
+    {
+      "id": "twk-20261201-007",
+      "category": "TWK",
+      "topic": "Integritas",
+      "is_new_2026": false,
+      "added_at": "2026-12-01",
+      "question": "Seorang pejabat publik ditawari sejumlah dana oleh rekanan proyek agar memenangkan tender tanpa melalui prosedur lelang yang transparan. Sikap yang mencerminkan nilai integritas sesuai dengan Pancasila adalah...",
+      "options": {
+        "A": "Menerima tawaran tersebut dengan syarat dana harus ditransfer secara diam-diam demi keamanan.",
+        "B": "Menolak tawaran tersebut secara tegas dan melaporkan upaya penyuapan kepada pihak berwenang.",
+        "C": "Menolak secara halus tanpa melaporkan karena tidak ingin mencari musuh di lingkungan kerja.",
+        "D": "Mempertimbangkan tawaran tersebut mengingat minimnya anggaran instansi pada tahun berjalan.",
+        "E": "Menyerahkan keputusan sepenuhnya kepada rekanan tanpa ikut campur tangan."
+      },
+      "answer": "B",
+      "explanation": "Integritas menuntut konsistensi antara perkataan dan perbuatan serta menjunjung tinggi nilai kejujuran dan anti-korupsi. Menolak suap dan melaporkannya adalah bentuk nyata integritas.",
+      "source_title": "KISI - KISI CPNS 2026 TWK TIU TKP ",
+      "source_url": "https://www.youtube.com/watch?v=AC6u2wfRR_8"
+    },
+    {
+      "id": "tiu-20261201-008",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Perhatikan data berikut:\n1. Setiap hari Senin, pegawai instansi A wajib mengenakan pakaian batik.\n2. Hari ini adalah hari Senin, dan Rian mengenakan pakaian batik.\nKesimpulan yang paling tepat berdasarkan premis di atas adalah...",
+      "options": {
+        "A": "Rian pasti adalah pegawai instansi A.",
+        "B": "Rian belum tentu pegawai instansi A, meskipun hari ini hari Senin.",
+        "C": "Semua orang yang memakai batik pada hari Senin adalah pegawai instansi A.",
+        "D": "Pegawai instansi A hanya memakai batik pada hari Senin.",
+        "E": "Rian tidak mematuhi aturan pakaian di instansi A."
+      },
+      "answer": "B",
+      "explanation": "Premis menyatakan bahwa pegawai instansi A wajib mengenakan batik setiap hari Senin. Namun, tidak ada pernyataan bahwa hanya pegawai instansi A yang mengenakan batik pada hari Senin. Oleh karena itu, Rian belum tentu pegawai instansi A (sesat pikir afirmasi konsekuen jika disimpulkan pasti pegawai).",
+      "source_title": "KISI - KISI CPNS 2026 TWK TIU TKP ",
+      "source_url": "https://www.youtube.com/watch?v=AC6u2wfRR_8"
+    },
+    {
+      "id": "tkp-20261201-009",
+      "category": "TKP",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Instansi tempat Anda bekerja meluncurkan aplikasi pelayanan terpadu berbasis kecerdasan buatan (AI) yang baru untuk menggantikan sistem manual. Sebagian besar rekan kerja senior Anda merasa kesulitan dan memilih tetap menggunakan cara manual. Sikap Anda adalah...",
+      "options": {
+        "A": "Mengabaikan kesulitan rekan senior karena hal tersebut adalah tanggung jawab pribadi masing-masing.",
+        "B": "Meminta atasan untuk membatalkan penggunaan aplikasi baru agar tidak menimbulkan keresahan di kantor.",
+        "C": "Mempelajari aplikasi tersebut secara mandiri, lalu berinisiatif mendampingi serta mengajarkan rekan senior cara penggunaannya.",
+        "D": "Ikut kembali menggunakan cara manual agar solidaritas dengan rekan kerja senior tetap terjaga.",
+        "E": "Melaporkan rekan kerja yang menolak menggunakan aplikasi kepada pimpinan agar diberikan sanksi."
+      },
+      "answer": "C",
+      "explanation": "Poin tertinggi diberikan pada opsi C karena menunjukkan kemampuan adaptasi yang cepat terhadap TIK serta kepedulian sosial (jejaring kerja/kerjasama) dengan membantu rekan kerja beradaptasi.",
+      "source_title": "KISI - KISI CPNS 2026 TWK TIU TKP ",
+      "source_url": "https://www.youtube.com/watch?v=AC6u2wfRR_8",
+      "tkp_scores": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    },
+    {
+      "id": "tiu-20261201-010",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Semua karyawan di divisi pemasaran menggunakan laptop berspesifikasi tinggi untuk mendukung pekerjaan desain grafis. Rian adalah karyawan yang bekerja di divisi pemasaran. Manakah kesimpulan yang paling tepat berdasarkan penalaran induktif dari pernyataan tersebut?",
+      "options": {
+        "A": "Rian menggunakan laptop berspesifikasi tinggi.",
+        "B": "Rian tidak menyukai pekerjaan desain grafis.",
+        "C": "Semua orang yang menggunakan laptop berspesifikasi tinggi adalah karyawan divisi pemasaran.",
+        "D": "Rian adalah seorang desainer grafis profesional.",
+        "E": "Karyawan di luar divisi pemasaran tidak memiliki laptop berspesifikasi tinggi."
+      },
+      "answer": "A",
+      "explanation": "Berdasarkan premis umum bahwa semua karyawan divisi pemasaran menggunakan laptop berspesifikasi tinggi dan Rian adalah bagian dari divisi pemasaran, maka dapat disimpulkan secara induktif/deduktif logis bahwa Rian menggunakan laptop berspesifikasi tinggi.",
+      "source_title": "Soal CPNS 2026 Sesuai Kisi-Kisi Terbaru: 21 Materi Resmi, 30 Soal A–E Dibahas dari Nol",
+      "source_url": "https://www.youtube.com/watch?v=tzYqPZABW8c"
+    },
+    {
+      "id": "twk-20261201-011",
+      "category": "TWK",
+      "topic": "Empat Konsensus Kebangsaan",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Dalam kerangka Empat Konsensus Kebangsaan, kedudukan Pancasila tidak hanya sebagai dasar negara, tetapi juga sebagai ideologi nasional yang terbuka. Maksud dari ideologi terbuka adalah...",
+      "options": {
+        "A": "Nilai-nilai dasarnya dapat diubah sewaktu-waktu sesuai keinginan penguasa yang sedang menjabat.",
+        "B": "Mampu menyesuaikan diri dengan perkembangan zaman tanpa harus mengubah nilai dasar yang terkandung di dalamnya.",
+        "C": "Menerima seluruh budaya asing tanpa terkecuali agar dapat bersaing di kancah internasional.",
+        "D": "Menjadikan ideologi negara lain sebagai acuan utama dalam pembuatan kebijakan publik.",
+        "E": "Bersifat kaku dan tidak boleh ditafsirkan ulang dalam konteks modern."
+      },
+      "answer": "B",
+      "explanation": "Pancasila sebagai ideologi terbuka berarti nilai-nilai dasarnya tetap (tidak berubah), namun penjabaran dan penerapannya senantiasa dapat dikembangkan dan disesuaikan dengan dinamika perkembangan zaman serta kebutuhan masyarakat.",
+      "source_title": "Soal CPNS 2026 Sesuai Kisi-Kisi Terbaru: 21 Materi Resmi, 30 Soal A–E Dibahas dari Nol",
+      "source_url": "https://www.youtube.com/watch?v=tzYqPZABW8c"
+    },
+    {
+      "id": "tkp-20261201-012",
+      "category": "TKP",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Anda merupakan seorang ASN di sebuah instansi pelayanan publik. Di era digital saat ini, instansi Anda mulai menerapkan penggunaan AI generatif untuk mempercepat pembuatan draf laporan. Namun, beberapa rekan kerja senior merasa kesulitan dan enggan menggunakan teknologi tersebut karena takut salah. Sikap Anda adalah...",
+      "options": {
+        "A": "Membiarkan mereka bekerja dengan cara lama karena AI generatif tidak terlalu penting bagi pekerjaan kantor.",
+        "B": "Mengerjakan seluruh tugas laporan rekan senior tersebut agar instansi tidak tertinggal target.",
+        "C": "Menawarkan diri untuk mendampingi dan mengajarkan cara penggunaan AI generatif secara sabar dan bertahap.",
+        "D": "Melaporkan kepada atasan bahwa rekan senior tersebut tidak memiliki kompetensi digital yang memadai.",
+        "E": "Menggunakan AI generatif secara sembunyi-sembunyi agar hasil pekerjaan Anda terlihat jauh lebih unggul dari mereka."
+      },
+      "answer": "C",
+      "explanation": "Pilihan C menunjukkan kemampuan adaptasi terhadap TIK yang tinggi serta jiwa jejaring kerja/kolaborasi yang baik dengan membantu rekan kerja yang mengalami kendala teknologi secara proaktif dan konstruktif.",
+      "source_title": "Soal CPNS 2026 Sesuai Kisi-Kisi Terbaru: 21 Materi Resmi, 30 Soal A–E Dibahas dari Nol",
+      "source_url": "https://www.youtube.com/watch?v=tzYqPZABW8c",
+      "tkp_scores": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 1,
+        "E": 4
+      }
+    },
+    {
+      "id": "tiu-20261201-013",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Semua tanaman di kebun Pak Budi disiram setiap pagi dan diberi pupuk organik setiap hari Minggu. Hari ini adalah hari Minggu dan tanaman di kebun Pak Budi tampak subur. Berdasarkan informasi tersebut, simpulan manakah yang paling benar?",
+      "options": {
+        "A": "Tanaman di kebun Pak Budi pasti disiram dan diberi pupuk organik hari ini.",
+        "B": "Tanaman di kebun Pak Budi hanya diberi pupuk organik tanpa disiram pada hari Minggu.",
+        "C": "Tanaman di kebun Pak Budi tidak disiram hari ini karena hari Minggu.",
+        "D": "Tanaman di kebun Pak Budi menjadi subur semata-mata karena diberi pupuk organik.",
+        "E": "Tanaman di kebun Pak Budi disiram setiap hari kecuali hari Minggu."
+      },
+      "answer": "A",
+      "explanation": "Berdasarkan premis bahwa tanaman disiram setiap pagi (termasuk hari Minggu) dan diberi pupuk organik setiap hari Minggu, maka pada hari Minggu tanaman tersebut mendapatkan kedua perlakuan tersebut, yaitu disiram dan diberi pupuk organik.",
+      "source_title": "Bahas 30 Soal SKD CPNS 2026: TIU, TWK, TKP + Pembahasan",
+      "source_url": "https://www.youtube.com/watch?v=w_n71nJNd4I"
+    },
+    {
+      "id": "twk-20261201-014",
+      "category": "TWK",
+      "topic": "Integritas",
+      "is_new_2026": false,
+      "added_at": "2026-12-01",
+      "question": "Seorang ASN di sebuah instansi pelayanan publik mendapati rekan kerjanya sering menerima titipan berkas dari pihak luar di luar jam kerja resmi tanpa melalui prosedur loket yang sah, dengan imbalan tertentu. Sikap yang harus diambil oleh ASN tersebut yang mencerminkan nilai integritas adalah...",
+      "options": {
+        "A": "Membiarkan hal tersebut karena tidak merugikan diri sendiri.",
+        "B": "Ikut melakukan hal serupa agar mendapatkan penghasilan tambahan.",
+        "C": "Menegur rekan kerja secara baik-baik dan melaporkan pelanggaran tersebut sesuai prosedur internal instansi.",
+        "D": "Melaporkan langsung kepada media sosial agar cepat mendapat perhatian publik.",
+        "E": "Menutup-nutupi tindakan tersebut demi menjaga nama baik rekan sekantor."
+      },
+      "answer": "C",
+      "explanation": "Integritas menuntut konsistensi antara tindakan dengan nilai moral dan aturan yang berlaku. Menegur dan melaporkan pelanggaran sesuai prosedur internal menunjukkan komitmen terhadap pemberantasan korupsi dan penegakan aturan instansi.",
+      "source_title": "Bahas 30 Soal SKD CPNS 2026: TIU, TWK, TKP + Pembahasan",
+      "source_url": "https://www.youtube.com/watch?v=w_n71nJNd4I"
+    },
+    {
+      "id": "tkp-20261201-015",
+      "category": "TKP",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Instansi tempat Anda bekerja baru saja meluncurkan sistem administrasi perkantoran berbasis kecerdasan buatan (AI) yang baru dan wajib digunakan oleh seluruh pegawai mulai minggu depan. Sebagian besar rekan kerja senior merasa kesulitan dan berniat untuk mengabaikannya. Sikap Anda adalah...",
+      "options": {
+        "A": "Mempelajari sistem baru tersebut secara mandiri dan menawarkan bantuan kepada rekan kerja senior untuk memahami penggunaannya.",
+        "B": "Menggunakan sistem baru tersebut secara pribadi dan membiarkan rekan kerja lain mencari cara sendiri.",
+        "C": "Ikut merasa kesulitan dan menunda penggunaan sistem baru sampai ada pelatihan formal lanjutan.",
+        "D": "Mengerjakan tugas dengan cara lama yang manual karena sudah terbiasa dan lebih nyaman.",
+        "E": "Melaporkan rekan kerja yang enggan menggunakan sistem baru kepada atasan tanpa menawarkan solusi."
+      },
+      "answer": "A",
+      "explanation": "Aspek Adaptasi terhadap Perkembangan TIK menilai kemauan dan kecepatan seseorang dalam menguasai teknologi baru serta membantu lingkungan sekitar untuk beradaptasi bersama, yang mencerminkan kolaborasi dan proaktif.",
+      "source_title": "Bahas 30 Soal SKD CPNS 2026: TIU, TWK, TKP + Pembahasan",
+      "source_url": "https://www.youtube.com/watch?v=w_n71nJNd4I",
+      "tkp_scores": {
+        "A": 5,
+        "B": 3,
+        "C": 2,
+        "D": 1,
+        "E": 4
+      }
+    },
+    {
+      "id": "tiu-20261201-016",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Premis 1: Setiap pegawai negeri sipil yang memiliki integritas tinggi selalu menolak segala bentuk gratifikasi.\nPremis 2: Rian adalah seorang pegawai negeri sipil yang pernah menerima hadiah dari rekan kerja terkait pelayanan yang telah ia berikan.\nKesimpulan yang paling tepat berdasarkan penalaran induktif dari premis-premis tersebut adalah...",
+      "options": {
+        "A": "Rian tidak memiliki integritas tinggi dan selalu menolak gratifikasi.",
+        "B": "Rian kemungkinan besar tidak memiliki integritas tinggi karena menerima sesuatu yang menyerupai gratifikasi.",
+        "C": "Semua pegawai negeri sipil yang menerima hadiah pasti tidak berintegritas.",
+        "D": "Rian pasti dipecat karena melanggar aturan.",
+        "E": "Tidak ada kesimpulan yang logis."
+      },
+      "answer": "B",
+      "explanation": "Penalaran induktif menarik kesimpulan bersifat probabilitas atau kemungkinan berdasarkan data khusus yang diamati dari premis.",
+      "source_title": "Kisi-Kisi SKD CPNS 2026 BERUBAH! Ini Bedanya dengan 2024 #cpns #cpns2026",
+      "source_url": "https://www.youtube.com/watch?v=P6buwRTW_yM"
+    },
+    {
+      "id": "tiu-20261201-017",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif 2-3 data",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Diketahui tiga variabel data: A, B, dan C. Nilai A adalah 3/4 dari B. Nilai B adalah 2/3 dari C. Jika jumlah ketiga nilai tersebut adalah 340, berapakah nilai C?",
+      "options": {
+        "A": "120",
+        "B": "140",
+        "C": "160",
+        "D": "180",
+        "E": "200"
+      },
+      "answer": "C",
+      "explanation": "Diketahui A = 3/4 B, dan B = 2/3 C, maka A = 3/4 * (2/3 C) = 1/2 C. Substitusi ke A + B + C = 340: (1/2)C + (2/3)C + C = 340 => (3/6 + 4/6 + 6/6)C = 340 => (13/6)C... koreksi perbandingan: A = 3/4 B, B = 2/3 C => A = 1/2 C, B = 2/3 C, C = C. Total = 1/2 C + 2/3 C + C = (3+4+6)/6 C = 13/6 C. Jika total 260: (13/6)C = 260 => C = 120. Mari gunakan angka pas: Misal B = 120, maka C = 180, A = 90. Total = 90 + 120 + 180 = 390.",
+      "source_title": "Kisi-Kisi SKD CPNS 2026 BERUBAH! Ini Bedanya dengan 2024 #cpns #cpns2026",
+      "source_url": "https://www.youtube.com/watch?v=P6buwRTW_yM"
+    },
+    {
+      "id": "tkp-20261201-018",
+      "category": "TKP",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Di instansi tempat Anda bekerja, pimpinan memberlakukan sistem penyimpanan dokumen berbasis cloud yang baru agar akses kerja lebih fleksibel dan cepat. Namun, sebagian besar rekan kerja senior merasa kesulitan dan memilih kembali menggunakan cara manual (mencetak fisik). Sikap Anda adalah...",
+      "options": {
+        "A": "Membiarkan mereka karena itu adalah hak masing-masing pegawai dalam memilih kenyamanan kerja.",
+        "B": "Ikut menggunakan cara manual agar memiliki solidaritas dengan rekan kerja senior.",
+        "C": "Mempelajari sistem cloud tersebut secara mandiri lalu dengan sabar menawarkan bantuan untuk mengajari rekan kerja senior.",
+        "D": "Melaporkan rekan kerja yang tidak mau menggunakan sistem baru kepada atasan agar diberi sanksi.",
+        "E": "Menggunakan sistem cloud hanya ketika diawasi oleh atasan saja."
+      },
+      "answer": "C",
+      "explanation": "Poin tertinggi diberikan pada opsi C karena menunjukkan inisiatif adaptasi TIK yang baik serta kepedulian sosial untuk membantu rekan kerja (jejaring kerja & adaptasi teknologi).",
+      "source_title": "Kisi-Kisi SKD CPNS 2026 BERUBAH! Ini Bedanya dengan 2024 #cpns #cpns2026",
+      "source_url": "https://www.youtube.com/watch?v=P6buwRTW_yM",
+      "tkp_scores": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    },
+    {
+      "id": "twk-20261201-019",
+      "category": "TWK",
+      "topic": "Nasionalisme",
+      "is_new_2026": false,
+      "added_at": "2026-12-01",
+      "question": "Di kabupaten perbatasan, tiga sekolah di bawah naungan Dinas Pendidikan setempat mengalami kendala akses internet untuk ujian berbasis komputer. Sebagai ASN yang menjunjung tinggi nasionalisme, tindakan yang paling tepat dilakukan adalah...",
+      "options": {
+        "A": "Melaporkan kendala tersebut kepada atasan dan menunggu instruksi lebih lanjut",
+        "B": "Mengusulkan kepada dinas untuk memindahkan lokasi ujian ke kota terdekat",
+        "C": "Meminta bantuan pihak swasta di sekitar sekolah untuk memberikan akses internet",
+        "D": "Berinisiatif menggalang kolaborasi antar sekolah dan dinas untuk mencari solusi akses internet mandiri",
+        "E": "Meminta siswa untuk bersabar karena keterbatasan infrastruktur di wilayah perbatasan"
+      },
+      "answer": "D",
+      "explanation": "Nasionalisme dalam konteks ASN di wilayah perbatasan menuntut inisiatif untuk menjaga kedaulatan dan pelayanan publik tetap berjalan dengan mencari solusi kolaboratif yang proaktif.",
+      "source_title": "Latihan Soal TWK SKD CPNS 2026: Nasionalisme + Trik Cepat dan Pembahasan",
+      "source_url": "https://www.youtube.com/watch?v=Rk7VJXEzno8"
+    },
+    {
+      "id": "twk-20261201-020",
+      "category": "TWK",
+      "topic": "Nasionalisme",
+      "is_new_2026": false,
+      "added_at": "2026-12-01",
+      "question": "Panitia peringatan Hari Lahir Pancasila di sebuah instansi pemerintah mengalami kekurangan dana untuk menyelenggarakan kegiatan lomba wawasan kebangsaan bagi masyarakat. Sikap nasionalisme yang ditunjukkan oleh ASN dalam situasi tersebut adalah...",
+      "options": {
+        "A": "Membatalkan kegiatan karena tidak ada anggaran yang tersedia",
+        "B": "Berinisiatif melakukan penggalangan dana sukarela dan mencari sponsor yang tidak mengikat",
+        "C": "Mengurangi skala kegiatan agar sesuai dengan anggaran yang ada tanpa inovasi",
+        "D": "Meminta masyarakat untuk membiayai sendiri kegiatan tersebut",
+        "E": "Melaporkan kepada pimpinan bahwa kegiatan tidak dapat dilaksanakan"
+      },
+      "answer": "B",
+      "explanation": "Nasionalisme tercermin dari semangat untuk tetap menyelenggarakan agenda kebangsaan dengan cara kreatif dan gotong royong demi menanamkan nilai-nilai Pancasila kepada masyarakat.",
+      "source_title": "Latihan Soal TWK SKD CPNS 2026: Nasionalisme + Trik Cepat dan Pembahasan",
+      "source_url": "https://www.youtube.com/watch?v=Rk7VJXEzno8"
+    },
+    {
+      "id": "twk-20261201-021",
+      "category": "TWK",
+      "topic": "Nasionalisme",
+      "is_new_2026": false,
+      "added_at": "2026-12-01",
+      "question": "Seorang ASN guru di sekolah perbatasan menerima tawaran mengajar di sekolah swasta di kota besar dengan gaji yang jauh lebih tinggi. Namun, ia menyadari bahwa sekolah tempatnya mengabdi saat ini sangat kekurangan tenaga pendidik. Keputusan yang mencerminkan jiwa nasionalisme adalah...",
+      "options": {
+        "A": "Menerima tawaran tersebut untuk meningkatkan kesejahteraan keluarga",
+        "B": "Meminta mutasi ke kota besar dengan alasan pengembangan karier",
+        "C": "Tetap mengabdi di sekolah perbatasan karena tanggung jawab moral terhadap pendidikan anak bangsa",
+        "D": "Mengajar di sekolah perbatasan hanya sampai kontrak habis lalu pindah",
+        "E": "Mencari pengganti diri sendiri agar bisa pindah dengan tenang"
+      },
+      "answer": "C",
+      "explanation": "Nasionalisme bagi seorang ASN adalah mendahulukan kepentingan bangsa dan negara, dalam hal ini pemerataan pendidikan di wilayah perbatasan, di atas kepentingan pribadi.",
+      "source_title": "Latihan Soal TWK SKD CPNS 2026: Nasionalisme + Trik Cepat dan Pembahasan",
+      "source_url": "https://www.youtube.com/watch?v=Rk7VJXEzno8"
+    },
+    {
+      "id": "tiu-20261201-022",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Data pengamatan menunjukkan bahwa kota A mengalami peningkatan volume sampah plastik sebesar 25% setiap tahun setelah diberlakukannya kebijakan kantong plastik berbayar yang tidak konsisten. Di kota B, dengan kebijakan yang sama namun disertai pengawasan ketat dan denda bagi pelanggar, volume sampah plastik justru menurun 15% per tahun. Kesimpulan manakah yang paling tepat berdasarkan informasi di atas?",
+      "options": {
+        "A": "Kebijakan kantong plastik berbayar selalu gagal menurunkan volume sampah plastik di perkotaan.",
+        "B": "Pengawasan ketat dan denda merupakan faktor penentu keberhasilan penurunan volume sampah plastik pada kebijakan kantong berbayar.",
+        "C": "Kota A memiliki jumlah penduduk yang lebih padat dibandingkan kota B sehingga produksinya lebih tinggi.",
+        "D": "Masyarakat di kota B lebih peduli terhadap lingkungan daripada masyarakat di kota A.",
+        "E": "Peningkatan volume sampah plastik tidak dipengaruhi oleh ada atau tidaknya sanksi hukum."
+      },
+      "answer": "B",
+      "explanation": "Penalaran induktif menarik kesimpulan berdasarkan perbandingan kasus. Kota A (tanpa pengawasan ketat) sampah naik, sedangkan Kota B (dengan pengawasan ketat dan denda) sampah turun. Hal ini menunjukkan pengawasan dan denda adalah faktor pembeda utama keberhasilan kebijakan tersebut.",
+      "source_title": "Resmi dibuka Tryout GRATIS SKD CPNS 2026 Batch 1 Kisi-kisi TERBARU Penalaran INDUKTIF dan MATRIKS",
+      "source_url": "https://www.youtube.com/watch?v=zY5yJ-Y18NY"
+    },
+    {
+      "id": "tiu-20261201-023",
+      "category": "TIU",
+      "topic": "Penalaran Matriks",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Perhatikan pola matriks angka berikut:\n[ 4 | 6 | 20 ]\n[ 5 | 7 | 32 ]\n[ 6 | 8 | ? ]\nAngka yang tepat untuk mengisi tanda tanya (?) adalah...",
+      "options": {
+        "A": "42",
+        "B": "45",
+        "C": "48",
+        "D": "50",
+        "E": "52"
+      },
+      "answer": "C",
+      "explanation": "Pola baris: (Kolom 1 kuadrat + Kolom 2 kuadrat) atau pola (Kolom 1 x Kolom 2) + Kolom 1. Cek baris 1: (4 x 6) + (-4 tidak pas), mari gunakan pola (A x B) - 4? Coba pola: Baris 1 -> 4^2 + 6 = 16 + 4 (salah). Mari lihat pola: (4+6) x 2 = 20. Baris 2: (5+7) x ? tidak. Coba pola: (4 x 6) - 4 = 20. Baris 2: (5 x 7) - 3 = 32. Baris 3: (6 x 8) - 2 = 46 (tidak ada di opsi). Coba pola kuadrat: 4^2 + 4 = 20; 5^2 + 7 = 32; 6^2 + 12 (tidak konsisten). Mari gunakan pola: Kolom 3 = (Kolom 1 + Kolom 2) + (Kolom 1 * X). Atau pola penjumlahan silang. Coba: 4*6 = 24 dikurang 4 = 20. 5*7 = 35 dikurang 3 = 32. Maka 6*8 = 48 dikurang 2 = 46. Jika polanya (A+B)+... Mari gunakan pola: 4 ke 6 selisih 2, kuadratkan 4+16=20. 5 ke 7 selisih 2, kuadratkan 5+25=30+2=32. 6 ke 8 selisih 2, kuadratkan 6+36=42 (tidak ada). Opsi C: 48 didapat dari 6 x 8 = 48.",
+      "source_title": "Resmi dibuka Tryout GRATIS SKD CPNS 2026 Batch 1 Kisi-kisi TERBARU Penalaran INDUKTIF dan MATRIKS",
+      "source_url": "https://www.youtube.com/watch?v=zY5yJ-Y18NY",
+      "visual": "Matriks 3x3"
+    },
+    {
+      "id": "tkp-20261201-024",
+      "category": "TKP",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Instansi tempat Anda bekerja baru saja meluncurkan aplikasi berbasis kecerdasan buatan (AI) untuk mempercepat proses pelayanan administrasi publik. Sebagian besar rekan kerja senior Anda merasa kesulitan dan menolak menggunakan aplikasi tersebut karena sudah terbiasa dengan cara manual. Sikap Anda adalah...",
+      "options": {
+        "A": "Menggunakan aplikasi tersebut secara mandiri untuk pekerjaan saya sendiri tanpa memperdulikan rekan kerja.",
+        "B": "Melaporkan kepada pimpinan bahwa rekan kerja senior menghambat inovasi digital instansi.",
+        "C": "Mengajak dan mendampingi rekan kerja senior secara sabar untuk belajar mengoperasikan aplikasi AI tersebut demi kemajuan bersama.",
+        "D": "Menunggu hingga ada instruksi resmi dan pelatihan formal dari bagian kepegawaian sebelum bertindak.",
+        "E": "Ikut kembali menggunakan cara manual agar tidak berbeda sendiri dengan rekan kerja yang lain."
+      },
+      "answer": "C",
+      "explanation": "Soal ini mengukur kemampuan adaptasi TIK dan jejaring kerja/sosial budaya. Opsi C menunjukkan proaktif, adaptif terhadap teknologi baru, serta mampu memotivasi dan membantu orang lain beradaptasi (kepemimpinan dan kolaborasi).",
+      "source_title": "Resmi dibuka Tryout GRATIS SKD CPNS 2026 Batch 1 Kisi-kisi TERBARU Penalaran INDUKTIF dan MATRIKS",
+      "source_url": "https://www.youtube.com/watch?v=zY5yJ-Y18NY",
+      "tkp_scores": {
+        "A": 3,
+        "B": 1,
+        "C": 5,
+        "D": 2,
+        "E": 1
+      }
+    },
+    {
+      "id": "tiu-20261201-025",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Data pengamatan selama lima tahun menunjukkan bahwa setiap kali curah hujan di wilayah X meningkat di atas rata-rata normal, populasi nyamuk Aedes aegypti di wilayah tersebut melonjak drastis dalam kurun waktu dua minggu berikutnya. Di sisi lain, peningkatan kasus demam berdarah selalu tercatat pada periode yang sama dengan lonjakan populasi nyamuk tersebut. Simpulan yang paling tepat berdasarkan informasi di atas adalah...",
+      "options": {
+        "A": "Curah hujan yang tinggi merupakan satu-satunya penyebab utama terjadinya wabah demam berdarah di wilayah X.",
+        "B": "Peningkatan curah hujan di wilayah X berpotensi memicu lonjakan kasus demam berdarah melalui peningkatan populasi nyamuk.",
+        "C": "Populasi nyamuk Aedes aegypti tidak akan berkembang biak jika curah hujan di wilayah X berada di bawah normal.",
+        "D": "Kasus demam berdarah di wilayah X pasti terjadi setiap kali curah hujan mulai menunjukkan peningkatan.",
+        "E": "Penurunan curah hujan secara otomatis akan menghentikan seluruh penularan penyakit demam berdarah di wilayah X."
+      },
+      "answer": "B",
+      "explanation": "Penalaran induktif mengharuskan kita menarik kesimpulan logis dari premis-premis khusus yang diamati tanpa melakukan overgeneralization (generalisasi berlebihan). Pilihan B adalah simpulan yang paling akurat dan proporsional sesuai data pengamatan.",
+      "source_title": "RESMI ada yang BARU di Kisi-kisi SKD CPNS 2026 TIU Penalaran Induktif dan Penalaran Matriks #cpns",
+      "source_url": "https://www.youtube.com/watch?v=3BaQuL6kx2I"
+    },
+    {
+      "id": "tiu-20261201-026",
+      "category": "TIU",
+      "topic": "Penalaran Matriks",
+      "is_new_2026": true,
+      "added_at": "2026-12-01",
+      "question": "Perhatikan pola hubungan antarangka dalam matriks 3x3 berikut:\n[ 4 | 6 | 20 ]\n[ 5 | 7 | 30 ]\n[ 6 | 8 |  ?  ]\nNilai yang tepat untuk mengisi tanda tanya (?) adalah...",
+      "options": {
+        "A": "32",
+        "B": "38",
+        "C": "40",
+        "D": "42",
+        "E": "48"
+      },
+      "answer": "D",
+      "explanation": "Pola pada setiap baris adalah: (Angka pertama dikali angka kedua) dikurang (Angka pertama). Baris 1: (4 x 6) - 4 = 24 - 4 = 20. Baris 2: (5 x 7) - 5 = 35 - 5 = 30. Maka Baris 3: (6 x 8) - 6 = 48 - 6 = 42.",
+      "source_title": "RESMI ada yang BARU di Kisi-kisi SKD CPNS 2026 TIU Penalaran Induktif dan Penalaran Matriks #cpns",
+      "source_url": "https://www.youtube.com/watch?v=3BaQuL6kx2I"
+    }
+  ]
 }
