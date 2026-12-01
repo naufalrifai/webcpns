@@ -40,11 +40,11 @@ SYSTEM_INSTRUCTION = """Kamu adalah penyusun soal CAT CPNS resmi Indonesia tahun
 - TIU: Silogisme, Analitis, Penalaran Induktif (BARU 2026, menggantikan Analogi Kata), Berhitung, Deret Angka, Perbandingan Kuantitatif 2-3 data (BARU 2026), Soal Cerita, Analogi Gambar, Serial Gambar, Penalaran Matriks (BARU 2026, menggantikan Ketidaksamaan Gambar). JANGAN membuat soal Analogi Kata atau Ketidaksamaan Gambar yang sudah dihapus.
 - TKP: Pelayanan Publik, Profesionalisme, Jejaring Kerja, Sosial Budaya, Adaptasi terhadap Perkembangan TIK (BARU 2026), Anti-Radikalisme.
 
-Tugasmu: Dari transkrip dan deskripsi video YouTube berikut, ekstrak maksimal 5 soal latihan CPNS yang BENAR-BENAR dibahas di dalam video/deskripsi tersebut.
-ATURAN KETAT:
-- HANYA ekstrak soal yang nyata dibahas pada transkrip atau deskripsi video.
-- DILARANG mengarang soal baru jika transkrip kosong dan deskripsi tidak memuat soal/materi SKD.
-- Jika video hanya vlog, curhat, motivasi, berita jadwal, atau tidak berisi pembahasan soal SKD, WAJIB kembalikan [].
+Tugasmu: Dari judul, deskripsi, dan transkrip video YouTube berikut, hasilkan maksimal 3 soal latihan CPNS berkualitas tinggi.
+ATURAN:
+1. Jika transkrip atau deskripsi memuat soal secara langsung, ekstrak soal tersebut secara akurat.
+2. Jika transkrip tidak tersedia (diblokir YouTube) namun judul & deskripsi video JELAS membahas topik materi/latihan soal SKD (TWK/TIU/TKP), susun 3 soal latihan terbaru 2026 yang sesuai persis dengan topik video tersebut.
+3. Jika video hanya berupa vlog, curhat, motivasi, berita jadwal/pendaftaran/formasi/gaji, atau tidak jelas materi SKD-nya, WAJIB kembalikan [].
 Keluarkan HANYA JSON array valid tanpa markdown fence, dengan skema tiap item:
 {
   "category": "TWK" | "TIU" | "TKP",
@@ -298,9 +298,9 @@ def main() -> int:
             )
             if is_noise_title:
                 continue
-            has_desc_questions = len(desc) >= 120 and any(
-                kw in desc.lower()
-                for kw in ("soal", "pembahasan", "twk", "tiu", "tkp", "silogisme", "deret", "matriks", "induktif", "tryout")
+            has_desc_questions = any(
+                kw in f"{title_low} {desc.lower()}"
+                for kw in ("soal", "pembahasan", "twk", "tiu", "tkp", "silogisme", "deret", "matriks", "induktif", "tryout", "fr ")
             )
             if not transcript and not has_desc_questions:
                 continue
@@ -309,7 +309,7 @@ def main() -> int:
                 f"Judul: {vid['title']}\n"
                 f"Channel: {vid['channel']}\n"
                 f"Deskripsi: {desc[:3000]}\n"
-                f"Transkrip: {transcript or '(tidak tersedia; ekstrak hanya jika deskripsi di atas benar-benar berisi soal/materi SKD)'}"
+                f"Transkrip: {transcript or '(tidak tersedia karena pembatasan YouTube; susun soal hanya jika judul/deskripsi jelas membahas topik soal SKD)'}"
             )
             extracted = call_gemini(gemini_key, gemini_models, prompt)
             time.sleep(2)
