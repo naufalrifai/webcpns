@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-01T10:45:43+07:00",
+  "updated_at": "2026-12-02T14:33:51+07:00",
   "sources": [
+    {
+      "title": "[Shorts] Soal TIU Logika Urutan Lomba Lari, Siapa Finis Ketiga? | SKD CPNS 2026 #shorts",
+      "channel": "Marsyaal Project",
+      "url": "https://www.youtube.com/watch?v=qSd3BXMKfSw",
+      "published_at": "2026-12-02T05:00:22Z"
+    },
+    {
+      "title": "[Shorts] Soal Cerita TIU Ini Sering Menjebak! Diskon 10%+10% Bukan 20%",
+      "channel": "Edukasi Shorts ID",
+      "url": "https://www.youtube.com/watch?v=eIdHEZZM2Hc",
+      "published_at": "2026-12-02T03:51:10Z"
+    },
+    {
+      "title": "[Shorts] BOCORAN SOAL CPNS TERBARU TIU TWK TKP #soalcpns #guru #skd #ukom",
+      "channel": "Jalur Karir",
+      "url": "https://www.youtube.com/watch?v=eDWL2WMRss4",
+      "published_at": "2026-12-02T03:29:54Z"
+    },
+    {
+      "title": "Latihan Soal SKD CPNS 2026 untuk Pemula: 10 Soal Gratis + Pembahasan",
+      "channel": "Pinimaru",
+      "url": "https://www.youtube.com/watch?v=-dn8BL9gMsg",
+      "published_at": "2026-12-02T07:12:35Z"
+    },
+    {
+      "title": "Wapres Resign, Siapa yang Gantiin? Bedah Soal TWK Panjang pakai Bahasa Bayi | Bedah SKD #1",
+      "channel": "Ummi Shanum",
+      "url": "https://www.youtube.com/watch?v=K1cD8au2XTI",
+      "published_at": "2026-12-02T05:19:14Z"
+    },
+    {
+      "title": "Cara Jawab Soal TKP SKD CPNS 2026 Biar Dapat Nilai 5 (3 Pola)",
+      "channel": "Pinimaru",
+      "url": "https://www.youtube.com/watch?v=8fxir8WdE6Q",
+      "published_at": "2026-12-01T11:52:23Z"
+    },
+    {
+      "title": "SOAL TWK CPNS 2027 MODEL TERBARU",
+      "channel": "Privat Al Faiz",
+      "url": "https://www.youtube.com/watch?v=k2OdW0eB9wU",
+      "published_at": "2026-11-29T12:00:09Z"
+    },
+    {
+      "title": "MATERI BARU TIU CPNS 2026! Latihan Soal Penalaran Induktif HOTS &amp; Trik 10 Detik",
+      "channel": "Siap PNS",
+      "url": "https://www.youtube.com/watch?v=Zyh2mb_sDrk",
+      "published_at": "2026-12-01T12:00:32Z"
+    },
     {
       "title": "[Shorts] Latihan Soal SKD CPNS 2026 - TIU TWK TKP",
       "channel": "PPL TIMUR UJIKOM",
@@ -1378,6 +1426,422 @@
         "C": 5,
         "D": 1,
         "E": 4
+      }
+    },
+    {
+      "id": "tiu-20261202-063",
+      "category": "TIU",
+      "topic": "Penalaran Analitis",
+      "is_new_2026": false,
+      "added_at": "2026-12-02",
+      "question": "Lima peserta lomba lari: Vino, Yudi, Zaki, Gilang, dan Fani. Pernyataan yang pasti benar adalah ... \n1. Fani finis pertama.\n2. Yudi finis sebelum Zaki.\n3. Zaki finis sebelum Gilang.\n4. Vino finis setelah Gilang.",
+      "options": {
+        "A": "Vino finis keempat",
+        "B": "Gilang finis kedua",
+        "C": "Yudi finis terakhir",
+        "D": "Fani finis setelah Yudi",
+        "E": "Zaki finis ketiga"
+      },
+      "answer": "E",
+      "explanation": "Langkah 1: Cari info pasti, yaitu Fani finis pertama (posisi 1).\nLangkah 2: Buat rantai syarat dari data lainnya: Yudi < Zaki < Gilang < Vino.\nLangkah 3: Mengingat Fani di posisi 1, tersisa 4 posisi (2, 3, 4, 5) untuk 4 orang berurutan sesuai rantai.\nMaka urutan lengkapnya: Fani (1), Yudi (2), Zaki (3), Gilang (4), Vino (5).\nSehingga yang pasti benar adalah Zaki finis ketiga.",
+      "source_title": "Soal TIU Logika Urutan Lomba Lari, Siapa Finis Ketiga? | SKD CPNS 2026 #shorts",
+      "source_url": "https://www.youtube.com/watch?v=qSd3BXMKfSw"
+    },
+    {
+      "id": "tiu-20261202-064",
+      "category": "TIU",
+      "topic": "Soal Cerita",
+      "is_new_2026": false,
+      "added_at": "2026-12-02",
+      "question": "Sebuah toko memberi diskon 10% lalu diskon lagi 10% dari harga setelah diskon pertama untuk barang Rp100.000. Harga akhirnya adalah ...",
+      "options": {
+        "A": "Rp81.000",
+        "B": "Rp80.000",
+        "C": "Rp90.000",
+        "D": "Rp82.000",
+        "E": "Rp79.000"
+      },
+      "answer": "A",
+      "explanation": "Langkah 1: Diskon pertama 10% dari 100.000 = 100.000 × 0,9 = 90.000. Langkah 2: Diskon kedua 10% dari harga setelah diskon (90.000) = 90.000 × 0,9 = 81.000. Cara cepat: 0,9 × 0,9 = 0,81 lalu dikali 100.000 = 81.000.",
+      "source_title": "Soal Cerita TIU Ini Sering Menjebak! Diskon 10%+10% Bukan 20%",
+      "source_url": "https://www.youtube.com/watch?v=eIdHEZZM2Hc"
+    },
+    {
+      "id": "tiu-20261202-065",
+      "category": "TIU",
+      "topic": "Analogi Gambar",
+      "is_new_2026": false,
+      "added_at": "2026-12-02",
+      "question": "Perhatikan gambar soal di atas! Tentukan gambar yang berbeda atau tidak sesuai dengan aturan pola yang lain.",
+      "options": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "answer": "A",
+      "explanation": "Perhatikan posisi lingkaran hitam dan posisi kotak. Semuanya merupakan hasil perputaran suatu bangun, kecuali gambar A merupakan hasil pencerminan.",
+      "source_title": "BOCORAN SOAL CPNS TERBARU TIU TWK TKP #soalcpns #guru #skd #ukom",
+      "source_url": "https://www.youtube.com/watch?v=eDWL2WMRss4",
+      "visual": "Gambar A, B, C, D, E menunjukkan variasi posisi bangun ruang dengan lingkaran hitam dan kotak."
+    },
+    {
+      "id": "twk-20261202-066",
+      "category": "TWK",
+      "topic": "Nasionalisme",
+      "is_new_2026": false,
+      "added_at": "2026-12-02",
+      "question": "Bunyi ikrar ketiga dari Sumpah Pemuda 28 Oktober 1928 adalah menjunjung bahasa persatuan, bahasa Indonesia. Manakah yang sering menjadi jebakan atau kesalahan umum dalam memahami isi ikrar tersebut?",
+      "options": {
+        "A": "Menyatakan bahasa Indonesia sebagai bahasa negara sejak tahun 1928",
+        "B": "Menggunakan kata 'bahasa nasional' alih-alih 'bahasa persatuan'",
+        "C": "Menyatakan bahasa Melayu sebagai bahasa persatuan",
+        "D": "Menempatkan bahasa Indonesia di atas bahasa daerah tanpa pengecualian",
+        "E": "Mengubah frasa 'menjunjung tinggi' menjadi 'menggunakan'"
+      },
+      "answer": "B",
+      "explanation": "Ikrar ketiga Sumpah Pemuda berbunyi 'Kami poetera dan poeteri Indonesia, mendjundjoeng bahasa persatoean, bahasa Indonesia'. Jebakan umum adalah menyebutnya sebagai 'bahasa nasional', padahal istilah resminya dalam naskah Sumpah Pemuda adalah 'bahasa persatuan'.",
+      "source_title": "Latihan Soal SKD CPNS 2026 untuk Pemula: 10 Soal Gratis + Pembahasan",
+      "source_url": "https://www.youtube.com/watch?v=-dn8BL9gMsg"
+    },
+    {
+      "id": "tiu-20261202-067",
+      "category": "TIU",
+      "topic": "Silogisme",
+      "is_new_2026": false,
+      "added_at": "2026-12-02",
+      "question": "Semua lampu indikator pada mesin fotokopi menyala jika tombol utama ditekan. Sebagian mesin fotokopi yang tombol utamanya ditekan mengalami kerusakan pada komponen pemanas. Kesimpulan yang sah adalah...",
+      "options": {
+        "A": "Semua mesin fotokopi yang tombol utamanya ditekan mengalami kerusakan komponen pemanas.",
+        "B": "Sebagian mesin fotokopi yang lampu indikatornya menyala mengalami kerusakan pada komponen pemanas.",
+        "C": "Sebagian mesin fotokopi yang lampu indikatornya tidak menyala tidak mengalami kerusakan komponen pemanas.",
+        "D": "Semua mesin fotokopi yang lampu indikatornya menyala pasti tidak rusak.",
+        "E": "Tidak ada kesimpulan yang benar."
+      },
+      "answer": "B",
+      "explanation": "Premis 1: Tombol utama ditekan (P) -> Lampu indikator menyala (Q). Premis 2: Sebagian P -> R (rusak komponen pemanas). Dari kedua premis tersebut dapat ditarik kesimpulan bahwa sebagian mesin yang lampu indikatornya menyala (karena tombol utamanya ditekan) mengalami kerusakan komponen pemanas (R).",
+      "source_title": "Latihan Soal SKD CPNS 2026 untuk Pemula: 10 Soal Gratis + Pembahasan",
+      "source_url": "https://www.youtube.com/watch?v=-dn8BL9gMsg"
+    },
+    {
+      "id": "tkp-20261202-068",
+      "category": "TKP",
+      "topic": "Jejaring Kerja",
+      "is_new_2026": false,
+      "added_at": "2026-12-02",
+      "question": "Anda baru saja merancang format laporan keuangan kantor desa yang jauh lebih efisien dan mudah dipahami. Rekan kerja di bagian administrasi desa lain meminta Anda untuk membagikan format tersebut agar bisa mereka gunakan juga. Sikap Anda adalah...",
+      "options": {
+        "A": "Memberikan format tersebut secara lengkap dan menawarkan diri untuk menjelaskan cara penggunaannya jika diperlukan.",
+        "B": "Memberikan format tersebut hanya jika mereka memintanya secara resmi melalui surat tugas.",
+        "C": "Menolak memberikan karena itu adalah hasil kerja keras pribadi Anda dan instansi Anda.",
+        "D": "Memberikan format tersebut sekadarnya saja agar mereka tetap harus berusaha sendiri.",
+        "E": "Menyarankan mereka untuk membuat sendiri dengan alasan bentuk format adalah rahasia kantor."
+      },
+      "answer": "A",
+      "explanation": "Aspek jejaring kerja menuntut kemampuan membina hubungan kerja sama yang baik, kolaboratif, dan saling mendukung antarinstansi atau rekan kerja. Opsi A menunjukkan inisiatif positif, keterbukaan, dan kolaborasi tanpa pamrih.",
+      "source_title": "Latihan Soal SKD CPNS 2026 untuk Pemula: 10 Soal Gratis + Pembahasan",
+      "source_url": "https://www.youtube.com/watch?v=-dn8BL9gMsg",
+      "tkp_scores": {
+        "A": 5,
+        "B": 3,
+        "C": 1,
+        "D": 2,
+        "E": 1
+      }
+    },
+    {
+      "id": "twk-20261202-069",
+      "category": "TWK",
+      "topic": "UUD 1945",
+      "is_new_2026": false,
+      "added_at": "2026-12-02",
+      "question": "Apabila Presiden dan Wakil Presiden mangkat, berhenti, diberhentikan, atau tidak dapat melakukan kewajibannya dalam masa jabatannya secara bersamaan, pelaksanaan tugas kepresidenan dipegang oleh Menteri Luar Negeri, Menteri Dalam Negeri, dan Menteri Pertahanan secara bersama-sama. Ketentuan mengenai pengisian kekosongan jabatan Presiden dan Wakil Presiden tersebut selanjutnya diatur bahwa Majelis Permusyawaratan Rakyat menyelenggarakan sidang untuk memilih Presiden dan Wakil Presiden selambat-lambatnya dalam waktu...",
+      "options": {
+        "A": "30 hari",
+        "B": "60 hari",
+        "C": "90 hari",
+        "D": "120 hari",
+        "E": "180 hari"
+      },
+      "answer": "B",
+      "explanation": "Berdasarkan Pasal 8 ayat (3) UUD 1945, jika Presiden dan Wakil Presiden mangkat, berhenti, diberhentikan, atau tidak dapat melakukan kewajibannya dalam masa jabatannya secara bersamaan, MPR menyelenggarakan sidang untuk memilih Presiden dan Wakil Presiden selambat-lambatnya dalam waktu 60 hari.",
+      "source_title": "Wapres Resign, Siapa yang Gantiin? Bedah Soal TWK Panjang pakai Bahasa Bayi | Bedah SKD #1",
+      "source_url": "https://www.youtube.com/watch?v=K1cD8au2XTI"
+    },
+    {
+      "id": "twk-20261202-070",
+      "category": "TWK",
+      "topic": "Nasionalisme",
+      "is_new_2026": false,
+      "added_at": "2026-12-02",
+      "question": "Dalam menghadapi berbagai dinamika politik dan ketatanegaraan yang terjadi di Indonesia, seorang aparatur sipil negara (ASN) dituntut untuk tetap menjunjung tinggi semangat nasionalisme. Sikap nasionalisme yang paling tepat ditunjukkan oleh seorang ASN dalam menjaga keutuhan NKRI adalah...",
+      "options": {
+        "A": "Mendukung penuh kebijakan pimpinan tanpa perlu melakukan analisis terhadap dampak sosialnya",
+        "B": "Mengutamakan kepentingan bangsa dan negara di atas kepentingan pribadi atau golongan",
+        "C": "Bersikap netral dan tidak peduli terhadap isu-isu politik yang sedang hangat diperbincangkan",
+        "D": "Aktif membagikan informasi terkait kebijakan pemerintah di media sosial pribadi demi popularitas",
+        "E": "Menjalankan tugas jabatan hanya apabila diawasi secara ketat oleh atasannya"
+      },
+      "answer": "B",
+      "explanation": "Nasionalisme pada dasarnya adalah wujud kecintaan terhadap tanah air yang diimplementasikan dengan menempatkan persatuan, kesatuan, serta kepentingan bangsa dan negara di atas kepentingan pribadi maupun golongan.",
+      "source_title": "Wapres Resign, Siapa yang Gantiin? Bedah Soal TWK Panjang pakai Bahasa Bayi | Bedah SKD #1",
+      "source_url": "https://www.youtube.com/watch?v=K1cD8au2XTI"
+    },
+    {
+      "id": "tkp-20261202-071",
+      "category": "TKP",
+      "topic": "Pelayanan Publik",
+      "is_new_2026": false,
+      "added_at": "2026-12-02",
+      "question": "Anda adalah seorang petugas pelayanan administrasi kependudukan di kelurahan. Seorang warga bernama Pak Rahmat datang dengan tergesa-gesa untuk mengurus pembuatan Kartu Keluarga baru, namun ia lupa membawa syarat fotokopi Kartu Keluarga yang lama. Padahal, antrean di loket Anda sedang sangat panjang dan Pak Rahmat sudah menunggu lama. Sikap Anda menghadapi situasi ini adalah...",
+      "options": {
+        "A": "Meminta Pak Rahmat untuk keluar dari antrean dan kembali lagi esok hari setelah membawa berkas yang lengkap.",
+        "B": "Membantu memfotokopikan dokumen Pak Rahmat di tempat fotokopi terdekat agar proses pelayanan tidak terhambat.",
+        "C": "Menyuruh Pak Rahmat untuk mencari tempat fotokopi sendiri dan memintanya kembali lagi ke antrean paling belakang.",
+        "D": "Meminta bantuan rekan kerja lain untuk melayani antrean berikutnya sementara Anda membantu memproses data Pak Rahmat secara sistem.",
+        "E": "Menerima permohonan Pak Rahmat dan memberikan kebijakan khusus dengan mengarahkan beliau untuk melengkapi kekurangan berkas sembari memproses apa yang bisa dikerjakan."
+      },
+      "answer": "E",
+      "explanation": "Pilihan E bernilai 5 karena mencerminkan pola pelayanan publik prima: berorientasi pada penyelesaian masalah (solutif), tetap mematuhi prosedur yang berjalan, serta bertindak cepat dan proaktif tanpa merugikan pemohon lain atau melanggar aturan utama.",
+      "source_title": "Cara Jawab Soal TKP SKD CPNS 2026 Biar Dapat Nilai 5 (3 Pola)",
+      "source_url": "https://www.youtube.com/watch?v=8fxir8WdE6Q",
+      "tkp_scores": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 4,
+        "E": 5
+      }
+    },
+    {
+      "id": "tkp-20261202-072",
+      "category": "TKP",
+      "topic": "Pelayanan Publik",
+      "is_new_2026": false,
+      "added_at": "2026-12-02",
+      "question": "Seorang lansia datang ke instansi tempat Anda bekerja untuk mengurus akta kelahiran cucunya. Karena keterbatasan teknologi dan usia, beliau tampak kebingungan mengisi formulir digital yang disediakan melalui anjungan mandiri. Tindakan yang paling tepat Anda lakukan adalah...",
+      "options": {
+        "A": "Meminta anggota keluarga yang lebih muda untuk mendampingi lansia tersebut lain waktu.",
+        "B": "Menjelaskan tata cara pengisian secara perlahan dari meja kerja Anda tanpa beranjak.",
+        "C": "Menghampiri lansia tersebut, dengan ramah membimbing dan membantu pengisian formulir digital hingga selesai.",
+        "D": "Mengambil alih seluruh pengisian formulir tanpa meminta persetujuan beliau agar prosesnya cepat selesai.",
+        "E": "Memberikan brosur panduan tertulis agar beliau bisa membaca dan mempelajarinya sendiri."
+      },
+      "answer": "C",
+      "explanation": "Pilihan C bernilai 5 karena menunjukkan inisiatif, empati yang tinggi terhadap kelompok rentan (lansia), serta memberikan bantuan langsung secara proaktif sebagai bentuk pelayanan prima.",
+      "source_title": "Cara Jawab Soal TKP SKD CPNS 2026 Biar Dapat Nilai 5 (3 Pola)",
+      "source_url": "https://www.youtube.com/watch?v=8fxir8WdE6Q",
+      "tkp_scores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 2
+      }
+    },
+    {
+      "id": "tkp-20261202-073",
+      "category": "TKP",
+      "topic": "Pelayanan Publik",
+      "is_new_2026": false,
+      "added_at": "2026-12-02",
+      "question": "Di penghujung jam istirahat kantor, seorang warga datang dengan keluhan bahwa layanan perizinan online yang baru diluncurkan sering mengalami kendala error sehingga permohonannya gagal terus. Sikap Anda sebagai petugas layanan adalah...",
+      "options": {
+        "A": "Meminta warga tersebut datang kembali setelah jam istirahat selesai karena Anda sedang beristirahat.",
+        "B": "Mencatat kendala tersebut, meminta maaf atas ketidaknyamanan, dan langsung membantu menginput data permohonannya secara manual atau sistem internal.",
+        "C": "Menyarankan warga tersebut untuk melapor langsung ke bagian IT tanpa membantu masalahnya.",
+        "D": "Menjelaskan bahwa sistem memang sedang dalam pemeliharaan dan meminta warga bersabar menunggu perbaikan tanpa solusi alternatif.",
+        "E": "Mencatat keluhan tersebut sekadarnya dan menjanjikan akan mengeceknya esok hari."
+      },
+      "answer": "B",
+      "explanation": "Pilihan B bernilai 5 karena mengutamakan kepuasan pelanggan, bertindak cepat (action-oriented) untuk menyelesaikan masalah saat itu juga, serta memberikan solusi konkret atas kendala sistem yang dihadapi warga.",
+      "source_title": "Cara Jawab Soal TKP SKD CPNS 2026 Biar Dapat Nilai 5 (3 Pola)",
+      "source_url": "https://www.youtube.com/watch?v=8fxir8WdE6Q",
+      "tkp_scores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 2,
+        "E": 3
+      }
+    },
+    {
+      "id": "twk-20261202-074",
+      "category": "TWK",
+      "topic": "Integritas",
+      "is_new_2026": false,
+      "added_at": "2026-12-02",
+      "question": "Seorang pegawai instansi pemerintah secara tidak sengaja melakukan kesalahan dalam melaporkan rekapitulasi data keuangan yang berakibat pada selisih anggaran kecil. Menyadari hal tersebut, tanpa menunggu ditegur oleh atasannya, ia segera menghadap atasan, mengakui kekeliruan tersebut secara terbuka, dan langsung memperbaiki data yang salah serta melampirkan laporan valid. Tindakan pegawai tersebut paling tepat mencerminkan nilai integritas...",
+      "options": {
+        "A": "Kejujuran dan keberanian moral dalam menghadapi masalah",
+        "B": "Tanggung jawab yang diwujudkan dengan kesadaran penuh memperbaiki kesalahan",
+        "C": "Disiplin tinggi terhadap standar operasional prosedur instansi",
+        "D": "Keadilan dalam menyajikan informasi yang transparan kepada publik",
+        "E": "Loyalitas tanpa batas terhadap pimpinan dan instansi tempat bekerja"
+      },
+      "answer": "B",
+      "explanation": "Meskipun ada unsur kejujuran saat mengakui kesalahan, tindakan utama berupa inisiatif untuk langsung menghadap, memperbaiki data yang keliru, dan menyelesaikan masalah tanpa menunggu teguran menunjukkan wujud nyata dari nilai 'Tanggung Jawab' (konsep akuntabilitas dan ownership atas tindakan sendiri).",
+      "source_title": "SOAL TWK CPNS 2027 MODEL TERBARU",
+      "source_url": "https://www.youtube.com/watch?v=k2OdW0eB9wU"
+    },
+    {
+      "id": "twk-20261202-075",
+      "category": "TWK",
+      "topic": "Pancasila",
+      "is_new_2026": false,
+      "added_at": "2026-12-02",
+      "question": "Dalam kehidupan bermasyarakat yang majemuk, seringkali muncul perdebatan terkait penggunaan fasilitas umum untuk kegiatan keagamaan tertentu. Berdasarkan Pasal 29 ayat (2) UUD NRI Tahun 1945, negara menjamin kemerdekaan tiap-tiap penduduk untuk memeluk agamanya masing-masing dan untuk beribadah menurut agamanya dan kepercayaannya itu. Sikap yang paling sesuai dengan pengamalan sila kelima Pancasila dalam konteks ini adalah...",
+      "options": {
+        "A": "Memberikan kebebasan mutlak tanpa aturan apapun agar semua pihak merasa puas",
+        "B": "Mengutamakan musyawarah mufakat antara warga dan pihak berwenang untuk menjaga keseimbangan hak dan kewajiban bersama",
+        "C": "Menyerahkan seluruh keputusan pengoperasian rumah ibadah kepada kelompok mayoritas setempat",
+        "D": "Membatasi kegiatan keagamaan di ruang publik demi menghindari potensi konflik horizontal",
+        "E": "Menyerukan agar kegiatan keagamaan dilakukan secara privat di dalam rumah masing-masing"
+      },
+      "answer": "B",
+      "explanation": "Sila kelima (Keadilan Sosial bagi Seluruh Rakyat Indonesia) menekankan prinsip keseimbangan antara hak dan kewajiban, serta menghormati hak orang lain yang diwujudkan melalui jalan musyawarah mufakat untuk menjaga keharmonisan bersama tanpa diskriminasi.",
+      "source_title": "SOAL TWK CPNS 2027 MODEL TERBARU",
+      "source_url": "https://www.youtube.com/watch?v=k2OdW0eB9wU"
+    },
+    {
+      "id": "twk-20261202-076",
+      "category": "TWK",
+      "topic": "Nasionalisme",
+      "is_new_2026": false,
+      "added_at": "2026-12-02",
+      "question": "Pada awal abad ke-20, pergerakan nasional Indonesia diwarnai oleh berdirinya berbagai organisasi pergerakan. Sarekat Dagang Islam (SDI) yang didirikan oleh H. Samanhudi pada awalnya memiliki fokus utama pada bidang ekonomi, yaitu melindungi pedagang pribumi dari persaingan dengan pedagang asing. Perbedaan mendasar antara fokus awal Sarekat Dagang Islam (SDI) dengan perkembangan selanjutnya ketika berubah menjadi Sarekat Islam (SI) adalah...",
+      "options": {
+        "A": "SI mulai merambah ke bidang politik dan sosial kemasyarakatan serta keanggotaan yang lebih luas",
+        "B": "SI sepenuhnya meninggalkan kegiatan perdagangan dan beralih menjadi partai radikal bawah tanah",
+        "C": "SDI bersifat kooperatif dengan pemerintah kolonial, sedangkan SI menolak segala bentuk kerjasama",
+        "D": "SI hanya berfokus pada pemurnian ajaran agama Islam tanpa mencampurkan urusan kebangsaan",
+        "E": "SDI didirikan oleh kaum terpelajar Hindia Belanda, sedangkan SI didirikan oleh kaum buruh pabrik"
+      },
+      "answer": "A",
+      "explanation": "Sarekat Dagang Islam (SDI) awalnya didirikan khusus untuk kepentingan pedagang lokal/pribumi. Ketika H.O.S. Tjokroaminoto memimpin dan mengubah namanya menjadi Sarekat Islam (SI), ruang lingkupnya diperluas tidak hanya urusan ekonomi dan perdagangan, melainkan merambah ke ranah sosial dan politik pergerakan nasional.",
+      "source_title": "SOAL TWK CPNS 2027 MODEL TERBARU",
+      "source_url": "https://www.youtube.com/watch?v=k2OdW0eB9wU"
+    },
+    {
+      "id": "tiu-20261202-077",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-02",
+      "question": "Berdasarkan data dari lima kota besar di Indonesia selama tiga tahun terakhir, tercatat bahwa peningkatan jumlah kepemilikan kendaraan pribadi selalu berbanding lurus dengan peningkatan volume kemacetan di jalan raya utama kota tersebut. Pemerintah kota menyimpulkan bahwa penambahan kendaraan pribadi secara langsung menyebabkan kemacetan total di seluruh ruas jalan perkotaan. Manakah pernyataan berikut yang paling melemahkan kesimpulan tersebut?",
+      "options": {
+        "A": "Sebagian besar warga kota lebih memilih menggunakan transportasi umum yang baru saja diresmikan.",
+        "B": "Kemacetan juga dipicu oleh buruknya koordinasi lampu lalu lintas serta maraknya pedagang kaki lima yang memakan badan jalan.",
+        "C": "Peningkatan jumlah kendaraan pribadi hanya terjadi pada golongan kendaraan roda dua, bukan roda empat.",
+        "D": "Pemerintah telah memperlebar jalan-jalan utama di lima kota besar tersebut untuk mengurai kepadatan.",
+        "E": "Volume kendaraan umum mengalami penurunan drastis dalam kurun waktu tiga tahun terakhir."
+      },
+      "answer": "B",
+      "explanation": "Penalaran induktif tipe korelasi vs sebab-akibat. Kesimpulan pemerintah berasumsi bahwa kendaraan pribadi adalah satu-satunya penyebab (sebab-akibat). Opsi B memberikan faktor ketiga (variabel perancu) yaitu koordinasi lampu lalu lintas dan pedagang kaki lima, yang melemahkan klaim bahwa kendaraan pribadi adalah penyebab tunggal kemacetan.",
+      "source_title": "MATERI BARU TIU CPNS 2026! Latihan Soal Penalaran Induktif HOTS &amp; Trik 10 Detik",
+      "source_url": "https://www.youtube.com/watch?v=Zyh2mb_sDrk"
+    },
+    {
+      "id": "tiu-20261202-078",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-02",
+      "question": "Sebuah survei dilakukan terhadap 100 orang pengunjung di sebuah pusat perbelanjaan mewah pada hari Minggu pagi. Hasil survei menunjukkan bahwa 95% responden menyatakan sangat puas terhadap kinerja perekonomian nasional saat ini. Peneliti menyimpulkan bahwa seluruh masyarakat di kota tersebut merasakan kesejahteraan ekonomi yang tinggi. Manakah kelemahan mendasar dari generalisasi survei di atas?",
+      "options": {
+        "A": "Jumlah sampel 100 orang terlalu sedikit untuk mewakili jutaan penduduk kota.",
+        "B": "Sampel tidak representatif karena hanya diambil dari pengunjung mal mewah pada hari libur.",
+        "C": "Pertanyaan survei tidak mencakup aspek inflasi harga kebutuhan pokok.",
+        "D": "Waktu pelaksanaan survei seharusnya dilakukan pada hari kerja (weekday).",
+        "E": "Persentase kepuasan 95% terlalu tinggi dan tidak realistis dalam ilmu statistika."
+      },
+      "answer": "B",
+      "explanation": "Dalam penalaran induktif terkait kekuatan sampel dan representativitas, sampel yang diambil secara bias (hanya di mal mewah pada akhir pekan) tidak merepresentasikan populasi secara keseluruhan (seluruh masyarakat kota dengan berbagai latar belakang ekonomi).",
+      "source_title": "MATERI BARU TIU CPNS 2026! Latihan Soal Penalaran Induktif HOTS &amp; Trik 10 Detik",
+      "source_url": "https://www.youtube.com/watch?v=Zyh2mb_sDrk"
+    },
+    {
+      "id": "tiu-20261202-079",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-02",
+      "question": "Pengamatan selama lima tahun pada industri kreatif digital menunjukkan bahwa perusahaan rintisan (startup) yang menerapkan sistem kerja fleksibel (hybrid working) mengalami peningkatan produktivitas karyawan sebesar 20%. Pemilik perusahaan baru menyimpulkan bahwa penerapan sistem kerja fleksibel selalu menjamin kenaikan produktivitas pada setiap jenis industri apa pun. Manakah pernyataan yang menunjukkan jebakan kuantor dalam kesimpulan tersebut?",
+      "options": {
+        "A": "Peningkatan produktivitas tidak diukur berdasarkan jumlah jam kerja efektif.",
+        "B": "Penggunaan kata 'selalu' dan 'setiap' memperluas cakupan kesimpulan secara tidak sah dari sampel industri kreatif ke semua jenis industri.",
+        "C": "Data lima tahun terlalu singkat untuk dijadikan dasar pengambilan keputusan bisnis.",
+        "D": "Karyawan industri kreatif memiliki karakteristik psikologis yang berbeda dari pegawai negeri.",
+        "E": "Perusahaan rintisan tidak memiliki standar baku dalam penilaian kinerja pegawai."
+      },
+      "answer": "B",
+      "explanation": "Jebakan kuantor dalam penalaran induktif terjadi ketika premis khusus (industri kreatif digital) digeneralisasi secara mutlak menggunakan kata kuantor universal seperti 'selalu' dan 'setiap' tanpa menguji validitasnya pada sektor lain.",
+      "source_title": "MATERI BARU TIU CPNS 2026! Latihan Soal Penalaran Induktif HOTS &amp; Trik 10 Detik",
+      "source_url": "https://www.youtube.com/watch?v=Zyh2mb_sDrk"
+    },
+    {
+      "id": "twk-20261202-080",
+      "category": "TWK",
+      "topic": "Empat Konsensus Kebangsaan",
+      "is_new_2026": false,
+      "added_at": "2026-12-02",
+      "question": "Pancasila sebagai dasar negara dan pandangan hidup bangsa Indonesia memiliki kedudukan yang sangat fundamental. Salah satu wujud pengamalan nilai-nilai Pancasila sila ketiga 'Persatuan Indonesia' dalam kehidupan bermasyarakat yang majemuk adalah...",
+      "options": {
+        "A": "Mengutamakan kepentingan pribadi di atas kepentingan golongan dan masyarakat",
+        "B": "Mengembangkan rasa cinta kepada tanah air dan bangsa serta rela berkorban untuk kepentingan negara",
+        "C": "Memaksakan kehendak pribadi kepada orang lain dalam setiap musyawarah mufakat",
+        "D": "Memberikan bantuan sosial hanya kepada kelompok yang memiliki latar belakang suku yang sama",
+        "E": "Menjaga jarak dengan kelompok masyarakat yang berbeda keyakinan agar tidak terjadi konflik"
+      },
+      "answer": "B",
+      "explanation": "Sila ketiga Pancasila, 'Persatuan Indonesia', diwujudkan melalui sikap cinta tanah air, bangsa, rela berkorban demi kepentingan negara, serta menempatkan persatuan, kesatuan, dan kepentingan bangsa di atas kepentingan pribadi atau golongan.",
+      "source_title": "Generator HOTS Kisi-Kisi 2026",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-20261202-081",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-02",
+      "question": "Perhatikan premis-premis berikut!\n1. Selama lima tahun terakhir, instansi pemerintah yang menerapkan sistem digitalisasi terintegrasi mengalami peningkatan efisiensi layanan publik sebesar 40%.\n2. Data kepuasan masyarakat terhadap instansi tersebut juga menunjukkan tren kenaikan yang signifikan setiap tahunnya.\nSimpulan yang paling tepat berdasarkan penalaran induktif di atas adalah...",
+      "options": {
+        "A": "Penerapan sistem digitalisasi terintegrasi berkontribusi besar terhadap peningkatan efisiensi dan kepuasan layanan publik.",
+        "B": "Semua instansi pemerintah di Indonesia wajib menggunakan sistem digitalisasi terintegrasi tahun ini.",
+        "C": "Efisiensi layanan publik hanya bisa dicapai jika menggunakan sistem digitalisasi terintegrasi.",
+        "D": "Peningkatan kepuasan masyarakat tidak dipengaruhi oleh pelayanan publik yang efisien.",
+        "E": "Instansi pemerintah yang tidak menerapkan digitalisasi pasti akan ditutup."
+      },
+      "answer": "A",
+      "explanation": "Penalaran induktif menarik kesimpulan umum dari kasus-kasus atau data spesifik yang diamati. Berdasarkan data peningkatan efisiensi dan kepuasan masyarakat akibat digitalisasi, simpulan yang logis adalah digitalisasi berkontribusi besar terhadap peningkatan tersebut.",
+      "source_title": "Generator HOTS Kisi-Kisi 2026",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-20261202-082",
+      "category": "TKP",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "is_new_2026": true,
+      "added_at": "2026-12-02",
+      "question": "Kantor tempat Anda bekerja baru saja meluncurkan aplikasi pelayanan berbasis kecerdasan buatan (Artificial Intelligence) untuk mempercepat birokrasi. Sebagian besar pegawai senior di kantor Anda merasa kesulitan dan gagap teknologi dalam mengoperasikan aplikasi baru tersebut. Sikap Anda menghadapi situasi ini adalah...",
+      "options": {
+        "A": "Membiarkan pegawai senior belajar sendiri karena mereka sudah lama bekerja dan seharusnya bisa menyesuaikan diri",
+        "B": "Berinisiatif membuat panduan sederhana dan menawarkan diri untuk mendampingi rekan-rekan senior dalam memahami aplikasi tersebut",
+        "C": "Melaporkan kepada pimpinan bahwa pegawai senior menghambat proses digitalisasi kantor",
+        "D": "Menggunakan aplikasi tersebut hanya untuk pekerjaan sendiri dan mengabaikan kesulitan orang lain",
+        "E": "Menunggu instruksi resmi dari atasan sebelum membantu rekan kerja yang kesulitan"
+      },
+      "answer": "B",
+      "explanation": "Soal ini menguji aspek Adaptasi terhadap Perkembangan TIK serta jejaring kerja dan kepedulian sosial. Opsi B menunjukkan proaktif, kemampuan beradaptasi, serta semangat berbagi pengetahuan (transfer of knowledge) kepada rekan kerja yang mengalami kendala teknologi.",
+      "source_title": "Generator HOTS Kisi-Kisi 2026",
+      "source_url": "",
+      "tkp_scores": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 2,
+        "E": 3
       }
     }
   ]
