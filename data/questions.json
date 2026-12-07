@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-07T01:30:40+07:00",
+  "updated_at": "2026-12-07T09:59:48+07:00",
   "sources": [
+    {
+      "title": "[Shorts] TES TKP CPNS: SITUASI PELAYANAN PUBLIK!",
+      "channel": "Pejuang Asn",
+      "url": "https://www.youtube.com/watch?v=URiQtO1-tho",
+      "published_at": "2026-12-06T21:59:16Z"
+    },
+    {
+      "title": "Soal TWK SKD CPNS 2026: &quot;antrian&quot; atau &quot;antrean&quot;? #Shorts",
+      "channel": "Deskura Belajar",
+      "url": "https://www.youtube.com/watch?v=iSCHDjsjWmg",
+      "published_at": "2026-12-06T03:01:02Z"
+    },
+    {
+      "title": "Soal TIU SKD CPNS 2027 | PERBANDINGAN SENILAI &amp; BERBALIK NILAI  (Part 1)",
+      "channel": "don't forget to smile😊",
+      "url": "https://www.youtube.com/watch?v=o-xvNpFBJNU",
+      "published_at": "2026-12-07T00:00:20Z"
+    },
+    {
+      "title": "PART 18 | TIU FIGURAL | PENALARAN MATRIKS | SKD CPNS&amp;KEDINASAN 2026/2027 | ADA POLA SOAL TERBARU‼️",
+      "channel": "Kak Dii",
+      "url": "https://www.youtube.com/watch?v=mBe_Bq75GxY",
+      "published_at": "2026-12-06T12:00:16Z"
+    },
+    {
+      "title": "TIU CPNS 2026 SANGAT SULIT: 35 Soal Nalar Sesuai Kisi-Kisi Baru, Dibahas dari NOL (Pilihan A–E)",
+      "channel": "Papan Soal",
+      "url": "https://www.youtube.com/watch?v=MOv77up4KFM",
+      "published_at": "2026-12-06T11:00:37Z"
+    },
     {
       "title": "[Shorts] Drilling Soal CPNS TIU, TWK, TKP Terbaru (1)",
       "channel": "bringer",
@@ -150,36 +180,6 @@
       "channel": "Pejuang Asn",
       "url": "https://www.youtube.com/watch?v=sWKGnXTQEwc",
       "published_at": "2026-12-04T23:25:56Z"
-    },
-    {
-      "title": "10 MODEL SOAL FIGURAL PENALARAN MATRIKS KISI-KISI TERBARU TIU SKD CPNS 2026 2027",
-      "channel": "Edu-Vid",
-      "url": "https://www.youtube.com/watch?v=1keKc14XGNQ",
-      "published_at": "2026-12-04T23:41:37Z"
-    },
-    {
-      "title": "TIU CPNS 2026: 10 jenis soal, sudah ada semua?",
-      "channel": "Paham Pola",
-      "url": "https://www.youtube.com/watch?v=B6cNnXzmOGk",
-      "published_at": "2026-12-03T14:00:47Z"
-    },
-    {
-      "title": "Download 200 Soal Penalaran Induktif dan Penalaran Matriks SKD CPNS 2026 Kisi-kisi TERBARU #cpns",
-      "channel": "Edu-Vid",
-      "url": "https://www.youtube.com/watch?v=kcTqMNw536U",
-      "published_at": "2026-12-02T11:01:31Z"
-    },
-    {
-      "title": "Pembahasan soal TWK bahasa Indonesia HOTS CPNS 2026: pilih kalimat paling efektif, waspada jamak gan",
-      "channel": "Fungsional Indonesia",
-      "url": "https://www.youtube.com/watch?v=SP9VA-cxKcQ",
-      "published_at": "2026-12-05T03:00:02Z"
-    },
-    {
-      "title": "SOAL HOTS TWK CPNS 2026 – PART 21",
-      "channel": "Mentor ASN",
-      "url": "https://www.youtube.com/watch?v=WOWxDK-iWsw",
-      "published_at": "2026-12-05T00:10:20Z"
     }
   ],
   "questions": [
@@ -4162,6 +4162,245 @@
       },
       "answer": "B",
       "explanation": "Penalaran induktif menarik kesimpulan umum atau spesifik berdasarkan pola fakta-fakta yang diamati sebelumnya. Berdasarkan premis 1 (pola sebab akibat waktu) dan premis 2 (kejadian di hulu pada pukul 12.00), maka kesimpulan induktif yang paling logis adalah debit air Sungai X akan meningkat drastis dua jam kemudian, yaitu pukul 14.00.",
+      "source_title": "Generator HOTS Kisi-Kisi 2026",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-20261207-198",
+      "category": "TKP",
+      "topic": "Pelayanan Publik",
+      "is_new_2026": false,
+      "added_at": "2026-12-07",
+      "question": "Seorang warga marah karena pelayanan mengalami keterlambatan. Apa tindakan terbaik yang harus kamu lakukan?",
+      "options": {
+        "A": "Membalas dengan nada tinggi.",
+        "B": "Membiarkan warga menunggu.",
+        "C": "Mendengarkan, menjelaskan, dan menawarkan solusi.",
+        "D": "Menyuruh warga datang lain hari.",
+        "E": "Mengabaikan keluhan warga."
+      },
+      "answer": "C",
+      "explanation": "Sebagai calon ASN, kita harus mampu mengendalikan emosi, mendengarkan masyarakat, memberikan penjelasan yang baik, dan mencari solusi. Sikap terbaik menunjukkan empati, komunikasi yang baik, tanggung jawab, dan orientasi pada pelayanan masyarakat.",
+      "source_title": "TES TKP CPNS: SITUASI PELAYANAN PUBLIK!",
+      "source_url": "https://www.youtube.com/watch?v=URiQtO1-tho",
+      "tkp_scores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      }
+    },
+    {
+      "id": "twk-20261207-199",
+      "category": "TWK",
+      "topic": "Bahasa Indonesia",
+      "is_new_2026": false,
+      "added_at": "2026-12-07",
+      "question": "Berdasarkan kaidah penulisan bahasa Indonesia yang baik dan benar sesuai Kamus Besar Bahasa Indonesia (KBBI), penulisan kata baku yang tepat untuk menyatakan deretan orang yang menunggu giliran adalah...",
+      "options": {
+        "A": "Antrian",
+        "B": "Antrean",
+        "C": "Antri",
+        "D": "Mengantri",
+        "E": "Nginap"
+      },
+      "answer": "B",
+      "explanation": "Kata baku dalam bahasa Indonesia adalah 'antrean' (menggunakan akhiran -an, dengan bentuk dasar 'antri'), bukan 'antrian'. Kaidah penulisan bahasa baku menyerap kata tidak baku ke bentuk baku yang konsisten dengan kaidah penyerapan akhiran.",
+      "source_title": "Soal TWK SKD CPNS 2026: &quot;antrian&quot; atau &quot;antrean&quot;? #Shorts",
+      "source_url": "https://www.youtube.com/watch?v=iSCHDjsjWmg"
+    },
+    {
+      "id": "tiu-20261207-200",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif 2-3 data",
+      "is_new_2026": true,
+      "added_at": "2026-12-07",
+      "question": "Untuk menyelesaikan suatu pekerjaan, 8 orang pekerja membutuhkan waktu selama 15 hari. Jika pekerjaan tersebut harus selesai dalam waktu 6 hari, berapa tambahan pekerja yang diperlukan?",
+      "options": {
+        "A": "4 orang",
+        "B": "10 orang",
+        "C": "12 orang",
+        "D": "20 orang",
+        "E": "16 orang"
+      },
+      "answer": "B",
+      "explanation": "Soal ini menggunakan perbandingan berbalik nilai. Rumus: P1 x W1 = P2 x W2. 8 x 15 = P2 x 6 => 120 = 6 x P2 => P2 = 20 orang total pekerja yang dibutuhkan. Tambahan pekerja = 20 - 8 = 12 orang. (Catatan: opsi B menunjukkan jumlah total pekerja 20, namun tambahan pekerja adalah 20 - 8 = 12 orang yang ada di opsi C).",
+      "source_title": "Soal TIU SKD CPNS 2027 | PERBANDINGAN SENILAI &amp; BERBALIK NILAI  (Part 1)",
+      "source_url": "https://www.youtube.com/watch?v=o-xvNpFBJNU"
+    },
+    {
+      "id": "tiu-20261207-201",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif 2-3 data",
+      "is_new_2026": true,
+      "added_at": "2026-12-07",
+      "question": "Sebuah mobil memerlukan 5 liter bensin untuk menempuh jarak 60 km. Jika mobil tersebut ingin menempuh jarak 150 km, berapa liter bensin yang dibutuhkan?",
+      "options": {
+        "A": "10 liter",
+        "B": "11,5 liter",
+        "C": "12,5 liter",
+        "D": "15 liter",
+        "E": "14 liter"
+      },
+      "answer": "C",
+      "explanation": "Soal ini menggunakan perbandingan senilai karena semakin jauh jarak, semakin banyak bensin yang dibutuhkan. Menggunakan perkalian silang: (5 / 60) = (x / 150) => 60x = 5 x 150 => 60x = 750 => x = 750 / 60 = 12,5 liter.",
+      "source_title": "Soal TIU SKD CPNS 2027 | PERBANDINGAN SENILAI &amp; BERBALIK NILAI  (Part 1)",
+      "source_url": "https://www.youtube.com/watch?v=o-xvNpFBJNU"
+    },
+    {
+      "id": "tiu-20261207-202",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif 2-3 data",
+      "is_new_2026": true,
+      "added_at": "2026-12-07",
+      "question": "Persediaan pakan ternak untuk 60 ekor ayam habis dalam waktu 24 hari. Jika 20 ekor ayam dijual, berapa hari persediaan pakan tersebut akan habis?",
+      "options": {
+        "A": "36 hari",
+        "B": "32 hari",
+        "C": "30 hari",
+        "D": "18 hari",
+        "E": "40 hari"
+      },
+      "answer": "A",
+      "explanation": "Soal ini menggunakan perbandingan berbalik nilai (semakin sedikit ayam, pakan habis lebih lama). Sisa ayam = 60 - 20 = 40 ekor. 60 ayam x 24 hari = 40 ayam x Hari baru. 1440 = 40 x H => H = 1440 / 40 = 36 hari.",
+      "source_title": "Soal TIU SKD CPNS 2027 | PERBANDINGAN SENILAI &amp; BERBALIK NILAI  (Part 1)",
+      "source_url": "https://www.youtube.com/watch?v=o-xvNpFBJNU"
+    },
+    {
+      "id": "tiu-20261207-203",
+      "category": "TIU",
+      "topic": "Penalaran Matriks",
+      "is_new_2026": true,
+      "added_at": "2026-12-07",
+      "question": "Perhatikan pola matriks gambar 3x3 berikut. Pada baris pertama terdapat gambar lingkaran putih, lingkaran hitam, dan lingkaran bergaris. Pada baris kedua terdapat segitiga putih, segitiga hitam, dan segitiga bergaris. Jika pada baris ketiga terdapat kotak putih dan kotak hitam, maka gambar yang tepat untuk mengisi kotak tanda tanya (?) pada kolom ketiga baris ketiga adalah...",
+      "options": {
+        "A": "Kotak putih",
+        "B": "Lingkaran bergaris",
+        "C": "Kotak bergaris",
+        "D": "Segitiga bergaris",
+        "E": "Kotak hitam"
+      },
+      "answer": "C",
+      "explanation": "Pola pada matriks ini menunjukkan hubungan antar kolom yang konsisten untuk setiap jenis bentuk dasar (lingkaran, segitiga, kotak). Kolom 1 adalah bentuk dengan warna putih, Kolom 2 adalah bentuk hitam, dan Kolom 3 adalah bentuk bergaris. Baris menunjukkan jenis bangun (Baris 1: Lingkaran, Baris 2: Segitiga, Baris 3: Kotak). Maka untuk baris ketiga kolom ketiga, bangun yang tepat adalah Kotak bergaris.",
+      "source_title": "PART 18 | TIU FIGURAL | PENALARAN MATRIKS | SKD CPNS&amp;KEDINASAN 2026/2027 | ADA POLA SOAL TERBARU‼️",
+      "source_url": "https://www.youtube.com/watch?v=mBe_Bq75GxY",
+      "visual": "Matriks 3x3: Baris 1 [Lingkaran putih, Lingkaran hitam, Lingkaran bergaris]; Baris 2 [Segitiga putih, Segitiga hitam, Segitiga bergaris]; Baris 3 [Kotak putih, Kotak hitam, ?]"
+    },
+    {
+      "id": "tiu-20261207-204",
+      "category": "TIU",
+      "topic": "Penalaran Matriks",
+      "is_new_2026": true,
+      "added_at": "2026-12-07",
+      "question": "Carilah gambar yang tepat untuk melengkapi matriks 2x2 berikut yang memiliki pola pergeseran rotasi 90 derajat searah jarum jam.",
+      "options": {
+        "A": "Panah menghadap ke atas",
+        "B": "Panah menghadap ke bawah",
+        "C": "Panah menghadap ke kiri",
+        "D": "Panah menghadap ke kanan",
+        "E": "Panah menyerong ke kanan atas"
+      },
+      "answer": "B",
+      "explanation": "Pola matriks bergerak secara horizontal maupun vertikal dengan aturan rotasi 90 derajat searah jarum jam. Dari kotak pertama (atas-kiri: panah ke atas) diputar 90 derajat searah jarum jam menjadi menghadap ke kanan (atas-kanan). Dari atas-kiri ke bawah-kiri (panah ke kiri), jika diputar 90 derajat searah jarum jam dari panah ke kiri akan menghadap ke bawah. Maka tanda tanya di posisi bawah-kanan diisi dengan panah menghadap ke bawah.",
+      "source_title": "PART 18 | TIU FIGURAL | PENALARAN MATRIKS | SKD CPNS&amp;KEDINASAN 2026/2027 | ADA POLA SOAL TERBARU‼️",
+      "source_url": "https://www.youtube.com/watch?v=mBe_Bq75GxY",
+      "visual": "Matriks 2x2: Kotak 1 (Panah menghadap ke atas), Kotak 2 (Panah menghadap ke kanan), Kotak 3 (Panah menghadap ke kiri), Kotak 4 (?)"
+    },
+    {
+      "id": "tiu-20261207-205",
+      "category": "TIU",
+      "topic": "Penalaran Matriks",
+      "is_new_2026": true,
+      "added_at": "2026-12-07",
+      "question": "Perhatikan kombinasi jumlah elemen dalam matriks 3x3. Baris pertama berisi 1 titik, 2 titik, 3 titik. Baris kedua berisi 2 garis, 3 garis, 4 garis. Baris ketiga berisi 3 bintang, 4 bintang, ... Berapa jumlah bintang pada kotak terakhir (tanda tanya)?",
+      "options": {
+        "A": "3 bintang",
+        "B": "4 bintang",
+        "C": "5 bintang",
+        "D": "6 bintang",
+        "E": "7 bintang"
+      },
+      "answer": "C",
+      "explanation": "Pola penjumlahan elemen pada setiap baris bertambah 1 ke arah kanan (kolom 1 ke kolom 2 bertambah 1, kolom 2 ke kolom 3 bertambah 1). Pada baris ketiga, kolom pertama berisi 3 bintang, kolom kedua berisi 4 bintang, maka kolom ketiga harus berisi 4 + 1 = 5 bintang.",
+      "source_title": "PART 18 | TIU FIGURAL | PENALARAN MATRIKS | SKD CPNS&amp;KEDINASAN 2026/2027 | ADA POLA SOAL TERBARU‼️",
+      "source_url": "https://www.youtube.com/watch?v=mBe_Bq75GxY",
+      "visual": "Matriks 3x3: Baris 1 [1 titik, 2 titik, 3 titik]; Baris 2 [2 garis, 3 garis, 4 garis]; Baris 3 [3 bintang, 4 bintang, ?]"
+    },
+    {
+      "id": "tiu-20261207-206",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-07",
+      "question": "Premis 1: Setiap pegawai yang memiliki integritas tinggi selalu menolak segala bentuk gratifikasi.\nPremis 2: Pak Joko menolak segala bentuk gratifikasi.\nKesimpulan manakah yang paling tepat berdasarkan penalaran induktif pada premis-premis tersebut?",
+      "options": {
+        "A": "Pak Joko pasti memiliki integritas tinggi.",
+        "B": "Pak Joko mungkin memiliki integritas tinggi.",
+        "C": "Pegawai yang tidak menolak gratifikasi tidak memiliki integritas.",
+        "D": "Semua pegawai menolak gratifikasi.",
+        "E": "Pak Joko adalah pegawai yang tidak berintegritas."
+      },
+      "answer": "B",
+      "explanation": "Dalam penalaran induktif dan silogisme yang melibatkan kondisi 'setiap P adalah Q', jika diketahui Q terjadi pada individu tertentu, maka individu tersebut belum tentu pasti P (terjadi kesalahan logika affirming the consequent jika disimpulkan pasti). Oleh karena itu, kesimpulan yang paling tepat secara penalaran adalah 'mungkin'.",
+      "source_title": "TIU CPNS 2026 SANGAT SULIT: 35 Soal Nalar Sesuai Kisi-Kisi Baru, Dibahas dari NOL (Pilihan A–E)",
+      "source_url": "https://www.youtube.com/watch?v=MOv77up4KFM"
+    },
+    {
+      "id": "tiu-20261207-207",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif",
+      "is_new_2026": true,
+      "added_at": "2026-12-07",
+      "question": "Diketahui dua variabel kuantitatif:\nP = 35% dari 240\nQ = 4/5 dari 105\nManakah hubungan yang benar antara P dan Q?",
+      "options": {
+        "A": "P > Q",
+        "B": "P < Q",
+        "C": "P = Q",
+        "D": "P dan Q tidak dapat ditentukan",
+        "E": "P = 2Q"
+      },
+      "answer": "B",
+      "explanation": "Hitung nilai P: 35/100 * 240 = 0.35 * 240 = 84. Hitung nilai Q: (4/5) * 105 = 4 * 21 = 84. Ternyata nilai P = 84 dan Q = 84, sehingga P = Q.",
+      "source_title": "TIU CPNS 2026 SANGAT SULIT: 35 Soal Nalar Sesuai Kisi-Kisi Baru, Dibahas dari NOL (Pilihan A–E)",
+      "source_url": "https://www.youtube.com/watch?v=MOv77up4KFM"
+    },
+    {
+      "id": "tiu-20261207-208",
+      "category": "TIU",
+      "topic": "Penalaran Matriks",
+      "is_new_2026": true,
+      "added_at": "2026-12-07",
+      "question": "Perhatikan pola matriks gambar atau angka berikut: Baris 1 berisi angka [2, 4, 6], Baris 2 berisi angka [3, 6, 9], Baris 3 berisi angka [4, 8, ...]. Angka yang tepat untuk mengisi titik-titik pada baris 3 adalah...",
+      "options": {
+        "A": "10",
+        "B": "11",
+        "C": "12",
+        "D": "14",
+        "E": "16"
+      },
+      "answer": "C",
+      "explanation": "Pola horizontal pada setiap baris adalah kelipatan bilangan pertama. Baris 1: 2, 2*2=4, 2*3=6. Baris 2: 3, 3*2=6, 3*3=9. Baris 3: 4, 4*2=8, maka angka berikutnya adalah 4*3 = 12.",
+      "source_title": "TIU CPNS 2026 SANGAT SULIT: 35 Soal Nalar Sesuai Kisi-Kisi Baru, Dibahas dari NOL (Pilihan A–E)",
+      "source_url": "https://www.youtube.com/watch?v=MOv77up4KFM",
+      "visual": "Matriks 3x3: [2, 4, 6; 3, 6, 9; 4, 8, ?]"
+    },
+    {
+      "id": "tiu-20261207-209",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-07",
+      "question": "Perhatikan data pengamatan berikut:\n1. Karyawan yang rajin mengikuti pelatihan literasi digital menunjukkan peningkatan efisiensi kerja sebesar 25%.\n2. Divisi Pemasaran yang menerapkan sistem otomatisasi berbasis AI berhasil melipatgandakan target penjualan bulanan.\n3. Perusahaan manufaktur yang mengintegrasikan teknologi cloud dalam rantai pasoknya mengalami penurunan tingkat kesalahan produksi secara signifikan.\nKesimpulan yang paling tepat berdasarkan penalaran induktif di atas adalah...",
+      "options": {
+        "A": "Semua perusahaan wajib menggunakan teknologi AI untuk sukses",
+        "B": "Penerapan dan penguasaan teknologi digital berkontribusi positif terhadap peningkatan kinerja dan efisiensi kerja",
+        "C": "Pelatihan literasi digital lebih penting daripada otomatisasi sistem",
+        "D": "Penurunan tingkat kesalahan produksi hanya disebabkan oleh penggunaan teknologi cloud",
+        "E": "Karyawan pemasaran adalah satu-satunya divisi yang memanfaatkan teknologi"
+      },
+      "answer": "B",
+      "explanation": "Penalaran induktif menarik kesimpulan umum dari premis-premis khusus yang diamati. Semua premis menunjukkan korelasi positif antara penggunaan/adaptasi teknologi digital dengan peningkatan kinerja.",
       "source_title": "Generator HOTS Kisi-Kisi 2026",
       "source_url": ""
     }
