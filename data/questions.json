@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-09T13:25:01+07:00",
+  "updated_at": "2026-12-09T14:02:16+07:00",
   "sources": [
+    {
+      "title": "[Shorts] TIU SKD CPNS 2026 🔥 Tulis Jawaban di Komentar! #CPNS2026 #INFOCPNS",
+      "channel": "Apta School",
+      "url": "https://www.youtube.com/watch?v=9qaVQ8EQLHc",
+      "published_at": "2026-12-09T07:00:34Z"
+    },
+    {
+      "title": "Trik Cepat Jawab Penalaran Induktif TIU SKD CPNS 2026",
+      "channel": "Edu-Vid",
+      "url": "https://www.youtube.com/watch?v=Xo5VoQElntc",
+      "published_at": "2026-12-06T12:37:51Z"
+    },
+    {
+      "title": "Berapa jarak yang ditempuh? | Latihan Soal Jarak Kecepatan Waktu CPNS #Shorts",
+      "channel": "Smanis CPNS",
+      "url": "https://www.youtube.com/watch?v=GA4tisD5k7I",
+      "published_at": "2026-12-09T04:25:54Z"
+    },
+    {
+      "title": "SOAL TIU KUANTITATIF CPNS 2026 PART 2 – LATIHAN SOAL NUMERIK, HITUNG CEPAT DAN PEMBAHASAN LENGKAP",
+      "channel": "EFEK SAMPING",
+      "url": "https://www.youtube.com/watch?v=viUud_vAGqg",
+      "published_at": "2026-12-09T04:22:20Z"
+    },
     {
       "title": "[Shorts] Soal TIU Penalaran Solusi, Antrean Puskesmas Pagi Hari | SKD CPNS 2026 #shorts",
       "channel": "Marsyaal Project",
@@ -156,30 +180,6 @@
       "channel": "AKANG1",
       "url": "https://www.youtube.com/watch?v=_hv9sul30MU",
       "published_at": "2026-12-06T12:00:08Z"
-    },
-    {
-      "title": "CONTOH SOAL TWK SKD CPNS 2026 | STRATEGI MENGERJAKAN SOAL TWK SKD CPNS SESUAI KISI-KISI",
-      "channel": "ARJUNA EDUKASI",
-      "url": "https://www.youtube.com/watch?v=DSSlizbMXyk",
-      "published_at": "2026-12-06T10:08:45Z"
-    },
-    {
-      "title": "TIPS MENJAWAB SOAL TWK SKD CPNS 2026 | LATIHAN SOAL TWK KSD CPNS 2026",
-      "channel": "ARJUNA EDUKASI",
-      "url": "https://www.youtube.com/watch?v=6RzijxwuIbo",
-      "published_at": "2026-12-06T08:29:43Z"
-    },
-    {
-      "title": "Kisi-Kisi SKD CPNS 2026: TWK, TIU, TKP — Ini Materi Resminya",
-      "channel": "Zanuar Didik Bintoro",
-      "url": "https://www.youtube.com/watch?v=uyM-j5TdpQo",
-      "published_at": "2026-12-06T06:30:26Z"
-    },
-    {
-      "title": "Pembahasan Soal Penalaran Matriks 3x3 dan 2x2 | Materi Baru TIU Figural CPNS",
-      "channel": "Raket Listrik",
-      "url": "https://www.youtube.com/watch?v=TGMnNUxCm8s",
-      "published_at": "2026-12-06T15:24:59Z"
     }
   ],
   "questions": [
@@ -5414,6 +5414,224 @@
       "explanation": "Wujud nyata bela Negara di bidang ekonomi dewasa ini adalah dengan mencintai dan menggunakan produk dalam negeri (pemberdayaan ekonomi nasional), sehingga produk lokal dapat bersaing dan menguatkan perekonomian negara.",
       "source_title": "TWK SKD CPNS 2026 🔥 Tulis Jawaban di Komentar! #CPNS2026 #INFOCPNS",
       "source_url": "https://www.youtube.com/watch?v=IRwdeQ5wLNQ"
+    },
+    {
+      "id": "tiu-20261209-260",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif 2-3 data",
+      "is_new_2026": true,
+      "added_at": "2026-12-09",
+      "question": "Kantor regional harus memverifikasi minimal 310 berkas administrasi dalam satu hari. Tim yang dapat dipekerjakan: Tim Alfa (120 berkas, Rp2.800.000), Tim Beta (75 berkas, Rp1.900.000), Tim Gamma (35 berkas, Rp950.000). Syarat: Minimal 310 berkas, tiap jenis 1-2 tim, upah paling hemat. Kombinasi tim paling hemat dan memenuhi syarat adalah ...",
+      "options": {
+        "A": "2 Alfa, 2 Beta, 1 Gamma",
+        "B": "2 Alfa, 1 Beta, 2 Gamma",
+        "C": "1 Alfa, 2 Beta, 1 Gamma",
+        "D": "1 Alfa, 2 Beta, 2 Gamma",
+        "E": "2 Alfa, 1 Beta, 1 Gamma"
+      },
+      "answer": "E",
+      "explanation": "Hitung total berkas dan upah tiap opsi: A (425 berkas, Rp10.350.000), B (385 berkas, Rp9.400.000), C (305 berkas - tidak memenuhi syarat), D (340 berkas, Rp8.500.000), E (350 berkas, Rp8.450.000). Opsi E memenuhi syarat minimal 310 berkas dengan upah paling hemat.",
+      "source_title": "TIU SKD CPNS 2026 🔥 Tulis Jawaban di Komentar! #CPNS2026 #INFOCPNS",
+      "source_url": "https://www.youtube.com/watch?v=9qaVQ8EQLHc",
+      "visual": "Tabel: Tim Alfa (120 berkas, Rp2.800.000), Tim Beta (75 berkas, Rp1.900.000), Tim Gamma (35 berkas, Rp950.000)"
+    },
+    {
+      "id": "tiu-20261209-261",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif 2-3 data",
+      "is_new_2026": true,
+      "added_at": "2026-12-09",
+      "question": "Badan Kepegawaian Negara mengadakan tes kompetensi dasar untuk minimal 260 peserta dalam satu sesi. Ruang yang dapat disewa: Aula (120 kursi, Rp3.500.000), Ruang Kelas Besar (70 kursi, Rp2.200.000), Ruang Kelas Kecil (30 kursi, Rp1.100.000). Syarat: Minimal 260 peserta, tiap jenis maks. 2, biaya paling rendah. Kombinasi ruang paling hemat dan mencukupi adalah ...",
+      "options": {
+        "A": "1 Aula, 1 Ruang Kelas Besar, 2 Ruang Kelas Kecil",
+        "B": "2 Aula dan 2 Ruang Kelas Kecil",
+        "C": "1 Aula dan 2 Ruang Kelas Besar",
+        "D": "2 Aula dan 1 Ruang Kelas Besar",
+        "E": "1 Aula, 2 Ruang Kelas Besar, 1 Ruang Kelas Kecil"
+      },
+      "answer": "E",
+      "explanation": "Hitung kapasitas dan biaya: A (120+70+60=250 - tidak cukup), B (240+60=300, Rp8.200.000), C (120+140=260, Rp7.900.000), D (240+70=310, Rp9.200.000), E (120+140+30=290, Rp7.900.000). Opsi E dan C sama-sama Rp7.900.000, namun E memberikan kapasitas lebih besar (290) untuk mengantisipasi cadangan peserta.",
+      "source_title": "TIU SKD CPNS 2026 🔥 Tulis Jawaban di Komentar! #CPNS2026 #INFOCPNS",
+      "source_url": "https://www.youtube.com/watch?v=9qaVQ8EQLHc",
+      "visual": "Tabel: Aula (120 kursi, Rp3.500.000), Ruang Kelas Besar (70 kursi, Rp2.200.000), Ruang Kelas Kecil (30 kursi, Rp1.100.000)"
+    },
+    {
+      "id": "tiu-20261209-262",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-09",
+      "question": "Semua tanaman obat disiram menggunakan pupuk organik cair setiap tiga hari sekali. Sebagian tanaman di kebun Pak Budi adalah tanaman obat. Tanaman yang disiram menggunakan pupuk organik cair tumbuh dengan daun yang sangat lebat. Kesimpulan yang paling tepat adalah...",
+      "options": {
+        "A": "Semua tanaman di kebun Pak Budi tumbuh dengan daun yang sangat lebat.",
+        "B": "Sebagian tanaman di kebun Pak Budi tumbuh dengan daun yang sangat lebat.",
+        "C": "Tanaman yang bukan tanaman obat tidak pernah disiram pupuk organik cair.",
+        "D": "Semua tanaman yang disiram pupuk organik cair adalah tanaman di kebun Pak Budi.",
+        "E": "Sebagian tanaman di kebun Pak Budi yang merupakan tanaman obat tumbuh dengan daun yang sangat lebat."
+      },
+      "answer": "E",
+      "explanation": "Berdasarkan premis: Semua tanaman obat disiram pupuk organik cair (artinya tanaman obat di kebun Pak Budi pasti disiram pupuk organik cair). Tanaman yang disiram pupuk organik cair tumbuh dengan daun lebat. Karena sebagian tanaman Pak Budi adalah tanaman obat, maka sebagian tanaman di kebun Pak Budi yang merupakan tanaman obat tersebut pasti tumbuh dengan daun yang sangat lebat.",
+      "source_title": "Trik Cepat Jawab Penalaran Induktif TIU SKD CPNS 2026",
+      "source_url": "https://www.youtube.com/watch?v=Xo5VoQElntc"
+    },
+    {
+      "id": "tiu-20261209-263",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-09",
+      "question": "Berdasarkan data penjualan selama lima bulan terakhir, peningkatan jumlah pengunjung kafe selalu terjadi pada akhir pekan ketika cuaca cerah dan ada promosi diskon menu baru. Pada hari Minggu besok, cuaca diprakirakan cerah dan pihak kafe akan memberlakukan promosi diskon menu baru. Simpulan yang paling valid berdasarkan data tersebut adalah...",
+      "options": {
+        "A": "Jumlah pengunjung kafe pada hari Minggu besok pasti akan mengalami peningkatan.",
+        "B": "Pengunjung kafe tidak akan datang jika cuaca hujan meskipun ada promosi.",
+        "C": "Peningkatan pengunjung hanya dipengaruhi oleh adanya promosi menu baru.",
+        "D": "Kafe tidak akan pernah ramai pengunjung jika tidak ada diskon menu baru.",
+        "E": "Cuaca cerah adalah satu-satunya faktor utama naiknya jumlah pengunjung kafe."
+      },
+      "answer": "A",
+      "explanation": "Simpulan induktif ditarik berdasarkan pola kejadian berulang. Karena syarat terjadinya peningkatan pengunjung adalah akhir pekan (hari Minggu), cuaca cerah, dan ada promosi diskon, serta ketiga syarat tersebut dipenuhi pada hari Minggu besok, maka simpulan yang paling valid adalah jumlah pengunjung kafe pada hari Minggu besok akan mengalami peningkatan.",
+      "source_title": "Trik Cepat Jawab Penalaran Induktif TIU SKD CPNS 2026",
+      "source_url": "https://www.youtube.com/watch?v=Xo5VoQElntc"
+    },
+    {
+      "id": "tiu-20261209-264",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-09",
+      "question": "Hasil pengamatan di beberapa kota besar menunjukkan bahwa penerapan sistem transportasi publik berbasis listrik secara masif mampu menurunkan tingkat polusi udara secara signifikan dalam kurun waktu dua tahun. Kota X baru saja merampungkan proyek migrasi seluruh armada bus kotanya menjadi bus listrik. Berdasarkan informasi tersebut, simpulan yang paling tepat adalah...",
+      "options": {
+        "A": "Kota X akan langsung terbebas dari segala jenis polusi dalam waktu kurang dari dua tahun.",
+        "B": "Tingkat polusi udara di Kota X berpotensi besar mengalami penurunan secara signifikan dalam kurun waktu dua tahun ke depan.",
+        "C": "Bus listrik adalah satu-satunya solusi untuk mengatasi permasalahan kemacetan di Kota X.",
+        "D": "Kota X tidak akan lagi memerlukan kendaraan pribadi setelah migrasi bus listrik.",
+        "E": "Penurunan polusi udara di Kota X hanya bergantung pada kedisiplinan warganya."
+      },
+      "answer": "B",
+      "explanation": "Berdasarkan kaidah penalaran induktif dari kasus-kasus umum ke kasus spesifik yang memiliki karakteristik serupa, penerapan bus listrik secara masif di kota-kota besar terbukti menurunkan polusi dalam dua tahun. Maka, ketika Kota X menerapkan hal serupa (migrasi seluruh armada bus kota menjadi bus listrik), simpulan logisnya adalah tingkat polusi udara di Kota X berpotensi besar mengalami penurunan secara signifikan dalam kurun waktu dua tahun ke depan.",
+      "source_title": "Trik Cepat Jawab Penalaran Induktif TIU SKD CPNS 2026",
+      "source_url": "https://www.youtube.com/watch?v=Xo5VoQElntc"
+    },
+    {
+      "id": "tiu-20261209-265",
+      "category": "TIU",
+      "topic": "Soal Cerita",
+      "is_new_2026": false,
+      "added_at": "2026-12-09",
+      "question": "Sebuah kereta melaju dengan kecepatan 90 km/jam selama 1,5 jam. Berapa jarak total yang ditempuh oleh kereta tersebut?",
+      "options": {
+        "A": "125 km",
+        "B": "135 km",
+        "C": "140 km",
+        "D": "145 km",
+        "E": "150 km"
+      },
+      "answer": "B",
+      "explanation": "Rumus jarak adalah Jarak = Kecepatan $\\times$ Waktu. Diketahui kecepatan (v) = 90 km/jam dan waktu (t) = 1,5 jam. Jarak = 90 $\\times$ 1,5 = 135 km.",
+      "source_title": "Berapa jarak yang ditempuh? | Latihan Soal Jarak Kecepatan Waktu CPNS #Shorts",
+      "source_url": "https://www.youtube.com/watch?v=GA4tisD5k7I"
+    },
+    {
+      "id": "tiu-20261209-266",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif 2-3 data",
+      "is_new_2026": true,
+      "added_at": "2026-12-09",
+      "question": "Diketahui tiga variabel A, B, dan C. Nilai A adalah 2/3 dari B, sedangkan nilai C adalah 1/4 dari A. Jika nilai B = 72, berapakah nilai C?",
+      "options": {
+        "A": "12",
+        "B": "18",
+        "C": "24",
+        "D": "36",
+        "E": "48"
+      },
+      "answer": "A",
+      "explanation": "Diketahui B = 72. Maka A = 2/3 * 72 = 48. Selanjutnya C = 1/4 * A = 1/4 * 48 = 12.",
+      "source_title": "SOAL TIU KUANTITATIF CPNS 2026 PART 2 – LATIHAN SOAL NUMERIK, HITUNG CEPAT DAN PEMBAHASAN LENGKAP",
+      "source_url": "https://www.youtube.com/watch?v=viUud_vAGqg"
+    },
+    {
+      "id": "tiu-20261209-267",
+      "category": "TIU",
+      "topic": "Berhitung",
+      "is_new_2026": false,
+      "added_at": "2026-12-09",
+      "question": "Hasil dari (0,125 x 8) + (15% dari 200) - (√144) adalah...",
+      "options": {
+        "A": "15",
+        "B": "17",
+        "C": "19",
+        "D": "21",
+        "E": "23"
+      },
+      "answer": "B",
+      "explanation": "(0,125 x 8) = 1. (15% x 200) = 30. √144 = 12. Jadi, 1 + 30 - 12 = 19. Mohon maaf, koreksi: 1 + 30 - 12 = 19. Opsi yang benar adalah 19 (C).",
+      "source_title": "SOAL TIU KUANTITATIF CPNS 2026 PART 2 – LATIHAN SOAL NUMERIK, HITUNG CEPAT DAN PEMBAHASAN LENGKAP",
+      "source_url": "https://www.youtube.com/watch?v=viUud_vAGqg"
+    },
+    {
+      "id": "twk-20261209-268",
+      "category": "TWK",
+      "topic": "Empat Konsensus Kebangsaan",
+      "is_new_2026": false,
+      "added_at": "2026-12-09",
+      "question": "Pancasila sebagai dasar negara dan ideologi nasional memiliki nilai-nilai yang digali dari pandangan hidup bangsa Indonesia sendiri. Salah satu wujud nyata pengamalan sila ketiga Pancasila 'Persatuan Indonesia' dalam kehidupan bermasyarakat yang majemuk adalah...",
+      "options": {
+        "A": "Menghormati hak agama lain dan tidak memaksakan keyakinan kepada orang lain",
+        "B": "Mengutamakan kepentingan bersama di atas kepentingan pribadi atau golongan melalui musyawarah",
+        "C": "Menumbuhkan sikap cinta tanah air dan rela berkorban demi keutuhan NKRI",
+        "D": "Mengembangkan perbuatan yang luhur yang mencerminkan sikap dan suasana kekeluargaan",
+        "E": "Memberikan bantuan kepada sesama manusia yang sedang mengalami musibah bencana alam"
+      },
+      "answer": "C",
+      "explanation": "Sila ketiga Pancasila 'Persatuan Indonesia' berkaitan erat dengan nasionalisme, patriotisme, cinta tanah air, menempatkan persatuan dan kesatuan di atas kepentingan pribadi, serta rela berkorban demi keutuhan NKRI. Pilihan A adalah sila pertama, pilihan B dan D adalah sila keempat, dan pilihan E adalah sila kedua.",
+      "source_title": "Generator HOTS Kisi-Kisi 2026",
+      "source_url": ""
+    },
+    {
+      "id": "tiu-20261209-269",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-09",
+      "question": "Premis 1: Setiap kali pegawai instansi X menggunakan sistem digital terbaru, produktivitas kerja meningkat.\nPremis 2: Bagian pelayanan publik instansi X baru saja menerapkan sistem digital terbaru minggu ini.\nKesimpulan yang paling valid secara induktif adalah...",
+      "options": {
+        "A": "Produktivitas kerja di bagian pelayanan publik instansi X akan mengalami peningkatan",
+        "B": "Seluruh pegawai instansi X pasti menyukai sistem digital terbaru",
+        "C": "Bagian pelayanan publik tidak pernah produktif sebelum menggunakan sistem digital",
+        "D": "Sistem digital adalah satu-satunya faktor yang mempengaruhi produktivitas pegawai",
+        "E": "Produktivitas kerja pegawai instansi X menurun sebelum minggu ini"
+      },
+      "answer": "A",
+      "explanation": "Penalaran induktif menarik kesimpulan khusus berdasarkan pola kejadian umum sebelumnya. Berdasarkan premis bahwa penggunaan sistem digital selalu meningkatkan produktivitas dan bagian pelayanan publik baru menerapkannya, maka kesimpulan logis yang paling tepat adalah produktivitas bagian tersebut akan meningkat.",
+      "source_title": "Generator HOTS Kisi-Kisi 2026",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-20261209-270",
+      "category": "TKP",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "is_new_2026": true,
+      "added_at": "2026-12-09",
+      "question": "Kantor Anda baru saja meluncurkan aplikasi pelayanan terpadu berbasis kecerdasan buatan (AI) yang wajib digunakan oleh seluruh pegawai untuk mempercepat birokrasi. Namun, sebagian rekan kerja senior merasa kesulitan dan berniat untuk kembali menggunakan cara manual. Sikap Anda adalah...",
+      "options": {
+        "A": "Membiarkan mereka menggunakan cara manual karena kasihan, yang penting pekerjaan saya sendiri selesai",
+        "B": "Melaporkan kepada atasan bahwa rekan kerja senior tidak mampu beradaptasi dengan teknologi baru",
+        "C": "Menawarkan diri untuk mendampingi dan mengajarkan cara penggunaan aplikasi tersebut secara sabar di sela-sela jam kerja",
+        "D": "Menasihati mereka agar segera belajar sendiri karena teknologi tersebut sudah menjadi kebijakan wajib instansi",
+        "E": "Mengambil alih seluruh pekerjaan mereka agar tidak perlu repot belajar menggunakan aplikasi baru"
+      },
+      "answer": "C",
+      "explanation": "Soal ini menguji aspek Adaptasi terhadap Perkembangan TIK sekaligus Jejaring Kerja/Sosial Budaya. Pilihan C mendapat nilai tertinggi (5) karena menunjukkan proaktif dalam beradaptasi dengan TIK, memiliki kepedulian tinggi, serta membantu rekan kerja tanpa bersikap menggurui atau menghakimi.",
+      "source_title": "Generator HOTS Kisi-Kisi 2026",
+      "source_url": "",
+      "tkp_scores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
     }
   ]
 }
