@@ -1,4 +1,5 @@
 const STORAGE_KEY = "cpns_2026_progress_v1";
+const SESSION_STORAGE_KEY = "cpns_2026_active_session_v1";
 
 const state = {
   bank: { updated_at: "", sources: [], questions: [] },
@@ -9,6 +10,8 @@ const state = {
   timerSeconds: 0,
   timerInterval: null,
   currentModeIsTryout: false,
+  withTimer: false,
+  modeLabel: "Latihan",
 };
 
 function loadProgress() {
@@ -30,6 +33,95 @@ function saveProgress(progress) {
   } catch {
     // Abaikan jika storage penuh/diblokir
   }
+}
+
+function loadSavedSession() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(SESSION_STORAGE_KEY) || "null");
+    if (!raw || !Array.isArray(raw.questionIds) || !raw.questionIds.length) {
+      return null;
+    }
+    return {
+      questionIds: raw.questionIds,
+      currentIndex: Number(raw.currentIndex || 0),
+      answers: raw.answers && typeof raw.answers === "object" ? raw.answers : {},
+      modeLabel: typeof raw.modeLabel === "string" ? raw.modeLabel : "Latihan",
+      withTimer: Boolean(raw.withTimer),
+      timerSeconds: Number(raw.timerSeconds || 0),
+      isTryout: Boolean(raw.isTryout),
+      updatedAt: raw.updatedAt || "",
+    };
+  } catch {
+    return null;
+  }
+}
+
+function saveCurrentSession() {
+  if (state.reviewMode || !state.activeQuestions.length) return;
+  try {
+    const payload = {
+      questionIds: state.activeQuestions.map((q) => q.id),
+      currentIndex: state.currentIndex,
+      answers: state.answers,
+      modeLabel: state.modeLabel || els.quizModeBadge.textContent || "Latihan",
+      withTimer: state.withTimer,
+      timerSeconds: state.timerSeconds,
+      isTryout: state.currentModeIsTryout,
+      updatedAt: new Date().toISOString(),
+    };
+    localStorage.setItem(SESSION_STORAGE_KEY, JSON.stringify(payload));
+  } catch {
+    // Abaikan jika storage penuh/diblokir
+  }
+}
+
+function clearSavedSession() {
+  try {
+    localStorage.removeItem(SESSION_STORAGE_KEY);
+  } catch {
+    // Abaikan jika storage diblokir
+  }
+}
+
+function resolveSessionQuestions(session) {
+  if (!session) return [];
+  const byId = new Map((state.bank.questions || []).map((q) => [q.id, q]));
+  return session.questionIds.map((id) => byId.get(id)).filter(Boolean);
+}
+
+function formatTimerText(seconds) {
+  const safe = Math.max(0, Number(seconds || 0));
+  const mins = String(Math.floor(safe / 60)).padStart(2, "0");
+  const secs = String(safe % 60).padStart(2, "0");
+  return `${mins}:${secs}`;
+}
+
+function renderResumeBanner() {
+  const session = loadSavedSession();
+  const questions = resolveSessionQuestions(session);
+  if (!session || !questions.length) {
+    els.resumeBanner.hidden = true;
+    return;
+  }
+
+  const answeredCount = questions.filter((q) => Boolean(session.answers[q.id])).length;
+  const currentNum = Math.min(Math.max(0, session.currentIndex), questions.length - 1) + 1;
+  const timeInfo = session.withTimer
+    ? `Sisa waktu ${formatTimerText(session.timerSeconds)}`
+    : "Tanpa batas waktu";
+
+  els.resumeTitle.textContent = `Lanjutkan: ${session.modeLabel}`;
+  els.resumeMeta.textContent = `Posisi Soal ${currentNum} / ${questions.length} • Terjawab ${answeredCount} soal • ${timeInfo}`;
+  els.resumeBanner.hidden = false;
+}
+
+function confirmReplaceSession() {
+  const session = loadSavedSession();
+  const questions = resolveSessionQuestions(session);
+  if (!session || !questions.length) return true;
+  return window.confirm(
+    `Anda memiliki sesi "${session.modeLabel}" yang belum selesai. Memulai latihan baru akan mengganti progres tersebut. Lanjutkan?`
+  );
 }
 
 const els = {
@@ -70,6 +162,9 @@ const els = {
   resTiuDetail: document.getElementById("res-tiu-detail"),
   resTkpDetail: document.getElementById("res-tkp-detail"),
   historyList: document.getElementById("history-list"),
+  resumeBanner: document.getElementById("resume-banner"),
+  resumeTitle: document.getElementById("resume-title"),
+  resumeMeta: document.getElementById("resume-meta"),
 };
 
 async function init() {
@@ -96,6 +191,7 @@ function renderDashboard() {
   updateFilteredCount();
   renderSources(state.bank.sources || []);
   renderHistory();
+  renderResumeBanner();
 }
 
 function renderHistory() {
@@ -201,12 +297,52 @@ function startQuiz(questions, modeLabel, withTimer = false, isTryout = false) {
   state.answers = {};
   state.reviewMode = false;
   state.currentModeIsTryout = isTryout;
+  state.withTimer = withTimer;
+  state.modeLabel = modeLabel;
   els.quizModeBadge.textContent = modeLabel;
 
   stopTimer();
   if (withTimer) {
     // Standar CAT BKN: 100 menit (6000 detik) untuk 110 soal, atau proporsional jika lebih sedikit
     state.timerSeconds = questions.length === 110 ? 6000 : Math.max(300, Math.round(questions.length * 55));
+    startTimer();
+  } else {
+    state.timerSeconds = 0;
+    els.timerDisplay.textContent = "Tanpa Batas";
+  }
+
+  saveCurrentSession();
+  switchView("quiz");
+  renderQuestion();
+  renderGrid();
+}
+
+function resumeSavedSession() {
+  const session = loadSavedSession();
+  const questions = resolveSessionQuestions(session);
+  if (!session || !questions.length) {
+    clearSavedSession();
+    renderResumeBanner();
+    alert("Sesi latihan tersimpan tidak ditemukan atau soal sudah diperbarui.");
+    return;
+  }
+
+  state.activeQuestions = questions;
+  state.currentIndex = Math.min(Math.max(0, session.currentIndex), questions.length - 1);
+  state.answers = { ...session.answers };
+  state.reviewMode = false;
+  state.currentModeIsTryout = session.isTryout;
+  state.withTimer = session.withTimer;
+  state.modeLabel = session.modeLabel;
+  els.quizModeBadge.textContent = session.modeLabel;
+
+  stopTimer();
+  if (session.withTimer) {
+    state.timerSeconds = Math.max(0, session.timerSeconds);
+    if (state.timerSeconds <= 0) {
+      finishQuiz();
+      return;
+    }
     startTimer();
   } else {
     state.timerSeconds = 0;
@@ -223,6 +359,9 @@ function startTimer() {
   state.timerInterval = setInterval(() => {
     state.timerSeconds -= 1;
     updateTimerDisplay();
+    if (state.timerSeconds > 0 && state.timerSeconds % 5 === 0) {
+      saveCurrentSession();
+    }
     if (state.timerSeconds <= 0) {
       stopTimer();
       finishQuiz();
@@ -288,6 +427,7 @@ function renderQuestion() {
     btn.addEventListener("click", () => {
       if (state.reviewMode) return;
       state.answers[q.id] = key;
+      saveCurrentSession();
       renderQuestion();
       renderGrid();
     });
@@ -328,6 +468,7 @@ function renderGrid() {
     if (idx === state.currentIndex) btn.classList.add("current");
     btn.addEventListener("click", () => {
       state.currentIndex = idx;
+      if (!state.reviewMode) saveCurrentSession();
       renderQuestion();
       renderGrid();
     });
@@ -396,7 +537,9 @@ function finishQuiz() {
   });
   progress.history = progress.history.slice(0, 30);
   saveProgress(progress);
+  clearSavedSession();
   renderHistory();
+  renderResumeBanner();
 
   switchView("result");
 }
@@ -428,6 +571,7 @@ els.filterTopic.addEventListener("change", updateFilteredCount);
 els.filterNew2026.addEventListener("change", updateFilteredCount);
 
 document.getElementById("btn-start-daily").addEventListener("click", () => {
+  if (!confirmReplaceSession()) return;
   const sorted = [...(state.bank.questions || [])].sort((a, b) =>
     (b.added_at || "").localeCompare(a.added_at || "")
   );
@@ -465,16 +609,38 @@ function launchNextTryout() {
   startQuiz(catSet, `Tryout #${nextNum} (${catSet.length} Soal)`, true, true);
 }
 
-document.getElementById("btn-start-tryout").addEventListener("click", launchNextTryout);
+document.getElementById("btn-start-tryout").addEventListener("click", () => {
+  if (!confirmReplaceSession()) return;
+  launchNextTryout();
+});
 document.getElementById("btn-next-tryout").addEventListener("click", launchNextTryout);
 
 document.getElementById("btn-start-filtered").addEventListener("click", () => {
+  if (!confirmReplaceSession()) return;
   startQuiz(getFilteredQuestions(), "Latihan Filter", false);
+});
+
+document.getElementById("btn-resume-quiz").addEventListener("click", resumeSavedSession);
+
+document.getElementById("btn-discard-session").addEventListener("click", () => {
+  if (!window.confirm("Hapus sesi latihan yang tersimpan?")) return;
+  clearSavedSession();
+  renderResumeBanner();
+});
+
+document.getElementById("btn-pause-quiz").addEventListener("click", () => {
+  if (!state.reviewMode) {
+    saveCurrentSession();
+  }
+  stopTimer();
+  renderResumeBanner();
+  switchView("home");
 });
 
 document.getElementById("btn-prev").addEventListener("click", () => {
   if (state.currentIndex > 0) {
     state.currentIndex -= 1;
+    if (!state.reviewMode) saveCurrentSession();
     renderQuestion();
     renderGrid();
   }
@@ -483,6 +649,7 @@ document.getElementById("btn-prev").addEventListener("click", () => {
 document.getElementById("btn-next").addEventListener("click", () => {
   if (state.currentIndex < state.activeQuestions.length - 1) {
     state.currentIndex += 1;
+    if (!state.reviewMode) saveCurrentSession();
     renderQuestion();
     renderGrid();
   }
@@ -506,7 +673,20 @@ document.getElementById("btn-review-answers").addEventListener("click", () => {
 document.getElementById("btn-back-home").addEventListener("click", () => {
   stopTimer();
   renderHistory();
+  renderResumeBanner();
   switchView("home");
+});
+
+window.addEventListener("beforeunload", () => {
+  if (els.quizView.classList.contains("active") && !state.reviewMode) {
+    saveCurrentSession();
+  }
+});
+
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "hidden" && els.quizView.classList.contains("active") && !state.reviewMode) {
+    saveCurrentSession();
+  }
 });
 
 document.getElementById("btn-clear-history").addEventListener("click", () => {

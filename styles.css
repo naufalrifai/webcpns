@@ -324,6 +324,7 @@ select {
   display: flex;
   align-items: center;
   gap: 12px;
+  flex-wrap: wrap;
 }
 
 .timer-box {
@@ -604,6 +605,42 @@ select {
 .history-score {
   font-weight: 800;
   color: var(--primary);
+}
+
+.resume-panel {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  border-color: #bfdbfe;
+  background: linear-gradient(135deg, #eff6ff 0%, #ffffff 100%);
+}
+
+.resume-panel[hidden] {
+  display: none;
+}
+
+.resume-info {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.resume-info h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.resume-info p {
+  margin: 2px 0 0;
+}
+
+.resume-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
 }
 
 .footer {

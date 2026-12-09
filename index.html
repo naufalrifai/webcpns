@@ -29,6 +29,20 @@
   <main class="container">
     <!-- Dashboard / Mode Selector -->
     <section id="home-view" class="view active">
+      <div id="resume-banner" class="panel resume-panel" hidden>
+        <div class="resume-info">
+          <span class="pill pill-info">Latihan Belum Selesai</span>
+          <div>
+            <h3 id="resume-title">Lanjutkan Latihan</h3>
+            <p id="resume-meta" class="muted"></p>
+          </div>
+        </div>
+        <div class="resume-actions">
+          <button id="btn-resume-quiz" class="btn btn-primary">Lanjutkan Latihan</button>
+          <button id="btn-discard-session" class="btn btn-danger-outline">Hapus Sesi</button>
+        </div>
+      </div>
+
       <div class="hero-card">
         <div class="hero-text">
           <span class="tag-2026">Update Kisi-Kisi SKD 2026</span>
@@ -120,6 +134,7 @@
         </div>
         <div class="quiz-controls">
           <div id="timer-box" class="timer-box">⏱️ <span id="timer-display">00:00</span></div>
+          <button id="btn-pause-quiz" class="btn btn-outline">Simpan &amp; Beranda</button>
           <button id="btn-finish-quiz" class="btn btn-danger-outline">Selesai & Nilai</button>
         </div>
       </div>
