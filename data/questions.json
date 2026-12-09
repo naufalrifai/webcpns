@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-09T04:43:58+07:00",
+  "updated_at": "2026-12-09T13:25:01+07:00",
   "sources": [
+    {
+      "title": "[Shorts] Soal TIU Penalaran Solusi, Antrean Puskesmas Pagi Hari | SKD CPNS 2026 #shorts",
+      "channel": "Marsyaal Project",
+      "url": "https://www.youtube.com/watch?v=9KPP9tWiRzo",
+      "published_at": "2026-12-09T05:00:21Z"
+    },
+    {
+      "title": "Kisi-kisi SKD CPNS 2026 BERUBAH! Ini Contoh Soal &amp; Cara Jawabnya",
+      "channel": "Tamara Pratiwi",
+      "url": "https://www.youtube.com/watch?v=kEk5e_vY3Uo",
+      "published_at": "2026-12-07T11:00:30Z"
+    },
+    {
+      "title": "Latihan Soal dan Pembahasan Soal Matematika TIU untuk Tes CPNS 2026",
+      "channel": "sundaysoen",
+      "url": "https://www.youtube.com/watch?v=Dar3TMkVTxk",
+      "published_at": "2026-12-09T04:33:57Z"
+    },
+    {
+      "title": "TWK SKD CPNS 2026 🔥 Tulis Jawaban di Komentar! #CPNS2026 #INFOCPNS",
+      "channel": "Apta School",
+      "url": "https://www.youtube.com/watch?v=IRwdeQ5wLNQ",
+      "published_at": "2026-12-09T04:30:26Z"
+    },
     {
       "title": "[Shorts] Strategi SKD CPNS 2026: 1 Soal Kosong = −5 Poin? Cara Tembus 400+ (Aturan Terbaru)",
       "channel": "tutor online-ku",
@@ -156,30 +180,6 @@
       "channel": "Raket Listrik",
       "url": "https://www.youtube.com/watch?v=TGMnNUxCm8s",
       "published_at": "2026-12-06T15:24:59Z"
-    },
-    {
-      "title": "Trik Cepat Jawab Penalaran Induktif TIU SKD CPNS 2026",
-      "channel": "Edu-Vid",
-      "url": "https://www.youtube.com/watch?v=Xo5VoQElntc",
-      "published_at": "2026-12-06T12:37:51Z"
-    },
-    {
-      "title": "[Shorts] BOCORAN SOAL CPNS TIU TWK TKP #cpns #guru #asn #soal",
-      "channel": "Jalur Karir",
-      "url": "https://www.youtube.com/watch?v=XHYcN5f-Kaw",
-      "published_at": "2026-12-06T02:00:18Z"
-    },
-    {
-      "title": "[Shorts] BOCORAN SOAL CPNS TERBARU TWK TIU TKP #cpns #guru #soal #asn",
-      "channel": "HALLO ASN",
-      "url": "https://www.youtube.com/watch?v=HTl_huvqLgg",
-      "published_at": "2026-12-06T01:29:16Z"
-    },
-    {
-      "title": "[Shorts] Pembahasan SOAL TIU CPNS 2026 ANALOGI GAMBAR #1",
-      "channel": "M.Luthfie Janariah",
-      "url": "https://www.youtube.com/watch?v=WelnAqHnfIQ",
-      "published_at": "2026-12-06T01:18:47Z"
     }
   ],
   "questions": [
@@ -5236,6 +5236,184 @@
       "source_title": "Generator HOTS Kisi-Kisi 2026",
       "source_url": "",
       "visual": "Matriks 3x3: Baris 1 (3, 5, 15), Baris 2 (4, 6, 24), Baris 3 (5, 7, ?)"
+    },
+    {
+      "id": "tiu-20261209-251",
+      "category": "TIU",
+      "topic": "Penalaran Analitis",
+      "is_new_2026": false,
+      "added_at": "2026-12-09",
+      "question": "Kantor samsat mencatat loket selalu penuh di awal bulan, sedangkan pertengahan bulan sepi, padahal jumlah petugas sama. Langkah yang paling tepat adalah ...",
+      "options": {
+        "A": "Menambah petugas setiap hari",
+        "B": "Menutup loket di pertengahan bulan",
+        "C": "Membatasi jumlah pengunjung per hari",
+        "D": "Membuka loket lebih awal tanpa batas pengunjung",
+        "E": "Menerapkan pendaftaran daring dengan pilihan jadwal kedatangan sepanjang bulan"
+      },
+      "answer": "E",
+      "explanation": "Akar masalah dari kasus tersebut adalah waktu kunjungan masyarakat yang menumpuk di awal bulan, sementara kapasitas dan jumlah petugas mencukupi jika diratakan. Solusi paling efisien dan tidak merugikan warga adalah dengan menerapkan pendaftaran daring (online) dengan pengaturan slot waktu/jadwal kedatangan sepanjang bulan agar distribusi pengunjung merata.",
+      "source_title": "Soal TIU Penalaran Solusi, Antrean Puskesmas Pagi Hari | SKD CPNS 2026 #shorts",
+      "source_url": "https://www.youtube.com/watch?v=9KPP9tWiRzo"
+    },
+    {
+      "id": "tiu-20261209-252",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-09",
+      "question": "Semua karyawan di perusahaan X wajib menggunakan seragam berwarna biru pada hari Senin. Sebagian karyawan di perusahaan X adalah staf administrasi. Simpulan yang paling tepat adalah...",
+      "options": {
+        "A": "Semua staf administrasi di perusahaan X wajib menggunakan seragam berwarna biru pada hari Senin.",
+        "B": "Sebagian staf administrasi di perusahaan X tidak wajib menggunakan seragam berwarna biru pada hari Senin.",
+        "C": "Hanya staf administrasi yang wajib menggunakan seragam biru pada hari Senin.",
+        "D": "Sebagian karyawan yang menggunakan seragam biru pada hari Senin adalah staf administrasi.",
+        "E": "Semua yang menggunakan seragam biru pada hari Senin adalah staf administrasi."
+      },
+      "answer": "A",
+      "explanation": "Berdasarkan premis bahwa semua karyawan wajib menggunakan seragam biru, dan staf administrasi adalah bagian dari karyawan, maka staf administrasi juga wajib menggunakan seragam biru pada hari Senin.",
+      "source_title": "Kisi-kisi SKD CPNS 2026 BERUBAH! Ini Contoh Soal &amp; Cara Jawabnya",
+      "source_url": "https://www.youtube.com/watch?v=kEk5e_vY3Uo"
+    },
+    {
+      "id": "tiu-20261209-253",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif 2-3 data",
+      "is_new_2026": true,
+      "added_at": "2026-12-09",
+      "question": "Diketahui nilai A = 2x + 3y, B = 3x + 2y, dan C = 2,5x + 2,5y. Jika x > y > 0, maka perbandingan yang benar adalah...",
+      "options": {
+        "A": "A > B > C",
+        "B": "B > C > A",
+        "C": "C > B > A",
+        "D": "A > C > B",
+        "E": "B > A > C"
+      },
+      "answer": "B",
+      "explanation": "Misalkan x=2, y=1. A = 2(2)+3(1) = 7. B = 3(2)+2(1) = 8. C = 2,5(2)+2,5(1) = 7,5. Maka B > C > A.",
+      "source_title": "Kisi-kisi SKD CPNS 2026 BERUBAH! Ini Contoh Soal &amp; Cara Jawabnya",
+      "source_url": "https://www.youtube.com/watch?v=kEk5e_vY3Uo"
+    },
+    {
+      "id": "tkp-20261209-254",
+      "category": "TKP",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "is_new_2026": true,
+      "added_at": "2026-12-09",
+      "question": "Instansi Anda baru saja menerapkan sistem manajemen dokumen berbasis AI yang sangat berbeda dari sistem manual sebelumnya. Banyak rekan kerja senior yang kesulitan dan menolak menggunakannya. Sikap Anda adalah...",
+      "options": {
+        "A": "Membiarkan mereka karena itu bukan tanggung jawab saya.",
+        "B": "Melaporkan kepada atasan bahwa sistem baru menghambat kinerja rekan kerja.",
+        "C": "Mempelajari sistem tersebut dengan cepat, lalu menawarkan bantuan untuk mendampingi rekan kerja yang kesulitan.",
+        "D": "Mengikuti pelatihan secara mandiri agar pekerjaan saya tetap selesai tepat waktu.",
+        "E": "Menunggu instruksi resmi dari atasan untuk mengadakan pelatihan bagi seluruh staf."
+      },
+      "answer": "C",
+      "explanation": "Pilihan C menunjukkan sikap adaptif terhadap TIK sekaligus memiliki jejaring kerja dan kepedulian sosial yang tinggi, yang merupakan poin utama dalam kisi-kisi TKP 2026.",
+      "source_title": "Kisi-kisi SKD CPNS 2026 BERUBAH! Ini Contoh Soal &amp; Cara Jawabnya",
+      "source_url": "https://www.youtube.com/watch?v=kEk5e_vY3Uo",
+      "tkp_scores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 4,
+        "E": 3
+      }
+    },
+    {
+      "id": "tiu-20261209-255",
+      "category": "TIU",
+      "topic": "Berhitung",
+      "is_new_2026": false,
+      "added_at": "2026-12-09",
+      "question": "Hasil dari (12,5% x 0,64) + (0,25 x 1/8) adalah...",
+      "options": {
+        "A": "0,11125",
+        "B": "0,1225",
+        "C": "0,1325",
+        "D": "0,1425",
+        "E": "0,1525"
+      },
+      "answer": "A",
+      "explanation": "12,5% = 1/8. Maka (1/8 x 0,64) = 0,08. Lalu (0,25 x 1/8) = (1/4 x 1/8) = 1/32 = 0,03125. Hasil akhirnya adalah 0,08 + 0,03125 = 0,11125.",
+      "source_title": "Latihan Soal dan Pembahasan Soal Matematika TIU untuk Tes CPNS 2026",
+      "source_url": "https://www.youtube.com/watch?v=Dar3TMkVTxk"
+    },
+    {
+      "id": "tiu-20261209-256",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif 2-3 data",
+      "is_new_2026": true,
+      "added_at": "2026-12-09",
+      "question": "Diketahui x = 2a + 3b dan y = 3a + 2b. Jika a = 5 dan b = 2, manakah pernyataan yang benar?",
+      "options": {
+        "A": "x > y",
+        "B": "x < y",
+        "C": "x = y",
+        "D": "x = 2y",
+        "E": "x dan y tidak dapat ditentukan"
+      },
+      "answer": "B",
+      "explanation": "x = 2(5) + 3(2) = 10 + 6 = 16. y = 3(5) + 2(2) = 15 + 4 = 19. Karena 16 < 19, maka x < y.",
+      "source_title": "Latihan Soal dan Pembahasan Soal Matematika TIU untuk Tes CPNS 2026",
+      "source_url": "https://www.youtube.com/watch?v=Dar3TMkVTxk"
+    },
+    {
+      "id": "tiu-20261209-257",
+      "category": "TIU",
+      "topic": "Deret Angka",
+      "is_new_2026": false,
+      "added_at": "2026-12-09",
+      "question": "Tentukan angka selanjutnya dari deret berikut: 3, 7, 15, 31, 63, ...",
+      "options": {
+        "A": "125",
+        "B": "126",
+        "C": "127",
+        "D": "128",
+        "E": "129"
+      },
+      "answer": "C",
+      "explanation": "Pola deret adalah dikali 2 kemudian ditambah 1. (3x2)+1=7, (7x2)+1=15, (15x2)+1=31, (31x2)+1=63, (63x2)+1=127.",
+      "source_title": "Latihan Soal dan Pembahasan Soal Matematika TIU untuk Tes CPNS 2026",
+      "source_url": "https://www.youtube.com/watch?v=Dar3TMkVTxk"
+    },
+    {
+      "id": "twk-20261209-258",
+      "category": "TWK",
+      "topic": "Integritas",
+      "is_new_2026": false,
+      "added_at": "2026-12-09",
+      "question": "Sebagai seorang Pegawai Negeri Sipil yang ditempatkan di bagian pelayanan publik, Anda sering kali mendapatkan tawaran atau pemberian dalam bentuk barang maupun fasilitas dari masyarakat yang merasa terbantu atas pelayanan cepat yang Anda berikan. Sikap Anda yang mencerminkan nilai integritas adalah...",
+      "options": {
+        "A": "Menerima pemberian tersebut secara diam-diam karena tidak ada orang lain yang melihat.",
+        "B": "Menolak pemberian tersebut secara sopan dan menjelaskan bahwa hal tersebut merupakan bagian dari tugas serta kewajiban sebagai pelayan publik.",
+        "C": "Menerima pemberian tersebut dan kemudian menyerahkannya kepada rekan kerja di kantor.",
+        "D": "Menolak pemberian secara tegas dengan nada marah agar masyarakat tersebut merasa jera.",
+        "E": "Menerima pemberian tersebut hanya jika nilainya relatif kecil dan tidak memberatkan pemberi."
+      },
+      "answer": "B",
+      "explanation": "Integritas berkaitan dengan kejujuran dan konsistensi dalam bertindak sesuai dengan nilai moral dan aturan. Menolak gratifikasi/pemberian secara sopan dan menegaskan bahwa itu adalah kewajiban tugas merupakan wujud integritas tertinggi seorang ASN.",
+      "source_title": "TWK SKD CPNS 2026 🔥 Tulis Jawaban di Komentar! #CPNS2026 #INFOCPNS",
+      "source_url": "https://www.youtube.com/watch?v=IRwdeQ5wLNQ"
+    },
+    {
+      "id": "twk-20261209-259",
+      "category": "TWK",
+      "topic": "Bela Negara",
+      "is_new_2026": false,
+      "added_at": "2026-12-09",
+      "question": "Bela Negara bukan hanya kewajiban militer dalam menghadapi ancaman agresi militer dari negara lain, melainkan sebuah panggilan sejarah dan tanggung jawab moral bagi setiap warga negara. Di era modern ini, wujud nyata ikut serta dalam upaya pembelaan negara bagi seorang warga negara di bidang ekonomi dapat diwujudkan melalui...",
+      "options": {
+        "A": "Mengimpor produk-produk luar negeri yang memiliki kualitas jauh lebih tinggi.",
+        "B": "Mencintai, membeli, dan menggunakan produk-produk dalam negeri untuk menggerakkan perekonomian nasional.",
+        "C": "Menabung seluruh pendapatan di bank asing yang menawarkan suku bunga tinggi.",
+        "D": "Bekerja di luar negeri demi mendapatkan devisa yang besar bagi pribadi.",
+        "E": "Mengandalkan bantuan luar negeri untuk membiayai pembangunan infrastruktur dalam negeri."
+      },
+      "answer": "B",
+      "explanation": "Wujud nyata bela Negara di bidang ekonomi dewasa ini adalah dengan mencintai dan menggunakan produk dalam negeri (pemberdayaan ekonomi nasional), sehingga produk lokal dapat bersaing dan menguatkan perekonomian negara.",
+      "source_title": "TWK SKD CPNS 2026 🔥 Tulis Jawaban di Komentar! #CPNS2026 #INFOCPNS",
+      "source_url": "https://www.youtube.com/watch?v=IRwdeQ5wLNQ"
     }
   ]
 }
