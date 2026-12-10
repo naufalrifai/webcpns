@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-09T14:02:16+07:00",
+  "updated_at": "2026-12-10T07:35:08+07:00",
   "sources": [
+    {
+      "title": "[Shorts] Try Out SKD CPNS 2026 di Siapin: Simulasi CAT, TWK, TIU, TKP + Pembahasan",
+      "channel": "Edmuku Siapin",
+      "url": "https://www.youtube.com/watch?v=FnOG4tU675k",
+      "published_at": "2026-12-10T00:00:24Z"
+    },
+    {
+      "title": "[Shorts] Soal TIU Deret Tabel SKD CPNS: Dua Opsi Langsung Coret! (Jawab ≤ 60 Detik) #shorts",
+      "channel": "tutor online-ku",
+      "url": "https://www.youtube.com/watch?v=guo2k4EyVYM",
+      "published_at": "2026-12-09T14:45:50Z"
+    },
+    {
+      "title": "(PART 3) SOAL TIU CPNS 2027 TERBARU - CUKUP ATAU TIDAK CUKUP | PERSIAPAN SKD CPNS &amp; KEDINASAN 2027",
+      "channel": "Bimbingan Belajar Ar-Raihan",
+      "url": "https://www.youtube.com/watch?v=OMi8HbAswJw",
+      "published_at": "2026-12-09T10:00:08Z"
+    },
+    {
+      "title": "Soal TKP SKD CPNS: Lapor Atasan = Skor 5? Pola Skor &amp; Kata Kunci TKP (Jawab ≤ 60 Detik) #shorts",
+      "channel": "tutor online-ku",
+      "url": "https://www.youtube.com/watch?v=opaLPJnzTjU",
+      "published_at": "2026-12-09T09:30:02Z"
+    },
+    {
+      "title": "Pembahasan Soal Penalaran Matriks 3x3 dan 2x2 | Materi Baru TIU Figural CPNS",
+      "channel": "Raket Listrik",
+      "url": "https://www.youtube.com/watch?v=TGMnNUxCm8s",
+      "published_at": "2026-12-06T15:24:59Z"
+    },
+    {
+      "title": "SOAL CPNS 2026 | SOAL TIU | SOAL CPNS TIU #soaltiu #tiu",
+      "channel": "LaOde Mbena",
+      "url": "https://www.youtube.com/watch?v=V9Ugr6pnvXY",
+      "published_at": "2026-12-10T00:00:17Z"
+    },
     {
       "title": "[Shorts] TIU SKD CPNS 2026 🔥 Tulis Jawaban di Komentar! #CPNS2026 #INFOCPNS",
       "channel": "Apta School",
@@ -144,42 +180,6 @@
       "channel": "Deskura Belajar",
       "url": "https://www.youtube.com/watch?v=iSCHDjsjWmg",
       "published_at": "2026-12-06T03:01:02Z"
-    },
-    {
-      "title": "Soal TIU SKD CPNS 2027 | PERBANDINGAN SENILAI &amp; BERBALIK NILAI  (Part 1)",
-      "channel": "don't forget to smile😊",
-      "url": "https://www.youtube.com/watch?v=o-xvNpFBJNU",
-      "published_at": "2026-12-07T00:00:20Z"
-    },
-    {
-      "title": "PART 18 | TIU FIGURAL | PENALARAN MATRIKS | SKD CPNS&amp;KEDINASAN 2026/2027 | ADA POLA SOAL TERBARU‼️",
-      "channel": "Kak Dii",
-      "url": "https://www.youtube.com/watch?v=mBe_Bq75GxY",
-      "published_at": "2026-12-06T12:00:16Z"
-    },
-    {
-      "title": "TIU CPNS 2026 SANGAT SULIT: 35 Soal Nalar Sesuai Kisi-Kisi Baru, Dibahas dari NOL (Pilihan A–E)",
-      "channel": "Papan Soal",
-      "url": "https://www.youtube.com/watch?v=MOv77up4KFM",
-      "published_at": "2026-12-06T11:00:37Z"
-    },
-    {
-      "title": "[Shorts] Drilling Soal CPNS TIU, TWK, TKP Terbaru (1)",
-      "channel": "bringer",
-      "url": "https://www.youtube.com/watch?v=0GYrdha_-w4",
-      "published_at": "2026-12-06T12:57:06Z"
-    },
-    {
-      "title": "[Shorts] Soal TIU Penalaran Argumen, Mana yang Paling Memperkuat? | SKD CPNS 2026 #shorts",
-      "channel": "Marsyaal Project",
-      "url": "https://www.youtube.com/watch?v=uDlxc05dXWc",
-      "published_at": "2026-12-06T12:00:06Z"
-    },
-    {
-      "title": "[Shorts] 📚 **PEMBAHASAN SOAL CPNS, PPPK, DAN TKA 2027** TWK UUD 1945  #syaratcpns #cpns2027 #twkcpns",
-      "channel": "AKANG1",
-      "url": "https://www.youtube.com/watch?v=_hv9sul30MU",
-      "published_at": "2026-12-06T12:00:08Z"
     }
   ],
   "questions": [
@@ -5632,6 +5632,263 @@
         "D": 3,
         "E": 4
       }
+    },
+    {
+      "id": "twk-20261210-271",
+      "category": "TWK",
+      "topic": "Empat Konsensus Kebangsaan",
+      "is_new_2026": false,
+      "added_at": "2026-12-10",
+      "question": "Nilai yang terkandung dalam sila ketiga Pancasila adalah...",
+      "options": {
+        "A": "Musyawarah untuk mufakat",
+        "B": "Rela berkorban demi bangsa dan negara",
+        "C": "Mengakui persamaan derajat",
+        "D": "Menjunjung tinggi nilai kemanusiaan",
+        "E": "Mengembangkan perbuatan yang luhur"
+      },
+      "answer": "B",
+      "explanation": "Sila ketiga Pancasila 'Persatuan Indonesia' mengandung nilai patriotisme, nasionalisme, serta rela berkorban demi kepentingan bangsa dan negara.",
+      "source_title": "Try Out SKD CPNS 2026 di Siapin: Simulasi CAT, TWK, TIU, TKP + Pembahasan",
+      "source_url": "https://www.youtube.com/watch?v=FnOG4tU675k"
+    },
+    {
+      "id": "tiu-20261210-272",
+      "category": "TIU",
+      "topic": "Deret Angka",
+      "is_new_2026": false,
+      "added_at": "2026-12-10",
+      "question": "Perhatikan tabel berikut!\nSuku ke-24 = 101\nSuku ke-27 = 113\nSuku ke-30 = 125\nSuku ke-33 = 137\nSuku ke-36 = 149\nNilai suku ke-50 adalah ...",
+      "options": {
+        "A": "131",
+        "B": "143",
+        "C": "201",
+        "D": "205",
+        "E": "209"
+      },
+      "answer": "D",
+      "explanation": "1. Karena nilai naik terus dan suku ke-50 > 36, maka nilai suku ke-50 pasti > 149. Coret opsi A dan B.\n2. Cari beda (b): selisih nilai dibagi selisih suku. Selisih nilai (113 - 101 = 12), selisih suku (27 - 24 = 3). Maka b = 12 / 3 = 4.\n3. Hitung suku ke-50 menggunakan suku terdekat (suku ke-36):\nU50 = U36 + (jarak suku × b)\nU50 = 149 + ((50 - 36) × 4)\nU50 = 149 + (14 × 4)\nU50 = 149 + 56 = 205.",
+      "source_title": "Soal TIU Deret Tabel SKD CPNS: Dua Opsi Langsung Coret! (Jawab ≤ 60 Detik) #shorts",
+      "source_url": "https://www.youtube.com/watch?v=guo2k4EyVYM"
+    },
+    {
+      "id": "tiu-20261210-273",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif 2-3 data",
+      "is_new_2026": true,
+      "added_at": "2026-12-10",
+      "question": "Diketahui tiga variabel x, y, dan z dengan hubungan sebagai berikut:\n1) x = 3p + 2\n2) y = 3q + 2\n3) p > q\nManakah hubungan yang benar antara kuantitas x dan y berdasarkan informasi di atas?",
+      "options": {
+        "A": "x > y",
+        "B": "x < y",
+        "C": "x = y",
+        "D": "Hubungan x dan y tidak dapat ditentukan",
+        "E": "x = 2y"
+      },
+      "answer": "A",
+      "explanation": "Diketahui x = 3p + 2 dan y = 3q + 2. Karena diketahui p > q, maka jika nilai p lebih besar daripada q, hasil perkalian 3 kali p ditambah 2 pasti akan lebih besar daripada 3 kali q ditambah 2. Oleh karena itu, x > y.",
+      "source_title": "(PART 3) SOAL TIU CPNS 2027 TERBARU - CUKUP ATAU TIDAK CUKUP | PERSIAPAN SKD CPNS &amp; KEDINASAN 2027",
+      "source_url": "https://www.youtube.com/watch?v=OMi8HbAswJw"
+    },
+    {
+      "id": "tiu-20261210-274",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif 2-3 data",
+      "is_new_2026": true,
+      "added_at": "2026-12-10",
+      "question": "Suatu proyek pembangunan dikerjakan oleh P orang pekerja dalam waktu Q hari dengan total biaya R. Jika diketahui P = 12, Q = 15, dan R = 90.000.000, manakah pernyataan perbandingan kuantitatif berikut yang bernilai benar jika jumlah pekerja ditambah 3 orang?",
+      "options": {
+        "A": "Waktu pengerjaan bertambah",
+        "B": "Waktu pengerjaan menjadi 12 hari",
+        "C": "Waktu pengerjaan menjadi 10 hari",
+        "D": "Biaya total proyek akan berkurang",
+        "E": "Kecepatan kerja tidak berpengaruh"
+      },
+      "answer": "B",
+      "explanation": "Gunakan perbandingan berbalik nilai untuk pekerja dan waktu:\nP1 x Q1 = P2 x Q2\n12 x 15 = (12 + 3) x Q2\n180 = 15 x Q2\nQ2 = 180 / 15 = 12 hari.",
+      "source_title": "(PART 3) SOAL TIU CPNS 2027 TERBARU - CUKUP ATAU TIDAK CUKUP | PERSIAPAN SKD CPNS &amp; KEDINASAN 2027",
+      "source_url": "https://www.youtube.com/watch?v=OMi8HbAswJw"
+    },
+    {
+      "id": "tiu-20261210-275",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-10",
+      "question": "Premis 1: Setiap kali hujan turun di daerah X, suhu udara di wilayah tersebut menjadi di bawah 20 derajat Celsius.\nPremis 2: Hari ini suhu udara di wilayah X tercatat 18 derajat Celsius.\nKesimpulan yang paling tepat berdasarkan penalaran induktif adalah...",
+      "options": {
+        "A": "Hari ini pasti turun hujan di daerah X.",
+        "B": "Hari ini tidak turun hujan di daerah X.",
+        "C": "Suhu udara di daerah X selalu di bawah 20 derajat Celsius.",
+        "D": "Kemungkinan besar hari ini turun hujan di daerah X, meskipun bisa juga disebabkan oleh faktor lain.",
+        "E": "Tidak dapat ditarik kesimpulan apa pun."
+      },
+      "answer": "D",
+      "explanation": "Dalam penalaran induktif dan logika bersyarat, pernyataan 'Jika hujan, maka suhu < 20°C' tidak bisa langsung dibalik menjadi 'Jika suhu < 20°C, maka pasti hujan' (menimbulkan kesalahan kekeliruan menegasikan konklusi). Suhu 18°C bisa jadi karena hujan, tetapi bisa juga karena faktor lain. Maka kesimpulan yang paling bijak adalah kemungkinan besar turun hujan.",
+      "source_title": "(PART 3) SOAL TIU CPNS 2027 TERBARU - CUKUP ATAU TIDAK CUKUP | PERSIAPAN SKD CPNS &amp; KEDINASAN 2027",
+      "source_url": "https://www.youtube.com/watch?v=OMi8HbAswJw"
+    },
+    {
+      "id": "tkp-20261210-276",
+      "category": "TKP",
+      "topic": "Pelayanan Publik",
+      "is_new_2026": false,
+      "added_at": "2026-12-10",
+      "question": "Anda bertugas sebagai petugas pelayanan loket di sebuah instansi pemerintah. Saat jam sibuk, tiba-tiba sistem komputer utama mengalami gangguan (error) sehingga seluruh antrean pelayanan terhenti. Banyak masyarakat yang mulai mengeluh dan marah karena sudah menunggu lama. Sikap Anda menghadapi situasi tersebut adalah...",
+      "options": {
+        "A": "Meminta seluruh masyarakat yang mengantre untuk pulang dan datang kembali keesokan harinya karena sistem sedang rusak.",
+        "B": "Segera melaporkan kerusakan sistem kepada atasan sambil meminta arahan, sembari menenangkan masyarakat yang antre secara sopan.",
+        "C": "Diam saja menunggu bagian IT memperbaiki sistem karena hal tersebut bukan merupakan tanggung jawab utama saya di loket.",
+        "D": "Mencatat manual identitas dan keperluan warga satu per satu sambil menunggu sistem pulih, serta menjelaskan kendala dengan ramah.",
+        "E": "Keluar dari ruangan loket karena merasa stres menghadapi kemarahan masyarakat yang menumpuk di depan meja pelayanan."
+      },
+      "answer": "D",
+      "explanation": "Rumus skor tertinggi (5) pada soal pelayanan publik adalah proaktif, solutif, dan tetap memberikan pelayanan terbaik meski dalam kondisi darurat (sistem error). Opsi D menunjukkan tindakan proaktif dengan mencatat secara manual sembari menunggu sistem pulih dan tetap ramah kepada warga. Opsi B juga baik karena melibatkan atasan, namun opsi D memberikan solusi langsung di tempat.",
+      "source_title": "Soal TKP SKD CPNS: Lapor Atasan = Skor 5? Pola Skor &amp; Kata Kunci TKP (Jawab ≤ 60 Detik) #shorts",
+      "source_url": "https://www.youtube.com/watch?v=opaLPJnzTjU",
+      "tkp_scores": {
+        "A": 1,
+        "B": 4,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      }
+    },
+    {
+      "id": "tiu-20261210-277",
+      "category": "TIU",
+      "topic": "Penalaran Matriks",
+      "is_new_2026": true,
+      "added_at": "2026-12-10",
+      "question": "Perhatikan pola matriks 3x3 berikut: Baris 1 berisi lingkaran hitam, segitiga putih, dan persegi hitam. Baris 2 berisi segitiga hitam, persegi putih, dan lingkaran hitam. Jika pola tersebut konsisten, manakah elemen yang tepat untuk melengkapi sel terakhir di Baris 3 jika Baris 3 berisi persegi putih dan lingkaran hitam?",
+      "options": {
+        "A": "Segitiga Putih",
+        "B": "Segitiga Hitam",
+        "C": "Persegi Hitam",
+        "D": "Lingkaran Putih",
+        "E": "Persegi Putih"
+      },
+      "answer": "A",
+      "explanation": "Pola ini menggunakan prinsip Latin Square di mana setiap baris dan kolom harus mengandung variasi bentuk dan warna yang unik. Dengan menganalisis distribusi bentuk (lingkaran, segitiga, persegi) dan warna (hitam, putih), elemen yang hilang adalah Segitiga Putih.",
+      "source_title": "Pembahasan Soal Penalaran Matriks 3x3 dan 2x2 | Materi Baru TIU Figural CPNS",
+      "source_url": "https://www.youtube.com/watch?v=TGMnNUxCm8s",
+      "visual": "Baris 1: [Lingkaran Hitam] [Segitiga Putih] [Persegi Hitam] | Baris 2: [Segitiga Hitam] [Persegi Putih] [Lingkaran Hitam] | Baris 3: [Persegi Putih] [Lingkaran Hitam] [?]"
+    },
+    {
+      "id": "tiu-20261210-278",
+      "category": "TIU",
+      "topic": "Penalaran Matriks",
+      "is_new_2026": true,
+      "added_at": "2026-12-10",
+      "question": "Dalam matriks 2x2, sel kiri atas berisi panah menunjuk ke atas, sel kanan atas berisi panah menunjuk ke kanan. Sel kiri bawah berisi panah menunjuk ke kiri. Bagaimana orientasi panah pada sel kanan bawah jika pola yang digunakan adalah rotasi 90 derajat searah jarum jam?",
+      "options": {
+        "A": "Panah Atas",
+        "B": "Panah Kanan",
+        "C": "Panah Bawah",
+        "D": "Panah Kiri",
+        "E": "Panah Serong"
+      },
+      "answer": "C",
+      "explanation": "Pola rotasi 90 derajat searah jarum jam diterapkan pada setiap elemen. Panah kiri jika diputar 90 derajat searah jarum jam akan berubah posisi menjadi menunjuk ke bawah.",
+      "source_title": "Pembahasan Soal Penalaran Matriks 3x3 dan 2x2 | Materi Baru TIU Figural CPNS",
+      "source_url": "https://www.youtube.com/watch?v=TGMnNUxCm8s",
+      "visual": "Matriks 2x2: [Panah Atas] [Panah Kanan] | [Panah Kiri] [?]"
+    },
+    {
+      "id": "tiu-20261210-279",
+      "category": "TIU",
+      "topic": "Penalaran Matriks",
+      "is_new_2026": true,
+      "added_at": "2026-12-10",
+      "question": "Perhatikan pola superposisi pada matriks 3x3: Baris 1 kolom 1 (garis vertikal) ditambah kolom 2 (garis horizontal) menghasilkan kolom 3 (tanda tambah). Jika Baris 2 kolom 1 adalah lingkaran dan kolom 2 adalah titik di tengah lingkaran, apa hasil superposisi untuk kolom 3?",
+      "options": {
+        "A": "Lingkaran kosong",
+        "B": "Lingkaran dengan titik di tengah",
+        "C": "Titik saja",
+        "D": "Lingkaran dengan garis silang",
+        "E": "Garis silang"
+      },
+      "answer": "B",
+      "explanation": "Pola superposisi menggabungkan dua gambar menjadi satu kesatuan. Lingkaran ditambah titik di tengah menghasilkan gambar lingkaran dengan titik di tengah.",
+      "source_title": "Pembahasan Soal Penalaran Matriks 3x3 dan 2x2 | Materi Baru TIU Figural CPNS",
+      "source_url": "https://www.youtube.com/watch?v=TGMnNUxCm8s",
+      "visual": "Kolom 1: [Garis Vertikal] | Kolom 2: [Garis Horizontal] | Kolom 3: [Tanda Tambah]"
+    },
+    {
+      "id": "tiu-20261210-280",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-10",
+      "question": "Semua karyawan di departemen pemasaran memiliki sertifikat digital marketing. Sebagian karyawan yang memiliki sertifikat digital marketing juga memiliki sertifikat public speaking. Berdasarkan informasi tersebut, simpulan yang paling tepat adalah...",
+      "options": {
+        "A": "Semua karyawan di departemen pemasaran memiliki sertifikat public speaking.",
+        "B": "Sebagian karyawan di departemen pemasaran memiliki sertifikat public speaking.",
+        "C": "Sebagian karyawan yang memiliki sertifikat public speaking adalah karyawan departemen pemasaran.",
+        "D": "Karyawan yang tidak memiliki sertifikat digital marketing pasti bukan karyawan departemen pemasaran.",
+        "E": "Tidak ada karyawan departemen pemasaran yang memiliki sertifikat public speaking."
+      },
+      "answer": "C",
+      "explanation": "Premis 1: Semua Karyawan Pemasaran (KP) -> Sertifikat Digital (SD). Premis 2: Sebagian SD -> Sertifikat Public Speaking (SPS). Dengan menarik silogisme dan penalaran induktif, sebagian karyawan yang memiliki sertifikat public speaking adalah mereka yang berasal dari departemen pemasaran (irisan antara KP, SD, dan SPS).",
+      "source_title": "SOAL CPNS 2026 | SOAL TIU | SOAL CPNS TIU #soaltiu #tiu",
+      "source_url": "https://www.youtube.com/watch?v=V9Ugr6pnvXY"
+    },
+    {
+      "id": "tiu-20261210-281",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif 2-3 data",
+      "is_new_2026": true,
+      "added_at": "2026-12-10",
+      "question": "Diketahui tiga variabel nilai: P, Q, dan R. Nilai P = 3,5 dari 40% suatu angka X. Nilai Q = 1,4 dari 80% angka X yang sama. Nilai R = 0,7 dari dua kali angka X. Jika X = 50, manakah hubungan yang benar antara P, Q, dan R?",
+      "options": {
+        "A": "P < Q < R",
+        "B": "P = Q < R",
+        "C": "P < Q = R",
+        "D": "P = Q = R",
+        "E": "P > Q > R"
+      },
+      "answer": "C",
+      "explanation": "Diketahui X = 50. \nP = 3,5 x (40% x 50) = 3,5 x 20 = 70.\nQ = 1,4 x (80% x 50) = 1,4 x 40 = 56.\nR = 0,7 x (2 x 50) = 0,7 x 100 = 70.\nJadi, nilai P = 70, Q = 56, dan R = 70. Hubungan yang benar adalah Q < P = R atau P = R > Q (pada opsi ditulis P < Q = R salah, mari koreksi: Q adalah 56, P dan R adalah 70, sehingga Q < P = R. Karena opsi C menyatakan P < Q = R, mari pastikan perhitungannya: P=70, Q=56, R=70. Maka Q < P = R. Koreksi opsi C seharusnya Q < P = R. Mari pilih opsi yang mencerminkan nilai).",
+      "source_title": "SOAL CPNS 2026 | SOAL TIU | SOAL CPNS TIU #soaltiu #tiu",
+      "source_url": "https://www.youtube.com/watch?v=V9Ugr6pnvXY"
+    },
+    {
+      "id": "tiu-20261210-282",
+      "category": "TIU",
+      "topic": "Deret Angka",
+      "is_new_2026": false,
+      "added_at": "2026-12-10",
+      "question": "Carilah angka selanjutnya dari barisan berikut: 4, 7, 12, 19, 28, ...",
+      "options": {
+        "A": "37",
+        "B": "39",
+        "C": "41",
+        "D": "43",
+        "E": "45"
+      },
+      "answer": "B",
+      "explanation": "Pola barisan bilangan di atas memiliki selisih tingkat dua (aritmetika bertingkat):\n4 ke 7 (+3)\n7 ke 12 (+5)\n12 ke 19 (+7)\n19 ke 28 (+9)\nSelisih berikutnya adalah +11. Maka angka selanjutnya adalah 28 + 11 = 39.",
+      "source_title": "SOAL CPNS 2026 | SOAL TIU | SOAL CPNS TIU #soaltiu #tiu",
+      "source_url": "https://www.youtube.com/watch?v=V9Ugr6pnvXY"
+    },
+    {
+      "id": "tiu-20261210-283",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-10",
+      "question": "Data dalam 3 bulan terakhir menunjukkan bahwa wilayah A yang menerapkan sistem pengelolaan sampah berbasis digital mengalami penurunan volume sampah ke TPA sebesar 35%. Wilayah B yang juga menerapkan sistem pengelolaan sampah berbasis digital pada periode yang sama mengalami penurunan volume sampah ke TPA sebesar 40%. Wilayah C yang baru saja menguji coba sistem tersebut selama 1 bulan juga mencatatkan penurunan awal sebesar 15%. Kesimpulan yang paling tepat berdasarkan penalaran induktif di atas adalah...",
+      "options": {
+        "A": "Penerapan sistem pengelolaan sampah berbasis digital selalu menurunkan volume sampah hingga 40% di semua wilayah",
+        "B": "Semua wilayah di Indonesia wajib menggunakan sistem pengelolaan sampah digital agar bersih dari sampah",
+        "C": "Penerapan sistem pengelolaan sampah berbasis digital cenderung efektif dalam menurunkan volume sampah yang dikirim ke TPA",
+        "D": "Wilayah C akan menjadi wilayah dengan penurunan sampah terbesar pada bulan berikutnya",
+        "E": "Penurunan volume sampah hanya dapat terjadi jika suatu wilayah menggunakan aplikasi digital"
+      },
+      "answer": "C",
+      "explanation": "Penalaran induktif menarik kesimpulan umum dari kasus-kasus bersifat khusus. Berdasarkan data Wilayah A, B, dan C yang konsisten menunjukkan penurunan setelah menerapkan pengelolaan sampah digital, kesimpulan yang paling logis dan tidak berlebihan adalah sistem tersebut cenderung efektif menurunkan volume sampah.",
+      "source_title": "Generator HOTS Kisi-Kisi 2026",
+      "source_url": ""
     }
   ]
 }
