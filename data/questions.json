@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-10T07:35:08+07:00",
+  "updated_at": "2026-12-11T10:02:10+07:00",
   "sources": [
+    {
+      "title": "[Shorts] KISI-KISI TWK CPNS 2026 + CONTOH SOAL DAN KUNCI JAWABAN! #cpns #cpns2026",
+      "channel": "Dunia Komputer",
+      "url": "https://www.youtube.com/watch?v=UcbmVzJJwEU",
+      "published_at": "2026-12-11T00:32:02Z"
+    },
+    {
+      "title": "(PART 4) SOAL TIU CPNS 2027 TERBARU - CUKUP ATAU TIDAK CUKUP | PERSIAPAN SKD CPNS &amp; KEDINASAN 2027",
+      "channel": "Bimbingan Belajar Ar-Raihan",
+      "url": "https://www.youtube.com/watch?v=oe7_TD9j9OI",
+      "published_at": "2026-12-10T10:00:16Z"
+    },
+    {
+      "title": "Soal TIU Ini JANGAN Dihitung! Trik Cepat Hitungan SKD CPNS 2026",
+      "channel": "CITRA EDUKASI",
+      "url": "https://www.youtube.com/watch?v=xu7i1zAstow",
+      "published_at": "2026-12-10T14:42:51Z"
+    },
     {
       "title": "[Shorts] Try Out SKD CPNS 2026 di Siapin: Simulasi CAT, TWK, TIU, TKP + Pembahasan",
       "channel": "Edmuku Siapin",
@@ -162,24 +180,6 @@
       "channel": "Velpoise",
       "url": "https://www.youtube.com/watch?v=iB5hsbiYfJQ",
       "published_at": "2026-12-07T03:45:00Z"
-    },
-    {
-      "title": "Skor SKD CPNS 350 tapi GUGUR? Cari Biangnya: TWK, TIU, atau TKP? Latihan Soal CPNS 2026 #shorts",
-      "channel": "Unik Projects · Belajar Seru & Apps Anak Bangsa",
-      "url": "https://www.youtube.com/watch?v=3O17j7bJeTk",
-      "published_at": "2026-12-07T03:29:51Z"
-    },
-    {
-      "title": "[Shorts] TES TKP CPNS: SITUASI PELAYANAN PUBLIK!",
-      "channel": "Pejuang Asn",
-      "url": "https://www.youtube.com/watch?v=URiQtO1-tho",
-      "published_at": "2026-12-06T21:59:16Z"
-    },
-    {
-      "title": "Soal TWK SKD CPNS 2026: &quot;antrian&quot; atau &quot;antrean&quot;? #Shorts",
-      "channel": "Deskura Belajar",
-      "url": "https://www.youtube.com/watch?v=iSCHDjsjWmg",
-      "published_at": "2026-12-06T03:01:02Z"
     }
   ],
   "questions": [
@@ -5889,6 +5889,222 @@
       "explanation": "Penalaran induktif menarik kesimpulan umum dari kasus-kasus bersifat khusus. Berdasarkan data Wilayah A, B, dan C yang konsisten menunjukkan penurunan setelah menerapkan pengelolaan sampah digital, kesimpulan yang paling logis dan tidak berlebihan adalah sistem tersebut cenderung efektif menurunkan volume sampah.",
       "source_title": "Generator HOTS Kisi-Kisi 2026",
       "source_url": ""
+    },
+    {
+      "id": "twk-20261211-284",
+      "category": "TWK",
+      "topic": "Nasionalisme",
+      "is_new_2026": false,
+      "added_at": "2026-12-11",
+      "question": "Menurut teks Sumpah Pemuda 1928, kedudukan bahasa Indonesia adalah ...",
+      "options": {
+        "A": "bahasa pengantar",
+        "B": "bahasa persatuan",
+        "C": "bahasa kedua",
+        "D": "bahasa asing",
+        "E": "bahasa dagang"
+      },
+      "answer": "B",
+      "explanation": "Jawaban B, bahasa persatuan. Ikrar ketiga 1928.",
+      "source_title": "KISI-KISI TWK CPNS 2026 + CONTOH SOAL DAN KUNCI JAWABAN! #cpns #cpns2026",
+      "source_url": "https://www.youtube.com/watch?v=UcbmVzJJwEU"
+    },
+    {
+      "id": "twk-20261211-285",
+      "category": "TWK",
+      "topic": "Integritas",
+      "is_new_2026": false,
+      "added_at": "2026-12-11",
+      "question": "Nilai dasar BerAKHLAK berikut ini, kecuali ...",
+      "options": {
+        "A": "Kompeten",
+        "B": "Harmonis",
+        "C": "Loyal",
+        "D": "Adaptif",
+        "E": "Inovatif"
+      },
+      "answer": "E",
+      "explanation": "Jawaban E, Inovatif. Yang ada: Kolaboratif.",
+      "source_title": "KISI-KISI TWK CPNS 2026 + CONTOH SOAL DAN KUNCI JAWABAN! #cpns #cpns2026",
+      "source_url": "https://www.youtube.com/watch?v=UcbmVzJJwEU"
+    },
+    {
+      "id": "twk-20261211-286",
+      "category": "TWK",
+      "topic": "Bela negara",
+      "is_new_2026": false,
+      "added_at": "2026-12-11",
+      "question": "Hak dan kewajiban warga negara dalam pembelaan negara diatur dalam ...",
+      "options": {
+        "A": "Pasal 27 ayat (3)",
+        "B": "Pasal 28 ayat (1)",
+        "C": "Pasal 29 ayat (2)",
+        "D": "Pasal 31 ayat (1)",
+        "E": "Pasal 33 ayat (1)"
+      },
+      "answer": "A",
+      "explanation": "Jawaban A, Pasal 27 ayat 3 UUD 1945.",
+      "source_title": "KISI-KISI TWK CPNS 2026 + CONTOH SOAL DAN KUNCI JAWABAN! #cpns #cpns2026",
+      "source_url": "https://www.youtube.com/watch?v=UcbmVzJJwEU"
+    },
+    {
+      "id": "tiu-20261211-287",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif 2-3 data",
+      "is_new_2026": true,
+      "added_at": "2026-12-11",
+      "question": "Apakah umur Andi saat ini lebih tua daripada umur Budi? Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n(1) Lima tahun yang lalu, perbandingan umur Andi dan Budi adalah 4 : 3.\n(2) Jumlah umur Andi dan Budi saat ini adalah 35 tahun.",
+      "options": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Baik pernyataan (1) saja maupun pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "answer": "C",
+      "explanation": "Dari pernyataan (1), didapat persamaan (A-5)/(B-5) = 4/3 yang menghasilkan hubungan nilai A dan B. Dari pernyataan (2), didapat A + B = 35. Masing-masing pernyataan berdiri sendiri tidak dapat menentukan kepastian umur Andi lebih tua atau tidak, namun jika kedua pernyataan digabungkan, sistem persamaan linear dua variabel tersebut dapat diselesaikan secara unik untuk mengetahui umur Andi dan Budi saat ini.",
+      "source_title": "(PART 4) SOAL TIU CPNS 2027 TERBARU - CUKUP ATAU TIDAK CUKUP | PERSIAPAN SKD CPNS &amp; KEDINASAN 2027",
+      "source_url": "https://www.youtube.com/watch?v=oe7_TD9j9OI"
+    },
+    {
+      "id": "tiu-20261211-288",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif 2-3 data",
+      "is_new_2026": true,
+      "added_at": "2026-12-11",
+      "question": "Manakah hubungan yang benar antara kuantitas P dan Q berikut berdasarkan informasi yang diberikan?\nP: Nilai dari 37% dari 225\nQ: Nilai dari 25% dari 333",
+      "options": {
+        "A": "P > Q",
+        "B": "P < Q",
+        "C": "P = Q",
+        "D": "Informasi yang diberikan tidak cukup untuk memutuskan hubungan P dan Q",
+        "E": "P dan Q memiliki nilai yang saling bertolak belakang"
+      },
+      "answer": "C",
+      "explanation": "Hitung nilai P: 37/100 * 225 = (37 * 9)/4 = 333/4 = 83,25. Hitung nilai Q: 25/100 * 333 = 1/4 * 333 = 333/4 = 83,25. Maka P = Q.",
+      "source_title": "(PART 4) SOAL TIU CPNS 2027 TERBARU - CUKUP ATAU TIDAK CUKUP | PERSIAPAN SKD CPNS &amp; KEDINASAN 2027",
+      "source_url": "https://www.youtube.com/watch?v=oe7_TD9j9OI"
+    },
+    {
+      "id": "tiu-20261211-289",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif 2-3 data",
+      "is_new_2026": true,
+      "added_at": "2026-12-11",
+      "question": "Diketahui x dan y adalah bilangan bulat positif yang memenuhi x + 2y = 15. Apakah x merupakan bilangan ganjil? Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n(1) y adalah bilangan ganjil.\n(2) x > y.",
+      "options": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Baik pernyataan (1) saja maupun pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "answer": "A",
+      "explanation": "Dari persamaan x + 2y = 15, maka x = 15 - 2y. Karena 2y selalu genap, maka x akan selalu ganjil berapapun nilai y asalkan y adalah bilangan bulat. Pernyataan (1) menyatakan y adalah bilangan bulat ganjil, sehingga sudah pasti cukup untuk memastikan x adalah bilangan ganjil. Pernyataan (2) saja tidak cukup tanpa tahu nilai y.",
+      "source_title": "(PART 4) SOAL TIU CPNS 2027 TERBARU - CUKUP ATAU TIDAK CUKUP | PERSIAPAN SKD CPNS &amp; KEDINASAN 2027",
+      "source_url": "https://www.youtube.com/watch?v=oe7_TD9j9OI"
+    },
+    {
+      "id": "tiu-20261211-290",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif 2-3 data",
+      "is_new_2026": true,
+      "added_at": "2026-12-11",
+      "question": "Manakah nilai berikut yang setara dengan hasil operasi hitung 32 x 400?",
+      "options": {
+        "A": "16 x 600",
+        "B": "16 x 800",
+        "C": "64 x 200",
+        "D": "8 x 1600",
+        "E": "32 x 800"
+      },
+      "answer": "B",
+      "explanation": "Gunakan konsep perubahan angka dengan prinsip kesetimbangan (faktor pengali dan pembagi). Angka 32 dibagi 2 menjadi 16, maka pasangannya yaitu 400 harus dikali 2 menjadi 800. Sehingga 32 x 400 setara dengan 16 x 800.",
+      "source_title": "Soal TIU Ini JANGAN Dihitung! Trik Cepat Hitungan SKD CPNS 2026",
+      "source_url": "https://www.youtube.com/watch?v=xu7i1zAstow"
+    },
+    {
+      "id": "tiu-20261211-291",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif 2-3 data",
+      "is_new_2026": true,
+      "added_at": "2026-12-11",
+      "question": "Jika diketahui nilai A = 45 x 120 dan B = 15 x 360, maka hubungan yang tepat antara A dan B adalah...",
+      "options": {
+        "A": "A > B",
+        "B": "A < B",
+        "C": "A = B",
+        "D": "A = 2B",
+        "E": "Tidak dapat ditentukan"
+      },
+      "answer": "C",
+      "explanation": "Analisis dengan melacak perubahan angka: A = 45 x 120. Ubah bentuk B agar basisnya mirip, B = 15 x 360. Perhatikan bahwa 15 adalah sepertiga dari 45 (45/3 = 15), sedangkan 360 adalah tiga kali lipat dari 120 (120 x 3 = 360). Sesuai sifat asosiatif perkalian, (45/3) x (120 x 3) nilainya tetap sama. Maka A = B.",
+      "source_title": "Soal TIU Ini JANGAN Dihitung! Trik Cepat Hitungan SKD CPNS 2026",
+      "source_url": "https://www.youtube.com/watch?v=xu7i1zAstow"
+    },
+    {
+      "id": "tiu-20261211-292",
+      "category": "TIU",
+      "topic": "Berhitung",
+      "is_new_2026": false,
+      "added_at": "2026-12-11",
+      "question": "Berapakah nilai dari 64% dari 0,25 ditambah dengan 3/4 dibagi 1,5?",
+      "options": {
+        "A": "0,5",
+        "B": "0,66",
+        "C": "0,75",
+        "D": "1,0",
+        "E": "1,25"
+      },
+      "answer": "C",
+      "explanation": "Pecah soal menjadi dua bagian: (1) 64% dari 0,25 = 0,64 x (1/4) = 0,16. (2) 3/4 dibagi 1,5 = 0,75 / 1,5 = 0,5. Jumlahkan keduanya: 0,16 + 0,5 = 0,66 (atau jika dalam bentuk pecahan: 16/100 + 1/2 = 16/100 + 50/100 = 66/100 = 0,66). Koreksi opsi terdekat: Mari hitung ulang 3/4 / (3/2) = 3/4 x 2/3 = 2/4 = 0,5. 64/100 x 1/4 = 16/100 = 0,16. 0,16 + 0,5 = 0,66.",
+      "source_title": "Soal TIU Ini JANGAN Dihitung! Trik Cepat Hitungan SKD CPNS 2026",
+      "source_url": "https://www.youtube.com/watch?v=xu7i1zAstow"
+    },
+    {
+      "id": "tiu-20261211-293",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-11",
+      "question": "Premis 1: Setiap pegawai di instansi X yang menggunakan aplikasi arsip digital terbaru dapat menyelesaikan pekerjaan lebih cepat.\nPremis 2: Rian adalah pegawai di instansi X yang mampu menyelesaikan pekerjaannya lebih cepat.\nKesimpulan yang paling tepat berdasarkan penalaran induktif/logika adalah...",
+      "options": {
+        "A": "Rian pasti menggunakan aplikasi arsip digital terbaru.",
+        "B": "Rian mungkin menggunakan aplikasi arsip digital terbaru atau metode lain yang efektif.",
+        "C": "Pegawai yang tidak menggunakan aplikasi arsip digital tidak dapat menyelesaikan pekerjaan.",
+        "D": "Rian adalah pegawai teladan di instansi X.",
+        "E": "Aplikasi arsip digital hanya dapat digunakan oleh Rian."
+      },
+      "answer": "B",
+      "explanation": "Dalam penalaran terkait implikasi, jika P maka Q (Menyelesaikan lebih cepat). Q terjadi (Rian menyelesaikan lebih cepat), maka hal tersebut belum tentu eksklusif hanya karena P (bisa jadi ada faktor lain yang menyebabkan ia cepat), sehingga kesimpulan yang paling logis secara induktif/probabilistik adalah Rian mungkin menggunakan aplikasi tersebut atau metode lain.",
+      "source_title": "Generator HOTS Kisi-Kisi 2026",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-20261211-294",
+      "category": "TKP",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "is_new_2026": true,
+      "added_at": "2026-12-11",
+      "question": "Instansi tempat Anda bekerja baru saja meluncurkan sistem pelayanan berbasis kecerdasan buatan (AI) terintegrasi yang mengharuskan seluruh pegawai mempelajari alur kerja digital yang cukup rumit dalam waktu singkat. Sikap Anda menghadapi situasi ini adalah...",
+      "options": {
+        "A": "Mempelajari sistem tersebut secara mandiri di luar jam kerja dan aktif mengikuti pelatihan yang disediakan untuk menguasainya secepat mungkin.",
+        "B": "Menunggu rekan kerja lain mahir terlebih dahulu, baru kemudian meminta mereka untuk mengajarkan kepada saya.",
+        "C": "Meminta bagian IT untuk tetap menyediakan layanan manual karena sistem digital baru terlalu membingungkan.",
+        "D": "Mempelajari sistem tersebut sekadarnya saja yang penting tugas harian saya selesai tanpa harus mendalaminya.",
+        "E": "Menggunakan sistem baru hanya ketika diawasi oleh atasan, sedangkan dalam keseharian tetap menggunakan cara lama."
+      },
+      "answer": "A",
+      "explanation": "Poin tertinggi (5) diberikan pada opsi A karena menunjukkan proaktif, semangat belajar tinggi, dan kemampuan adaptasi yang cepat terhadap perkembangan Teknologi Informasi dan Komunikasi (TIK) tanpa mengeluh.",
+      "source_title": "Generator HOTS Kisi-Kisi 2026",
+      "source_url": "",
+      "tkp_scores": {
+        "A": 5,
+        "B": 3,
+        "C": 1,
+        "D": 2,
+        "E": 1
+      }
     }
   ]
 }
