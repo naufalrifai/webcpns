@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-11T10:02:10+07:00",
+  "updated_at": "2026-12-12T10:02:09+07:00",
   "sources": [
+    {
+      "title": "[Shorts] TIU - Numerik Berhitung &amp; Verbal Silogisme",
+      "channel": "KLIK SOAL",
+      "url": "https://www.youtube.com/watch?v=_GmVRl0lDlw",
+      "published_at": "2026-12-12T00:08:05Z"
+    },
+    {
+      "title": "Bank Soal SKD Paket 20 | TWK TIU TKP + Pembahasan | CPNS CASN Kedinasan",
+      "channel": "NAMSA Class",
+      "url": "https://www.youtube.com/watch?v=Bf6jtN7Pu48",
+      "published_at": "2026-12-11T09:30:26Z"
+    },
+    {
+      "title": "110 Soal SKD CPNS 2026 — Ini Materi TWK, TIU, TKP yang Diujikan!",
+      "channel": "Deko Tech",
+      "url": "https://www.youtube.com/watch?v=sjIFHn8iV2c",
+      "published_at": "2026-12-11T08:00:00Z"
+    },
+    {
+      "title": "Soal TIU Posisi Duduk SKD CPNS: Mulai dari yang Paling Jelas! (Jawab ≤ 10 Detik) #shorts",
+      "channel": "tutor online-ku",
+      "url": "https://www.youtube.com/watch?v=Qi7kx3PQwWQ",
+      "published_at": "2026-12-10T09:30:01Z"
+    },
+    {
+      "title": "H-1 Tryout GRATIS SKD CPNS 2026 akan ditutup #cpns #cpns2026",
+      "channel": "Edu-Vid",
+      "url": "https://www.youtube.com/watch?v=VJJeIn8k6s4",
+      "published_at": "2026-12-10T13:38:23Z"
+    },
     {
       "title": "[Shorts] KISI-KISI TWK CPNS 2026 + CONTOH SOAL DAN KUNCI JAWABAN! #cpns #cpns2026",
       "channel": "Dunia Komputer",
@@ -150,36 +180,6 @@
       "channel": "PPL TIMUR UJIKOM",
       "url": "https://www.youtube.com/watch?v=cklZhScuZsI",
       "published_at": "2026-12-07T22:41:43Z"
-    },
-    {
-      "title": "[Shorts] Soal TIU CPNS Kelihatan Mustahil? Ternyata 10 Detik Kelar! 🤯 #Shorts",
-      "channel": "Belajar Scrolling",
-      "url": "https://www.youtube.com/watch?v=XFsklT5jRIc",
-      "published_at": "2026-12-07T16:27:51Z"
-    },
-    {
-      "title": "Latihan Soal SKD CPNS Paket 17: TWK TIU TKP untuk CASN dan Kedinasan",
-      "channel": "NAMSA Class",
-      "url": "https://www.youtube.com/watch?v=SOg5SahN454",
-      "published_at": "2026-12-07T17:00:04Z"
-    },
-    {
-      "title": "SOAL TIU CPNS 2027 TERBARU - PERKALIAN PEMBAGIAN (PART 1) | PERSIAPAN SKD CPNS &amp; KEDINASAN 2027",
-      "channel": "Bimbingan Belajar Ar-Raihan",
-      "url": "https://www.youtube.com/watch?v=XSw9YOrl7lQ",
-      "published_at": "2026-12-07T12:07:04Z"
-    },
-    {
-      "title": "Kisi-Kisi SKD CPNS 2026 Resmi Keluar! Materi TWK TIU TKP + Passing Grade-nya",
-      "channel": "DCPNS Official",
-      "url": "https://www.youtube.com/watch?v=lj9BPmAQwcA",
-      "published_at": "2026-12-07T09:40:01Z"
-    },
-    {
-      "title": "25 Soal CPNS 2026 + Pembahasan | Latihan SKD TWK, TIU, TKP",
-      "channel": "Velpoise",
-      "url": "https://www.youtube.com/watch?v=iB5hsbiYfJQ",
-      "published_at": "2026-12-07T03:45:00Z"
     }
   ],
   "questions": [
@@ -6104,6 +6104,274 @@
         "C": 1,
         "D": 2,
         "E": 1
+      }
+    },
+    {
+      "id": "tiu-20261212-295",
+      "category": "TIU",
+      "topic": "Silogisme",
+      "is_new_2026": false,
+      "added_at": "2026-12-12",
+      "question": "Semua hewan adalah makhluk hidup. Sebagian makhluk hidup memerlukan air untuk bertahan hidup. Kesimpulan yang tepat adalah...",
+      "options": {
+        "A": "Semua hewan memerlukan air untuk bertahan hidup.",
+        "B": "Sebagian hewan memerlukan air untuk bertahan hidup.",
+        "C": "Semua makhluk hidup yang memerlukan air adalah hewan.",
+        "D": "Hewan tidak memerlukan air untuk bertahan hidup.",
+        "E": "Tidak dapat ditarik kesimpulan."
+      },
+      "answer": "B",
+      "explanation": "Premis 1: Semua hewan adalah makhluk hidup (H -> M). Premis 2: Sebagian makhluk hidup memerlukan air (sebagian M -> A). Karena subjek 'hewan' merupakan bagian dari makhluk hidup, maka sebagian hewan juga memerlukan air.",
+      "source_title": "TIU - Numerik Berhitung &amp; Verbal Silogisme",
+      "source_url": "https://www.youtube.com/watch?v=_GmVRl0lDlw"
+    },
+    {
+      "id": "tiu-20261212-296",
+      "category": "TIU",
+      "topic": "Berhitung",
+      "is_new_2026": false,
+      "added_at": "2026-12-12",
+      "question": "Jika x = 1/16 dan y = 16%, maka hubungan yang tepat antara x dan y adalah...",
+      "options": {
+        "A": "x > y",
+        "B": "x < y",
+        "C": "x = y",
+        "D": "x dan y tidak dapat ditentukan",
+        "E": "x = 2y"
+      },
+      "answer": "B",
+      "explanation": "Nilai x = 1/16 = 0,0625 (atau 6,25%). Nilai y = 16% = 0,16. Maka jelas bahwa x < y.",
+      "source_title": "TIU - Numerik Berhitung &amp; Verbal Silogisme",
+      "source_url": "https://www.youtube.com/watch?v=_GmVRl0lDlw"
+    },
+    {
+      "id": "tiu-20261212-297",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif 2-3 data",
+      "is_new_2026": true,
+      "added_at": "2026-12-12",
+      "question": "Diketahui nilai P adalah 37,5% dari 400 dan nilai Q adalah 3/8 dari 416. Manakah hubungan yang benar antara kuantitas P dan Q?",
+      "options": {
+        "A": "P > Q",
+        "B": "P < Q",
+        "C": "P = Q",
+        "D": "P dan Q tidak dapat ditentukan",
+        "E": "2P = Q"
+      },
+      "answer": "B",
+      "explanation": "P = 37,5% x 400 = (3/8) x 400 = 3 x 50 = 150. Q = (3/8) x 416 = 3 x 52 = 156. Karena 150 < 156, maka P < Q.",
+      "source_title": "Bank Soal SKD Paket 20 | TWK TIU TKP + Pembahasan | CPNS CASN Kedinasan",
+      "source_url": "https://www.youtube.com/watch?v=Bf6jtN7Pu48"
+    },
+    {
+      "id": "twk-20261212-298",
+      "category": "TWK",
+      "topic": "Pancasila",
+      "is_new_2026": false,
+      "added_at": "2026-12-12",
+      "question": "Pancasila sebagai ideologi terbuka memiliki nilai dasar, nilai instrumental, dan nilai praksis. Berikut ini yang merupakan contoh wujud dari nilai instrumental Pancasila adalah...",
+      "options": {
+        "A": "Ketuhanan Yang Maha Esa sebagai sumber nilai moral",
+        "B": "Undang-Undang Republik Indonesia Nomor 5 Tahun 2014 tentang Aparatur Sipil Negara",
+        "C": "Sikap saling tolong-menolong antarwarga masyarakat di lingkungan sekitar",
+        "D": "Keyakinan bahwa Tuhan itu ada dan Maha Esa",
+        "E": "Kebiasaan bermusyawarah dalam mengambil keputusan keluarga"
+      },
+      "answer": "B",
+      "explanation": "Nilai instrumental adalah penjabaran lebih lanjut dari nilai-nilai dasar ideologi Pancasila yang berupa ketentuan konstitusional mulai dari Undang-Undang Dasar sampai dengan peraturan perundang-undangan di bawahnya, seperti UU ASN.",
+      "source_title": "Bank Soal SKD Paket 20 | TWK TIU TKP + Pembahasan | CPNS CASN Kedinasan",
+      "source_url": "https://www.youtube.com/watch?v=Bf6jtN7Pu48"
+    },
+    {
+      "id": "tkp-20261212-299",
+      "category": "TKP",
+      "topic": "Profesionalisme",
+      "is_new_2026": false,
+      "added_at": "2026-12-12",
+      "question": "Anda menyadari bahwa rekan kerja Anda melakukan kesalahan fatal pada dokumen penting yang sudah terkirim kepada pimpinan instansi lain. Sikap Anda sebaiknya adalah...",
+      "options": {
+        "A": "Membiarkannya karena itu adalah tanggung jawab pribadi rekan tersebut",
+        "B": "Segera melaporkan kesalahan tersebut kepada atasan tanpa memberitahu rekan Anda",
+        "C": "Menegur rekan kerja tersebut secara terbuka di depan tim agar menjadi pelajaran",
+        "D": "Memberitahu rekan kerja tersebut secara baik-baik dan membantunya menyiapkan dokumen koreksi untuk dilaporkan kepada atasan",
+        "E": "Diam-diam memperbaiki dokumen tersebut sendiri tanpa sepengetahuan siapa pun"
+      },
+      "answer": "D",
+      "explanation": "Pilihan D menunjukkan profesionalisme tinggi, kolaborasi, komunikasi yang baik, serta rasa tanggung jawab kolektif terhadap instansi dengan cara yang konstruktif dan solutif.",
+      "source_title": "Bank Soal SKD Paket 20 | TWK TIU TKP + Pembahasan | CPNS CASN Kedinasan",
+      "source_url": "https://www.youtube.com/watch?v=Bf6jtN7Pu48",
+      "tkp_scores": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 4
+      }
+    },
+    {
+      "id": "twk-20261212-300",
+      "category": "TWK",
+      "topic": "Integritas",
+      "is_new_2026": false,
+      "added_at": "2026-12-12",
+      "question": "Sebagai seorang Aparatur Sipil Negara (ASN) yang bertugas di unit pelayanan perizinan, Anda kedatangan seorang warga yang memaksa ingin mempercepat proses pengurusan izin usahanya dengan cara memberikan sejumlah uang tambahan di luar ketentuan resmi agar berkasnya bisa langsung diproses tanpa antre. Sikap yang paling tepat sesuai dengan nilai integritas adalah...",
+      "options": {
+        "A": "Menerima uang tersebut secara diam-diam karena warga sangat membutuhkan izinnya segera.",
+        "B": "Menolak dengan tegas secara sopan dan menjelaskan bahwa seluruh proses perizinan dilakukan sesuai prosedur tanpa pungutan liar.",
+        "C": "Meminta bagian dari uang tersebut tetapi tetap memasukkannya ke dalam antrean normal.",
+        "D": "Menerima uang tersebut untuk disumbangkan ke kas sosial kantor tanpa melaporkannya kepada atasan.",
+        "E": "Menyarankan warga tersebut untuk menemui pejabat yang lebih tinggi agar permintaannya dapat disetujui."
+      },
+      "answer": "B",
+      "explanation": "Nilai integritas menuntut ASN untuk menjunjung tinggi kejujuran, menolak segala bentuk suap atau gratifikasi (pungli), dan menjalankan tugas sesuai dengan peraturan perundang-undangan yang berlaku.",
+      "source_title": "110 Soal SKD CPNS 2026 — Ini Materi TWK, TIU, TKP yang Diujikan!",
+      "source_url": "https://www.youtube.com/watch?v=sjIFHn8iV2c"
+    },
+    {
+      "id": "tkp-20261212-301",
+      "category": "TKP",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "is_new_2026": true,
+      "added_at": "2026-12-12",
+      "question": "Kantor instansi tempat Anda bekerja baru saja meluncurkan aplikasi berbasis kecerdasan buatan (AI) untuk mengotomatisasi rekapitulasi laporan harian pegawai. Sebagian besar rekan kerja senior merasa kesulitan dan berniat untuk kembali menggunakan cara manual seperti sebelumnya. Sikap Anda menghadapi situasi ini adalah...",
+      "options": {
+        "A": "Membiarkan saja karena hal tersebut merupakan urusan masing-masing pegawai dalam belajar.",
+        "B": "Ikut kembali menggunakan cara manual agar tidak berbeda sendiri dengan rekan-rekan senior.",
+        "C": "Mempelajari aplikasi tersebut secara mandiri lalu berinisiatif mengadakan sesi berbagi pengetahuan (sharing session) singkat untuk membantu rekan-rekan senior.",
+        "D": "Melaporkan kepada pimpinan bahwa para pegawai senior tidak kooperatif terhadap sistem baru.",
+        "E": "Menyelesaikan pekerjaan rekapitulasi rekan senior menggunakan akun Anda agar cepat selesai."
+      },
+      "answer": "C",
+      "explanation": "Butir soal ini menguji aspek Adaptasi terhadap Perkembangan TIK (kebaruan 2026) sekaligus jejaring kerja dan kepedulian. Opsi C menunjukkan proaktif, adaptif terhadap teknologi baru, serta membantu rekan kerja beradaptasi.",
+      "source_title": "110 Soal SKD CPNS 2026 — Ini Materi TWK, TIU, TKP yang Diujikan!",
+      "source_url": "https://www.youtube.com/watch?v=sjIFHn8iV2c",
+      "tkp_scores": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    },
+    {
+      "id": "tiu-20261212-302",
+      "category": "TIU",
+      "topic": "Analitis",
+      "is_new_2026": false,
+      "added_at": "2026-12-12",
+      "question": "Rina, Sari, Tono, Umar, dan Vina duduk berjajar dalam lima kursi dari kiri ke kanan.\n1. Rina paling kiri.\n2. Sari tepat di kanan Tono.\n3. Umar tidak di sebelah Rina.\n4. Tono di kursi tengah.\nSiapa yang duduk di sebelah Rina?",
+      "options": {
+        "A": "Sari",
+        "B": "Tono",
+        "C": "Umar",
+        "D": "Vina",
+        "E": "Tidak dapat ditentukan"
+      },
+      "answer": "D",
+      "explanation": "Berdasarkan petunjuk: 1) Rina di kursi 1 (paling kiri). 4) Tono di kursi 3 (tengah). 2) Sari tepat di kanan Tono, berarti Sari di kursi 4. Kursi yang tersisa adalah 2 dan 5. 3) Umar tidak di sebelah Rina (kursi 2), maka Umar harus di kursi 5. Sisa satu orang yaitu Vina harus duduk di kursi 2 (sebelah Rina).",
+      "source_title": "Soal TIU Posisi Duduk SKD CPNS: Mulai dari yang Paling Jelas! (Jawab ≤ 10 Detik) #shorts",
+      "source_url": "https://www.youtube.com/watch?v=Qi7kx3PQwWQ"
+    },
+    {
+      "id": "tiu-20261212-303",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-12",
+      "question": "Semua karyawan di departemen pemasaran memiliki kemampuan komunikasi yang baik. Sebagian karyawan yang memiliki kemampuan komunikasi yang baik juga menguasai teknik negosiasi tingkat lanjut. Kesimpulan yang paling tepat adalah...",
+      "options": {
+        "A": "Semua karyawan di departemen pemasaran menguasai teknik negosiasi tingkat lanjut.",
+        "B": "Sebagian karyawan di departemen pemasaran menguasai teknik negosiasi tingkat lanjut.",
+        "C": "Sebagian karyawan yang menguasai teknik negosiasi tingkat lanjut adalah karyawan departemen pemasaran.",
+        "D": "Tidak ada karyawan di departemen pemasaran yang menguasai teknik negosiasi tingkat lanjut.",
+        "E": "Semua karyawan yang menguasai teknik negosiasi tingkat lanjut pasti bekerja di departemen pemasaran."
+      },
+      "answer": "B",
+      "explanation": "Premis 1: Pemasaran -> Komunikasi baik. Premis 2: Sebagian Komunikasi baik -> Negosiasi lanjut. Maka, sebagian karyawan departemen pemasaran termasuk dalam kelompok yang menguasai teknik negosiasi tingkat lanjut.",
+      "source_title": "H-1 Tryout GRATIS SKD CPNS 2026 akan ditutup #cpns #cpns2026",
+      "source_url": "https://www.youtube.com/watch?v=VJJeIn8k6s4"
+    },
+    {
+      "id": "tiu-20261212-304",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif 2-3 data",
+      "is_new_2026": true,
+      "added_at": "2026-12-12",
+      "question": "Diketahui nilai X = 3/8 dari 160, dan Y = 2/5 dari 100. Hubungan yang tepat antara X dan Y adalah...",
+      "options": {
+        "A": "X > Y",
+        "B": "X < Y",
+        "C": "X = Y",
+        "D": "X dan Y tidak dapat ditentukan",
+        "E": "X = 2Y"
+      },
+      "answer": "A",
+      "explanation": "Hitung nilai X: (3/8) * 160 = 3 * 20 = 60. Hitung nilai Y: (2/5) * 100 = 2 * 20 = 40. Karena 60 > 40, maka X > Y.",
+      "source_title": "H-1 Tryout GRATIS SKD CPNS 2026 akan ditutup #cpns #cpns2026",
+      "source_url": "https://www.youtube.com/watch?v=VJJeIn8k6s4"
+    },
+    {
+      "id": "twk-20261212-305",
+      "category": "TWK",
+      "topic": "Nasionalisme",
+      "is_new_2026": false,
+      "added_at": "2026-12-12",
+      "question": "Sebagai seorang Aparatur Sipil Negara (ASN), sikap nasionalisme dalam menjalankan tugas sehari-hari dapat diwujudkan secara nyata melalui...",
+      "options": {
+        "A": "Mengutamakan kepentingan golongan atau kelompok sendiri di atas kepentingan negara",
+        "B": "Melaksanakan kebijakan pemerintah dengan pamrih dan mengharapkan imbalan lebih",
+        "C": "Memberikan pelayanan publik yang adil, profesional, dan tidak diskriminatif kepada masyarakat",
+        "D": "Menggunakan produk luar negeri agar terlihat lebih modern dan efisien dalam bekerja",
+        "E": "Menolak segala bentuk kerja sama dengan pihak asing demi menjaga kedaulatan mutlak"
+      },
+      "answer": "C",
+      "explanation": "Nasionalisme bagi seorang ASN diwujudkan melalui pengabdian yang tulus kepada negara, salah satunya dengan memberikan pelayanan publik yang adil, profesional, tanpa diskriminasi, serta mengutamakan kepentingan bangsa dan negara.",
+      "source_title": "H-1 Tryout GRATIS SKD CPNS 2026 akan ditutup #cpns #cpns2026",
+      "source_url": "https://www.youtube.com/watch?v=VJJeIn8k6s4"
+    },
+    {
+      "id": "tiu-20261212-306",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-12",
+      "question": "Pengamatan di beberapa kota besar menunjukkan bahwa peningkatan penggunaan kendaraan bermotor listrik pribadi secara signifikan mengurangi tingkat polusi udara perkotaan dalam kurun waktu dua tahun terakhir. Berdasarkan informasi tersebut, manakah pernyataan di bawah ini yang paling mungkin benar?",
+      "options": {
+        "A": "Kendaraan bermotor konvensional tidak lagi digunakan di seluruh kota besar di Indonesia.",
+        "B": "Penurunan polusi udara di perkotaan semata-mata disebabkan oleh peralihan ke kendaraan listrik.",
+        "C": "Emisi gas buang dari kendaraan bermotor listrik lebih rendah dibandingkan kendaraan berbahan bakar fosil.",
+        "D": "Pemerintah telah melarang total penjualan kendaraan berbahan bakar minyak di kota-kota besar.",
+        "E": "Masyarakat perkotaan lebih memilih menggunakan transportasi umum daripada kendaraan pribadi."
+      },
+      "answer": "C",
+      "explanation": "Penalaran induktif menarik kesimpulan berdasarkan premis pengamatan khusus. Jika penggunaan kendaraan listrik mengurangi polusi, secara induktif hal ini didasari oleh asumsi logis bahwa emisi gas buang kendaraan listrik lebih ramah lingkungan atau lebih rendah daripada kendaraan berbahan bakar fosil. Opsi lain terlalu ekstrem atau tidak didukung langsung oleh data.",
+      "source_title": "Generator HOTS Kisi-Kisi 2026",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-20261212-307",
+      "category": "TKP",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "is_new_2026": true,
+      "added_at": "2026-12-12",
+      "question": "Instansi tempat Anda bekerja meluncurkan aplikasi manajemen arsip berbasis kecerdasan buatan (AI) yang baru untuk menggantikan sistem manual. Sebagian besar rekan kerja senior Anda merasa kesulitan dan enggan menggunakan sistem baru tersebut karena sudah terbiasa dengan cara konvensional. Sikap Anda menghadapi situasi ini adalah...",
+      "options": {
+        "A": "Membiarkan rekan senior bekerja dengan cara lama karena mereka sudah berpengalaman.",
+        "B": "Mempelajari aplikasi tersebut secara mandiri dan menawarkan diri untuk mendampingi serta mengajari rekan senior secara sabar.",
+        "C": "Melaporkan kepada atasan mengenai rekan kerja yang menolak menggunakan teknologi baru agar diberi sanksi.",
+        "D": "Menggunakan aplikasi baru hanya saat diawasi oleh atasan, sedangkan untuk pekerjaan harian tetap menggunakan sistem lama.",
+        "E": "Menunggu hingga ada instruksi resmi dan pelatihan formal dari bagian IT sebelum mencoba menggunakannya."
+      },
+      "answer": "B",
+      "explanation": "Soal ini mengukur kemampuan adaptasi terhadap TIK sekaligus jejaring kerja dan kepedulian. Poin tertinggi (5) diberikan pada tindakan proaktif mempelajari teknologi baru sekaligus membantu rekan kerja yang kesulitan tanpa bersikap menghakimi.",
+      "source_title": "Generator HOTS Kisi-Kisi 2026",
+      "source_url": "",
+      "tkp_scores": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
       }
     }
   ]
