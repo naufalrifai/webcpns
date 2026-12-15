@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-14T08:36:48+07:00",
+  "updated_at": "2026-12-15T14:19:02+07:00",
   "sources": [
+    {
+      "title": "[Shorts] Latihan Soal SKD CPNS 2026 - TIU TWK TKP",
+      "channel": "PPL TIMUR UJIKOM",
+      "url": "https://www.youtube.com/watch?v=N4dVD-yFcRQ",
+      "published_at": "2026-12-15T04:19:49Z"
+    },
+    {
+      "title": "[Shorts] Matrilineal itu garis keturunan dari pihak siapa, dan suku apa contohnya? 🏠",
+      "channel": "Lolos CPNS | Soal SKD TWK TIU TKP",
+      "url": "https://www.youtube.com/watch?v=BQv-cfu-WlY",
+      "published_at": "2026-12-15T04:10:27Z"
+    },
+    {
+      "title": "Masih belajar TWK pakai istilah lama? ⚠️",
+      "channel": "Lolos CPNS | Soal SKD TWK TIU TKP",
+      "url": "https://www.youtube.com/watch?v=2AeWRgrYadQ",
+      "published_at": "2026-12-15T04:02:52Z"
+    },
+    {
+      "title": "100 SOAL SKD CPNS &amp; KEDINASAN 2027— SIMULASI CAT FULL (TWK, TIU, TKP) + TRIK CEPAT TEMBUS SKOR 450+!",
+      "channel": "Salam Sukses Belajar",
+      "url": "https://www.youtube.com/watch?v=Nii2svbfkFE",
+      "published_at": "2026-12-15T00:26:39Z"
+    },
+    {
+      "title": "Soal TWK Bahasa Indonesia SKD CPNS 2026: Kalimat Efektif &amp; Kata Baku Anti-ZONK! #shorts",
+      "channel": "tutor online-ku",
+      "url": "https://www.youtube.com/watch?v=D-Eg_nFs9Xk",
+      "published_at": "2026-12-14T13:18:53Z"
+    },
+    {
+      "title": "Jangan Hitung Kancingnya! Penalaran Matriks TIU Terbaru SKD 2026 #shorts",
+      "channel": "Latihan Soal SKD CPNS",
+      "url": "https://www.youtube.com/watch?v=gaV3wC3ZyqM",
+      "published_at": "2026-12-10T08:00:32Z"
+    },
     {
       "title": "[Shorts] 1 Soal TKP • Pelayanan Publik | Jawaban Terbaik A (Nilai 5) 📚",
       "channel": "RUANG BELAJAR CPNS 📚",
@@ -144,42 +180,6 @@
       "channel": "CITRA EDUKASI",
       "url": "https://www.youtube.com/watch?v=xu7i1zAstow",
       "published_at": "2026-12-10T14:42:51Z"
-    },
-    {
-      "title": "[Shorts] Try Out SKD CPNS 2026 di Siapin: Simulasi CAT, TWK, TIU, TKP + Pembahasan",
-      "channel": "Edmuku Siapin",
-      "url": "https://www.youtube.com/watch?v=FnOG4tU675k",
-      "published_at": "2026-12-10T00:00:24Z"
-    },
-    {
-      "title": "[Shorts] Soal TIU Deret Tabel SKD CPNS: Dua Opsi Langsung Coret! (Jawab ≤ 60 Detik) #shorts",
-      "channel": "tutor online-ku",
-      "url": "https://www.youtube.com/watch?v=guo2k4EyVYM",
-      "published_at": "2026-12-09T14:45:50Z"
-    },
-    {
-      "title": "(PART 3) SOAL TIU CPNS 2027 TERBARU - CUKUP ATAU TIDAK CUKUP | PERSIAPAN SKD CPNS &amp; KEDINASAN 2027",
-      "channel": "Bimbingan Belajar Ar-Raihan",
-      "url": "https://www.youtube.com/watch?v=OMi8HbAswJw",
-      "published_at": "2026-12-09T10:00:08Z"
-    },
-    {
-      "title": "Soal TKP SKD CPNS: Lapor Atasan = Skor 5? Pola Skor &amp; Kata Kunci TKP (Jawab ≤ 60 Detik) #shorts",
-      "channel": "tutor online-ku",
-      "url": "https://www.youtube.com/watch?v=opaLPJnzTjU",
-      "published_at": "2026-12-09T09:30:02Z"
-    },
-    {
-      "title": "Pembahasan Soal Penalaran Matriks 3x3 dan 2x2 | Materi Baru TIU Figural CPNS",
-      "channel": "Raket Listrik",
-      "url": "https://www.youtube.com/watch?v=TGMnNUxCm8s",
-      "published_at": "2026-12-06T15:24:59Z"
-    },
-    {
-      "title": "SOAL CPNS 2026 | SOAL TIU | SOAL CPNS TIU #soaltiu #tiu",
-      "channel": "LaOde Mbena",
-      "url": "https://www.youtube.com/watch?v=V9Ugr6pnvXY",
-      "published_at": "2026-12-10T00:00:17Z"
     }
   ],
   "questions": [
@@ -7150,6 +7150,287 @@
         "D": 3,
         "E": 4
       }
+    },
+    {
+      "id": "tiu-20261215-347",
+      "category": "TIU",
+      "topic": "Silogisme Negasi",
+      "is_new_2026": false,
+      "added_at": "2026-12-15",
+      "question": "Tidak ada pelamar yang lulus SKB tanpa melewati ambang batas SKD. Sebagian pelamar formasi analis kebijakan tidak melewati ambang batas SKD. Simpulan yang sah adalah...",
+      "options": {
+        "A": "Semua pelamar analis kebijakan tidak lulus SKB",
+        "B": "Sebagian pelamar yang lulus SKB adalah analis kebijakan",
+        "C": "Sebagian pelamar yang lulus SKB adalah analis kebijakan",
+        "D": "Semua yang melewati ambang batas SKD pasti lulus SKB",
+        "E": "Tidak ada pelamar analis kebijakan yang melewati SKD"
+      },
+      "answer": "B",
+      "explanation": "Premis 1: Lulus SKB -> Melewati batas SKD. Premis 2: Sebagian Analis Kebijakan -> Tidak melewati batas SKD. Maka sebagian Analis Kebijakan tidak lulus SKB.",
+      "source_title": "Latihan Soal SKD CPNS 2026 - TIU TWK TKP",
+      "source_url": "https://www.youtube.com/watch?v=N4dVD-yFcRQ"
+    },
+    {
+      "id": "tkp-20261215-348",
+      "category": "TKP",
+      "topic": "Integritas & Anti Korupsi",
+      "is_new_2026": false,
+      "added_at": "2026-12-15",
+      "question": "Ketika rekan kerja menawarkan pembagian sisa anggaran perjalanan dinas fiktif dengan alasan sudah menjadi tradisi lama di instansi, tindakan paling berintegritas yang harus dilakukan ASN adalah...",
+      "options": {
+        "A": "Menolak secara halus dan meminta bagiannya dialihkan ke kas sosial kantor",
+        "B": "Menolak tegas serta mengembalikan kelebihan dana sesuai bukti riil ke kas negara",
+        "C": "Menerima sementara lalu menyumbangkannya diam-diam kepada panti asuhan",
+        "D": "Melaporkan langsung ke media massa agar tercipta efek jera bagi pegawai lain",
+        "E": "Menghindari penugasan luar kota berikutnya agar tidak terlibat praktik serupa"
+      },
+      "answer": "B",
+      "explanation": "Tindakan paling berintegritas adalah menolak tegas perbuatan koruptif dan mengembalikan uang negara sesuai dengan bukti pengeluaran riil.",
+      "source_title": "Latihan Soal SKD CPNS 2026 - TIU TWK TKP",
+      "source_url": "https://www.youtube.com/watch?v=N4dVD-yFcRQ",
+      "tkp_scores": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 2,
+        "E": 4
+      }
+    },
+    {
+      "id": "twk-20261215-349",
+      "category": "TWK",
+      "topic": "Implementasi Pancasila",
+      "is_new_2026": false,
+      "added_at": "2026-12-15",
+      "question": "Seorang pejabat daerah menolak proyek bernilai miliaran rupiah karena berpotensi merusak hutan adat dan mengabaikan musyawarah warga setempat. Sikap tersebut mencerminkan pengamalan Pancasila khususnya sila...",
+      "options": {
+        "A": "Ketuhanan Yang Maha Esa karena menjaga amanah alam semesta",
+        "B": "Kemanusiaan yang Adil dan Beradab karena membela hak asasi",
+        "C": "Persatuan Indonesia karena mencegah konflik horizontal warga",
+        "D": "Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan",
+        "E": "Keadilan Sosial bagi Seluruh Rakyat Indonesia atas keseimbangan hak"
+      },
+      "answer": "D",
+      "explanation": "Menolak proyek karena mengabaikan musyawarah dengan warga setempat mencerminkan pengamalan sila keempat Pancasila (Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan).",
+      "source_title": "Latihan Soal SKD CPNS 2026 - TIU TWK TKP",
+      "source_url": "https://www.youtube.com/watch?v=N4dVD-yFcRQ"
+    },
+    {
+      "id": "twk-20261215-350",
+      "category": "TWK",
+      "topic": "Empat Konsensus Kebangsaan",
+      "is_new_2026": false,
+      "added_at": "2026-12-15",
+      "question": "Suku yang menganut sistem kekerabatan matrilineal adalah ...",
+      "options": {
+        "A": "Batak",
+        "B": "Rejang",
+        "C": "Gayo",
+        "D": "Bali",
+        "E": "Minangkabau"
+      },
+      "answer": "E",
+      "explanation": "Matrilineal adalah garis keturunan pihak ibu. Di Indonesia, suku yang terkenal menganut sistem ini adalah Minangkabau di Sumatera Barat, termasuk soal harta pusaka yang turun lewat garis ibu.",
+      "source_title": "Matrilineal itu garis keturunan dari pihak siapa, dan suku apa contohnya? 🏠",
+      "source_url": "https://www.youtube.com/watch?v=BQv-cfu-WlY"
+    },
+    {
+      "id": "twk-20261215-351",
+      "category": "TWK",
+      "topic": "Empat Konsensus Kebangsaan",
+      "is_new_2026": true,
+      "added_at": "2026-12-15",
+      "question": "Dalam kerangka Empat Konsensus Kebangsaan terbaru untuk SKD CPNS 2026, manakah yang berfungsi sebagai landasan konstitusional sekaligus pedoman dasar dalam penyelenggaraan kehidupan bernegara di Indonesia?",
+      "options": {
+        "A": "Pancasila saja",
+        "B": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945",
+        "C": "Bhinneka Tunggal Ika",
+        "D": "Negara Kesatuan Republik Indonesia (NKRI)",
+        "E": "Pancasila dan UUD 1945"
+      },
+      "answer": "B",
+      "explanation": "UUD 1945 merupakan hukum dasar tertulis yang menjadi landasan konstitusional dalam penyelenggaraan negara, sedangkan Pancasila adalah dasar negara serta ideologi nasional.",
+      "source_title": "Masih belajar TWK pakai istilah lama? ⚠️",
+      "source_url": "https://www.youtube.com/watch?v=2AeWRgrYadQ"
+    },
+    {
+      "id": "twk-20261215-352",
+      "category": "TWK",
+      "topic": "Nasionalisme",
+      "is_new_2026": true,
+      "added_at": "2026-12-15",
+      "question": "Sikap nasionalisme yang relevan dengan tantangan globalisasi saat ini harus mampu diwujudkan oleh seorang Aparatur Sipil Negara (ASN) dalam bentuk...",
+      "options": {
+        "A": "Menutup diri dari pengaruh budaya asing secara total",
+        "B": "Mengutamakan kepentingan golongan di atas kepentingan nasional",
+        "C": "Mencintai tanah air sambil tetap menghargai kemajuan bangsa lain tanpa kehilangan jati diri bangsa",
+        "D": "Menggunakan produk luar negeri demi alasan kualitas internasional",
+        "E": "Menolak segala bentuk kerja sama bilateral dan multilateral"
+      },
+      "answer": "C",
+      "explanation": "Nasionalisme modern menuntut ASN untuk bangga terhadap bangsa sendiri dan terbuka terhadap perkembangan global tanpa kehilangan kepribadian bangsa Indonesia.",
+      "source_title": "Masih belajar TWK pakai istilah lama? ⚠️",
+      "source_url": "https://www.youtube.com/watch?v=2AeWRgrYadQ"
+    },
+    {
+      "id": "twk-20261215-353",
+      "category": "TWK",
+      "topic": "Integritas",
+      "is_new_2026": true,
+      "added_at": "2026-12-15",
+      "question": "Seorang ASN dihadapkan pada situasi di mana rekan kerjanya melakukan praktik kecurangan pengadaan barang dan jasa demi keuntungan pribadi. Tindakan yang mencerminkan integritas tinggi adalah...",
+      "options": {
+        "A": "Membiarkan hal tersebut agar tidak merusak hubungan pertemanan di kantor",
+        "B": "Ikut serta menikmati hasilnya karena merasa hal tersebut sudah biasa terjadi",
+        "C": "Menegur secara personal dan melaporkan pelanggaran tersebut sesuai mekanisme pengaduan internal yang berlaku",
+        "D": "Pura-pura tidak tahu dan mencari aman demi keselamatan jabatan sendiri",
+        "E": "Menyebarkan informasi tersebut ke media sosial tanpa melalui prosedur instansi"
+      },
+      "answer": "C",
+      "explanation": "Integritas berkaitan dengan kejujuran, konsistensi, dan tindakan antikorupsi. Melaporkan pelanggaran melalui mekanisme yang tepat adalah wujud integritas institusional.",
+      "source_title": "Masih belajar TWK pakai istilah lama? ⚠️",
+      "source_url": "https://www.youtube.com/watch?v=2AeWRgrYadQ"
+    },
+    {
+      "id": "twk-20261215-354",
+      "category": "TWK",
+      "topic": "Nasionalisme",
+      "is_new_2026": false,
+      "added_at": "2026-12-15",
+      "question": "Dalam menghadapi arus globalisasi yang membawa budaya asing, sikap nasionalisme yang tepat bagi seorang ASN adalah...",
+      "options": {
+        "A": "Menutup diri dari segala bentuk pengaruh budaya luar demi menjaga kemurnian budaya bangsa",
+        "B": "Mengadopsi seluruh budaya asing yang dianggap lebih modern untuk meningkatkan efisiensi kerja",
+        "C": "Menyaring budaya asing dengan tetap berpegang teguh pada nilai-nilai Pancasila sebagai filter utama",
+        "D": "Mengabaikan budaya lokal dan lebih mengutamakan penggunaan produk luar negeri yang berkualitas",
+        "E": "Menerima budaya asing tanpa syarat sebagai bentuk keterbukaan terhadap kemajuan zaman"
+      },
+      "answer": "C",
+      "explanation": "Nasionalisme dalam konteks globalisasi menuntut ASN untuk tetap memiliki jati diri bangsa. Pancasila berfungsi sebagai filter untuk menyaring pengaruh luar agar tetap sesuai dengan kepribadian bangsa Indonesia.",
+      "source_title": "100 SOAL SKD CPNS &amp; KEDINASAN 2027— SIMULASI CAT FULL (TWK, TIU, TKP) + TRIK CEPAT TEMBUS SKOR 450+!",
+      "source_url": "https://www.youtube.com/watch?v=Nii2svbfkFE"
+    },
+    {
+      "id": "tkp-20261215-355",
+      "category": "TKP",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "is_new_2026": true,
+      "added_at": "2026-12-15",
+      "question": "Instansi tempat Anda bekerja baru saja menerapkan sistem aplikasi baru berbasis AI untuk mempercepat pelayanan publik. Namun, sebagian rekan kerja senior merasa kesulitan dan enggan menggunakannya. Sikap Anda adalah...",
+      "options": {
+        "A": "Membiarkan mereka karena itu adalah tanggung jawab masing-masing individu",
+        "B": "Melaporkan kepada atasan bahwa rekan senior menghambat proses digitalisasi",
+        "C": "Menawarkan diri untuk mendampingi dan memberikan tutorial penggunaan aplikasi tersebut di luar jam kerja",
+        "D": "Menggunakan aplikasi tersebut sendiri agar pekerjaan saya selesai lebih cepat dari yang lain",
+        "E": "Menunggu instruksi resmi dari atasan untuk mengadakan pelatihan formal bagi seluruh staf"
+      },
+      "answer": "C",
+      "explanation": "Pilihan C menunjukkan inisiatif tinggi, kolaborasi, dan kemampuan beradaptasi dengan teknologi baru serta membantu rekan kerja (jejaring kerja) untuk maju bersama.",
+      "source_title": "100 SOAL SKD CPNS &amp; KEDINASAN 2027— SIMULASI CAT FULL (TWK, TIU, TKP) + TRIK CEPAT TEMBUS SKOR 450+!",
+      "source_url": "https://www.youtube.com/watch?v=Nii2svbfkFE",
+      "tkp_scores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    },
+    {
+      "id": "twk-20261215-356",
+      "category": "TWK",
+      "topic": "Bahasa Indonesia",
+      "is_new_2026": false,
+      "added_at": "2026-12-15",
+      "question": "Perhatikan kalimat-kalimat berikut!\n1. Para bapak-bapak sedang mendiskusikan tentang masalah itu.\n2. Analisis mengenai dampak lingkungan itu telah disetujui oleh panitia.\n3. Meskipun hujan deras, namun ia tetap berangkat ke kantor.\n4. Apotek tersebut menjual berbagai macam obat-obatan secara lengkap.\n\nKalimat yang paling efektif dan sesuai dengan kaidah bahasa Indonesia yang benar adalah nomor...",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "1 dan 3"
+      },
+      "answer": "B",
+      "explanation": "Kalimat 1 tidak efektif karena penggunaan subjek jamak ganda ('para bapak-bapak') dan pemborosan kata ('mendiskusikan tentang'). Kalimat 2 efektif karena memiliki subjek, predikat yang jelas, dan menggunakan kata baku ('analisis'). Kalimat 3 tidak efektif karena menggabungkan 'meskipun' dan 'namun' dalam satu kalimat. Kalimat 4 kurang efektif karena pleonasme ('berbagai macam' dan 'secara lengkap'). Jadi, kalimat yang paling efektif adalah nomor 2.",
+      "source_title": "Soal TWK Bahasa Indonesia SKD CPNS 2026: Kalimat Efektif &amp; Kata Baku Anti-ZONK! #shorts",
+      "source_url": "https://www.youtube.com/watch?v=D-Eg_nFs9Xk"
+    },
+    {
+      "id": "twk-20261215-357",
+      "category": "TWK",
+      "topic": "Bahasa Indonesia",
+      "is_new_2026": false,
+      "added_at": "2026-12-15",
+      "question": "Kelompok kata di bawah ini yang semuanya menggunakan penulisan kata baku sesuai dengan EYD V (Ejaan yang Disempurnakan) adalah...",
+      "options": {
+        "A": "Apotik, aktifitas, ijin, nasehat",
+        "B": "Analisis, praktik, risiko, sekadar",
+        "C": "Jadual, apotek, resiko, kwitansi",
+        "D": "Sintesa, hirarki, analisa, zikir",
+        "E": "Sistem, aktif, karir, kuitansi"
+      },
+      "answer": "B",
+      "explanation": "Berdasarkan pedoman EYD V, kata baku yang tepat adalah 'analisis' (bukan analisa), 'praktik' (bukan praktek), 'risiko' (bukan resiko), dan 'sekadar' (bukan sekedar). Pilihan A salah karena kata baku adalah apotek, aktivitas, izin, dan nasihat. Pilihan C salah karena jadwal dan kuitansi. Pilihan D salah karena sintesis dan hierarki.",
+      "source_title": "Soal TWK Bahasa Indonesia SKD CPNS 2026: Kalimat Efektif &amp; Kata Baku Anti-ZONK! #shorts",
+      "source_url": "https://www.youtube.com/watch?v=D-Eg_nFs9Xk"
+    },
+    {
+      "id": "twk-20261215-358",
+      "category": "TWK",
+      "topic": "Bahasa Indonesia",
+      "is_new_2026": false,
+      "added_at": "2026-12-15",
+      "question": "Cermati kalimat berikut!\n'Bagi semua peserta tes SKD CPNS diimbau untuk hadir tepat waktu demi kelancaran proses seleksi.'\n\nPerbaikan agar kalimat tersebut menjadi kalimat efektif adalah...",
+      "options": {
+        "A": "Menghilangkan kata 'bagi' di awal kalimat agar subjeknya jelas.",
+        "B": "Mengganti kata 'diimbau' menjadi 'mengimbau'.",
+        "C": "Menambahkan kata 'agar' sebelum kata 'diimbau'.",
+        "D": "Mengubah kata 'peserta' menjadi 'para peserta-peserta'.",
+        "E": "Menghilangkan kata 'tepat waktu' dan menggantinya dengan 'segera'."
+      },
+      "answer": "A",
+      "explanation": "Kalimat soal menjadi tidak efektif karena kehadiran kata depan 'bagi' di awal kalimat menyebabkan kalimat tersebut kehilangan subjek (subjeknya menjadi keterangan). Perbaikan yang tepat adalah menghilangkan kata 'bagi' sehingga kata 'Semua peserta tes SKD CPNS' berfungsi langsung sebagai subjek.",
+      "source_title": "Soal TWK Bahasa Indonesia SKD CPNS 2026: Kalimat Efektif &amp; Kata Baku Anti-ZONK! #shorts",
+      "source_url": "https://www.youtube.com/watch?v=D-Eg_nFs9Xk"
+    },
+    {
+      "id": "tiu-20261215-359",
+      "category": "TIU",
+      "topic": "Penalaran Matriks",
+      "is_new_2026": true,
+      "added_at": "2026-12-15",
+      "question": "Perhatikan pola matriks gambar berikut. Baris pertama berisi gambar lingkaran dengan 1, 2, dan 3 garis di dalamnya. Baris kedua berisi segitiga dengan 2, 4, dan 6 titik di dalamnya. Jika baris ketiga berisi kotak dengan 3 garis diagonal, 6 garis diagonal, dan tanda tanya (?), berapakah jumlah garis diagonal pada kotak di posisi tanda tanya tersebut?",
+      "options": {
+        "A": "6",
+        "B": "7",
+        "C": "8",
+        "D": "9",
+        "E": "12"
+      },
+      "answer": "D",
+      "explanation": "Pada penalaran matriks ini, perhatikan pola per kolom atau per baris. Baris 1 bertambah 1 setiap kolom (1, 2, 3). Baris 2 bertambah 2 setiap kolom (2, 4, 6). Baris 3 mengikuti pola kelipatan 3 setiap kolomnya (3, 6, maka suku berikutnya adalah 3 x 3 = 9).",
+      "source_title": "Jangan Hitung Kancingnya! Penalaran Matriks TIU Terbaru SKD 2026 #shorts",
+      "source_url": "https://www.youtube.com/watch?v=gaV3wC3ZyqM",
+      "visual": "Matriks 3x3: Baris 1 (Lingkaran: 1 garis, 2 garis, 3 garis). Baris 2 (Segitiga: 2 titik, 4 titik, 6 titik). Baris 3 (Kotak: 3 garis, 6 garis, ?)"
+    },
+    {
+      "id": "tiu-20261215-360",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-15",
+      "question": "Data pengamatan cuaca selama lima bulan terakhir di Kota X menunjukkan tren kenaikan suhu rata-rata bulanan yang beriringan dengan peningkatan volume emisi gas buang kendaraan bermotor di wilayah tersebut. Bulan berikutnya, pemerintah setempat memberlakukan pembatasan kendaraan pribadi secara masif. Berdasarkan kaidah penalaran induktif, simpulan manakah yang paling tepat?",
+      "options": {
+        "A": "Suhu rata-rata di Kota X dipastikan akan turun drastis pada bulan depan.",
+        "B": "Peningkatan emisi gas buang merupakan satu-satunya penyebab kenaikan suhu di Kota X.",
+        "C": "Kemungkinan besar laju kenaikan suhu rata-rata di Kota X akan melambat atau menurun setelah pembatasan kendaraan.",
+        "D": "Masyarakat Kota X akan sepenuhnya beralih menggunakan transportasi umum.",
+        "E": "Volume kendaraan bermotor tidak memiliki korelasi dengan perubahan cuaca."
+      },
+      "answer": "C",
+      "explanation": "Penalaran induktif menarik kesimpulan umum dari kasus-kasus khusus yang diamati. Karena ada hubungan antara emisi kendaraan dan kenaikan suhu, maka pembatasan kendaraan secara logis kemungkinan besar akan menurunkan atau melambat laju kenaikan suhu tersebut (probabilistik, bukan kepastian mutlak seperti opsi A).",
+      "source_title": "Generator HOTS Kisi-Kisi 2026",
+      "source_url": ""
     }
   ]
 }
