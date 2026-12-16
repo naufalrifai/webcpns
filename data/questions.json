@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-15T14:19:02+07:00",
+  "updated_at": "2026-12-16T11:40:46+07:00",
   "sources": [
+    {
+      "title": "[Shorts] Soal TWK Bela Negara Ini Banyak Salah Pilih!",
+      "channel": "Apta School",
+      "url": "https://www.youtube.com/watch?v=UHwAGASSbpc",
+      "published_at": "2026-12-16T04:29:32Z"
+    },
+    {
+      "title": "[Shorts] Cuma 1 Menit! Trik Soal Penlaran Analitis TIU CPNS 2026",
+      "channel": "Apta School",
+      "url": "https://www.youtube.com/watch?v=ET336bXy3u4",
+      "published_at": "2026-12-16T04:20:36Z"
+    },
+    {
+      "title": "Paket 24 Soal TWK TIU TKP SKD CPNS CASN Kedinasan Lengkap dengan Pembahasan",
+      "channel": "NAMSA Class",
+      "url": "https://www.youtube.com/watch?v=bnx_JbBhNaQ",
+      "published_at": "2026-12-15T09:30:27Z"
+    },
+    {
+      "title": "Soal TIU SKD CPNS TERBARU Penalaran Induktif 2026🔥",
+      "channel": "VIRACUN",
+      "url": "https://www.youtube.com/watch?v=RTcfNmDlB0s",
+      "published_at": "2026-12-12T02:45:32Z"
+    },
     {
       "title": "[Shorts] Latihan Soal SKD CPNS 2026 - TIU TWK TKP",
       "channel": "PPL TIMUR UJIKOM",
@@ -156,30 +180,6 @@
       "channel": "tutor online-ku",
       "url": "https://www.youtube.com/watch?v=Qi7kx3PQwWQ",
       "published_at": "2026-12-10T09:30:01Z"
-    },
-    {
-      "title": "H-1 Tryout GRATIS SKD CPNS 2026 akan ditutup #cpns #cpns2026",
-      "channel": "Edu-Vid",
-      "url": "https://www.youtube.com/watch?v=VJJeIn8k6s4",
-      "published_at": "2026-12-10T13:38:23Z"
-    },
-    {
-      "title": "[Shorts] KISI-KISI TWK CPNS 2026 + CONTOH SOAL DAN KUNCI JAWABAN! #cpns #cpns2026",
-      "channel": "Dunia Komputer",
-      "url": "https://www.youtube.com/watch?v=UcbmVzJJwEU",
-      "published_at": "2026-12-11T00:32:02Z"
-    },
-    {
-      "title": "(PART 4) SOAL TIU CPNS 2027 TERBARU - CUKUP ATAU TIDAK CUKUP | PERSIAPAN SKD CPNS &amp; KEDINASAN 2027",
-      "channel": "Bimbingan Belajar Ar-Raihan",
-      "url": "https://www.youtube.com/watch?v=oe7_TD9j9OI",
-      "published_at": "2026-12-10T10:00:16Z"
-    },
-    {
-      "title": "Soal TIU Ini JANGAN Dihitung! Trik Cepat Hitungan SKD CPNS 2026",
-      "channel": "CITRA EDUKASI",
-      "url": "https://www.youtube.com/watch?v=xu7i1zAstow",
-      "published_at": "2026-12-10T14:42:51Z"
     }
   ],
   "questions": [
@@ -7431,6 +7431,229 @@
       "explanation": "Penalaran induktif menarik kesimpulan umum dari kasus-kasus khusus yang diamati. Karena ada hubungan antara emisi kendaraan dan kenaikan suhu, maka pembatasan kendaraan secara logis kemungkinan besar akan menurunkan atau melambat laju kenaikan suhu tersebut (probabilistik, bukan kepastian mutlak seperti opsi A).",
       "source_title": "Generator HOTS Kisi-Kisi 2026",
       "source_url": ""
+    },
+    {
+      "id": "twk-20261216-361",
+      "category": "TWK",
+      "topic": "Bela Negara",
+      "is_new_2026": false,
+      "added_at": "2026-12-16",
+      "question": "Seorang mahasiswa sejarah mengikuti program magang di arsip daerah dan menemukan sejumlah dokumen perjuangan kemerdekaan mulai rusak karena kondisi penyimpanan yang kurang baik. Dokumen tersebut masih dapat diselamatkan melalui program konservasi resmi yang telah disiapkan lembaga. Ia memiliki waktu dan kemampuan dasar untuk membantu proses tersebut. Dalam konteks sikap bela negara, tindakan yang paling tepat adalah ...",
+      "options": {
+        "A": "Berpartisipasi dalam konservasi dokumen agar warisan sejarah perjuangan bangsa tetap terpelihara bagi generasi berikutnya.",
+        "B": "Mempelajari isi dokumen agar pengetahuannya mengenai perjuangan masyarakat setempat menjadi semakin lengkap.",
+        "C": "Membuat ringkasan sejarah agar informasi dalam dokumen lebih mudah dipahami oleh pengunjung arsip daerah.",
+        "D": "Mengusulkan pameran dokumen agar masyarakat memiliki kesempatan lebih luas mengenal sejarah perjuangan wilayahnya.",
+        "E": "Mengikuti pelatihan kearsipan agar kemampuannya merawat dokumen sejarah semakin berkembang pada masa mendatang."
+      },
+      "answer": "A",
+      "explanation": "Dalam konteks bela negara, ketika terjadi ancaman (dokumen rusak), tindakan yang paling tepat adalah melakukan tindakan nyata yang langsung menghentikan ancaman tersebut. Pilihan A adalah tindakan langsung untuk menyelamatkan dokumen, sedangkan pilihan lainnya lebih bersifat edukatif atau pengembangan diri yang tidak langsung mengatasi kerusakan dokumen.",
+      "source_title": "Soal TWK Bela Negara Ini Banyak Salah Pilih!",
+      "source_url": "https://www.youtube.com/watch?v=UHwAGASSbpc"
+    },
+    {
+      "id": "twk-20261216-362",
+      "category": "TWK",
+      "topic": "Bela Negara",
+      "is_new_2026": false,
+      "added_at": "2026-12-16",
+      "question": "Sebuah desa menerima penduduk baru dari berbagai daerah karena pembangunan kawasan industri. Dalam rapat warga, muncul usulan agar kepengurusan lingkungan hanya diberikan kepada penduduk lama, meskipun beberapa pendatang telah memenuhi syarat dan aktif dalam kegiatan masyarakat. Seorang ketua RT ingin menjaga kehidupan warga tetap harmonis sebagai bagian dari masyarakat Indonesia. Dalam konteks sikap bela negara, tindakan yang paling tepat adalah ...",
+      "options": {
+        "A": "Mengadakan kegiatan perkenalan agar warga lama dan pendatang mempunyai kesempatan saling mengenal secara lebih dekat.",
+        "B": "Menyusun jadwal kegiatan bersama agar seluruh warga memiliki kesempatan berpartisipasi dalam program lingkungan.",
+        "C": "Memberikan informasi kepengurusan agar setiap warga memahami tugas yang harus dilaksanakan ketika terpilih.",
+        "D": "Memberikan kesempatan kepengurusan berdasarkan kemampuan tanpa membedakan daerah asal warga yang memenuhi persyaratan.",
+        "E": "Mengajak warga untuk bermusyawarah agar pendatang dapat memahami aturan adat istiadat setempat."
+      },
+      "answer": "D",
+      "explanation": "Sikap bela negara dalam kehidupan bermasyarakat mencakup nilai persatuan dan kesatuan (Bhinneka Tunggal Ika). Memberikan kesempatan yang adil berdasarkan kemampuan tanpa diskriminasi daerah asal adalah wujud nyata menjaga keharmonisan dan persatuan bangsa di tingkat lokal.",
+      "source_title": "Soal TWK Bela Negara Ini Banyak Salah Pilih!",
+      "source_url": "https://www.youtube.com/watch?v=UHwAGASSbpc"
+    },
+    {
+      "id": "tiu-20261216-363",
+      "category": "TIU",
+      "topic": "Penalaran Analitis",
+      "is_new_2026": false,
+      "added_at": "2026-12-16",
+      "question": "Enam pegawai, yaitu Raka, Sinta, Tono, Uli, Vina, dan Wawan, mendapat jadwal piket masing-masing satu kali dari Senin sampai Sabtu. Setiap hari hanya ada satu pegawai yang bertugas. Vina bertugas pada hari Sabtu, sedangkan Wawan bertugas pada hari Selasa. Raka bertugas tepat dua hari sebelum Tono. Sinta bertugas tepat sehari setelah Uli. Tono tidak bertugas pada hari Sabtu. Siapakah yang bertugas pada hari Rabu?",
+      "options": {
+        "A": "Raka",
+        "B": "Sinta",
+        "C": "Tono",
+        "D": "Uli",
+        "E": "Wawan"
+      },
+      "answer": "C",
+      "explanation": "Berdasarkan petunjuk: Vina di hari Sabtu, Wawan di hari Selasa. Sisa hari adalah Senin, Rabu, Kamis, dan Jumat. Raka bertugas 2 hari sebelum Tono (Raka di Senin, Tono di Rabu). Uli di Kamis dan Sinta di Jumat agar Sinta tepat sehari setelah Uli. Maka, yang bertugas hari Rabu adalah Tono.",
+      "source_title": "Cuma 1 Menit! Trik Soal Penlaran Analitis TIU CPNS 2026",
+      "source_url": "https://www.youtube.com/watch?v=ET336bXy3u4"
+    },
+    {
+      "id": "tiu-20261216-364",
+      "category": "TIU",
+      "topic": "Penalaran Analitis",
+      "is_new_2026": false,
+      "added_at": "2026-12-16",
+      "question": "Tujuh peserta, yaitu Ari, Bima, Citra, Deni, Eka, Farhan, dan Gita, memperoleh peringkat 1 sampai 7 dalam sebuah seleksi. Setiap peserta memperoleh peringkat yang berbeda. Diketahui bahwa Ari memperoleh peringkat pertama. Eka memperoleh peringkat tepat setelah Ari. Bima memperoleh peringkat tepat setelah Eka. Citra memperoleh peringkat lebih rendah daripada Bima tetapi lebih tinggi daripada Deni. Deni memperoleh peringkat tepat satu tingkat di atas Farhan. Gita memperoleh peringkat lebih rendah daripada Farhan. Siapakah yang menempati peringkat ke-4?",
+      "options": {
+        "A": "Bima",
+        "B": "Citra",
+        "C": "Deni",
+        "D": "Farhan",
+        "E": "Gita"
+      },
+      "answer": "B",
+      "explanation": "Urutan peringkat dari 1 sampai 7 berdasarkan petunjuk: 1. Ari, 2. Eka, 3. Bima, 4. Citra, 5. Deni, 6. Farhan, 7. Gita. Jadi, yang menempati peringkat ke-4 adalah Citra.",
+      "source_title": "Cuma 1 Menit! Trik Soal Penlaran Analitis TIU CPNS 2026",
+      "source_url": "https://www.youtube.com/watch?v=ET336bXy3u4"
+    },
+    {
+      "id": "twk-20261216-365",
+      "category": "TWK",
+      "topic": "Bahasa Indonesia",
+      "is_new_2026": false,
+      "added_at": "2026-12-16",
+      "question": "Penulisan singkatan dan akronim yang sesuai dengan Pedoman Umum Ejaan Bahasa Indonesia (PUEBI) adalah...",
+      "options": {
+        "A": "S.H. (Sarjana Hukum)",
+        "B": "Yth, (Yang Terhormat)",
+        "C": "DPR-RI (Dewan Perwakilan Rakyat Republik Indonesia)",
+        "D": "dll. (dan lain-lain)",
+        "E": "a.n (atas nama)"
+      },
+      "answer": "A",
+      "explanation": "Penulisan gelar akademik yang benar menggunakan tanda titik di antara huruf-hurufnya (S.H.). Pilihan lain salah karena penggunaan tanda baca yang tidak tepat atau tidak sesuai kaidah.",
+      "source_title": "Paket 24 Soal TWK TIU TKP SKD CPNS CASN Kedinasan Lengkap dengan Pembahasan",
+      "source_url": "https://www.youtube.com/watch?v=bnx_JbBhNaQ"
+    },
+    {
+      "id": "tiu-20261216-366",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif 2-3 data",
+      "is_new_2026": true,
+      "added_at": "2026-12-16",
+      "question": "Diketahui tiga variabel p, q, dan r. Jika p = 2q, q = 3r, dan p + q + r = 20, berapakah nilai dari p?",
+      "options": {
+        "A": "2",
+        "B": "6",
+        "C": "10",
+        "D": "12",
+        "E": "14"
+      },
+      "answer": "D",
+      "explanation": "Substitusi variabel: p = 2(3r) = 6r. Maka 6r + 3r + r = 20, sehingga 10r = 20, r = 2. Maka p = 6(2) = 12.",
+      "source_title": "Paket 24 Soal TWK TIU TKP SKD CPNS CASN Kedinasan Lengkap dengan Pembahasan",
+      "source_url": "https://www.youtube.com/watch?v=bnx_JbBhNaQ"
+    },
+    {
+      "id": "tkp-20261216-367",
+      "category": "TKP",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "is_new_2026": true,
+      "added_at": "2026-12-16",
+      "question": "Instansi Anda baru saja menerapkan sistem kerja berbasis AI untuk mempercepat administrasi, namun banyak rekan senior yang kesulitan mengoperasikannya. Sikap Anda adalah...",
+      "options": {
+        "A": "Membiarkan mereka belajar sendiri karena itu tanggung jawab masing-masing.",
+        "B": "Melaporkan kepada atasan bahwa rekan senior menghambat kinerja tim.",
+        "C": "Menawarkan bantuan untuk membuat panduan sederhana dan mendampingi mereka belajar.",
+        "D": "Mengerjakan tugas mereka agar pekerjaan tim tetap selesai tepat waktu.",
+        "E": "Menunggu instruksi resmi dari atasan untuk mengadakan pelatihan formal."
+      },
+      "answer": "C",
+      "explanation": "Pilihan C menunjukkan inisiatif adaptif dan kolaboratif dalam menghadapi perkembangan TIK, yang merupakan kompetensi penting dalam ASN 2026.",
+      "source_title": "Paket 24 Soal TWK TIU TKP SKD CPNS CASN Kedinasan Lengkap dengan Pembahasan",
+      "source_url": "https://www.youtube.com/watch?v=bnx_JbBhNaQ",
+      "tkp_scores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    },
+    {
+      "id": "tiu-20261216-368",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-16",
+      "question": "Data dalam beberapa tahun terakhir menunjukkan bahwa wilayah yang menerapkan program penghijauan kota secara intensif mengalami penurunan suhu rata-rata tahunan sebesar 1,5 hingga 2 derajat Celsius dan peningkatan kelembapan udara. Di sisi lain, wilayah tetangga yang tidak memiliki program penghijauan mengalami kenaikan suhu dan penurunan kelembapan udara. Manakah simpulan yang paling didukung oleh data tersebut?",
+      "options": {
+        "A": "Penghijauan kota adalah satu-satunya faktor yang mempengaruhi perubahan iklim global.",
+        "B": "Program penghijauan kota berkontribusi positif terhadap penurunan suhu dan perbaikan kelembapan udara lokal.",
+        "C": "Wilayah yang tidak melakukan penghijauan dipastikan akan mengalami kekeringan total dalam waktu dekat.",
+        "D": "Peningkatan kelembapan udara hanya terjadi di wilayah perkotaan yang padat penduduk.",
+        "E": "Suhu rata-rata tahunan di setiap kota di dunia selalu berbanding terbalik dengan jumlah pohon."
+      },
+      "answer": "B",
+      "explanation": "Penalaran induktif berdasarkan teks mengarahkan pada simpulan spesifik dari fakta-fakta yang diamati, yaitu program penghijauan memberikan dampak positif berupa penurunan suhu dan peningkatan kelembapan lokal.",
+      "source_title": "Soal TIU SKD CPNS TERBARU Penalaran Induktif 2026🔥",
+      "source_url": "https://www.youtube.com/watch?v=RTcfNmDlB0s"
+    },
+    {
+      "id": "tiu-20261216-369",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-16",
+      "question": "Pengamatan di sebuah perusahaan rintisan menunjukkan bahwa karyawan yang mengikuti pelatihan rutin manajemen waktu mingguan mengalami peningkatan ketepatan waktu penyelesaian tugas sebesar 30%. Sementara itu, kelompok karyawan pada divisi lain yang tidak mengikuti pelatihan tersebut tidak menunjukkan perubahan signifikan pada produktivitas mereka. Berdasarkan informasi tersebut, manakah pernyataan yang paling akurat?",
+      "options": {
+        "A": "Pelatihan manajemen waktu mingguan kemungkinan besar efektif dalam meningkatkan ketepatan penyelesaian tugas karyawan.",
+        "B": "Semua karyawan di perusahaan tersebut diwajibkan mengikuti pelatihan manajemen waktu.",
+        "C": "Karyawan yang tidak mengikuti pelatihan pasti memiliki kinerja yang buruk.",
+        "D": "Pelatihan manajemen waktu adalah satu-satunya metode untuk meningkatkan produktivitas perusahaan.",
+        "E": "Ketepatan waktu tugas hanya dipengaruhi oleh faktor pelatihan eksternal."
+      },
+      "answer": "A",
+      "explanation": "Berdasarkan premis khusus tentang peningkatan pada kelompok yang dilatih dan tidak ada perubahan pada yang tidak dilatih, induksi logis menyimpulkan bahwa pelatihan tersebut kemungkinan besar efektif.",
+      "source_title": "Soal TIU SKD CPNS TERBARU Penalaran Induktif 2026🔥",
+      "source_url": "https://www.youtube.com/watch?v=RTcfNmDlB0s"
+    },
+    {
+      "id": "tiu-20261216-370",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-16",
+      "question": "Hasil survei kepuasan masyarakat terhadap layanan administrasi kependudukan online menunjukkan bahwa 92% responden merasa lebih cepat mendapatkan dokumen kependudukan dibandingkan sistem manual sebelumnya, dan 8% sisanya merasa tidak ada perubahan signifikan. Tidak ada responden yang menyatakan layanan menjadi lebih lambat. Manakah simpulan yang paling tepat?",
+      "options": {
+        "A": "Layanan administrasi kependudukan online memberikan persepsi kecepatan yang lebih baik bagi sebagian besar masyarakat.",
+        "B": "Sistem manual sama sekali tidak memiliki keunggulan dibandingkan sistem online.",
+        "C": "Seluruh warga negara Indonesia sudah menggunakan layanan administrasi kependudukan online.",
+        "D": "Sistem online menghilangkan 100% kendala birokrasi di pemerintahan.",
+        "E": "Masyarakat menolak sepenuhnya penggunaan sistem manual."
+      },
+      "answer": "A",
+      "explanation": "Simpulan induktif ditarik langsung dari mayoritas data survei (92%) yang merasakan percepatan, sehingga opsi A adalah yang paling objektif dan didukung data.",
+      "source_title": "Soal TIU SKD CPNS TERBARU Penalaran Induktif 2026🔥",
+      "source_url": "https://www.youtube.com/watch?v=RTcfNmDlB0s"
+    },
+    {
+      "id": "tkp-20261216-371",
+      "category": "TKP",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "is_new_2026": true,
+      "added_at": "2026-12-16",
+      "question": "Instansi tempat Anda bekerja baru saja meluncurkan aplikasi sistem manajemen dokumen berbasis cloud yang wajib digunakan oleh seluruh pegawai. Namun, rekan kerja senior Anda merasa kesulitan dan enggan menggunakan aplikasi tersebut karena terbiasa dengan cara manual. Sikap Anda adalah...",
+      "options": {
+        "A": "Melaporkan rekan tersebut kepada atasan agar diberikan teguran karena menghambat sistem.",
+        "B": "Membiarkannya saja karena itu adalah hak pribadinya untuk bekerja dengan cara lama.",
+        "C": "Menawarkan diri untuk mendampingi dan mengajari rekan tersebut secara bertahap hingga mahir.",
+        "D": "Mengerjakan tugas rekan tersebut agar target unit kerja tetap tercapai.",
+        "E": "Menyarankan rekan tersebut untuk meminta bantuan kepada staf IT saja."
+      },
+      "answer": "C",
+      "explanation": "Sikap adaptif terhadap TIK ditunjukkan dengan proaktif membantu rekan kerja untuk beradaptasi dengan teknologi baru, bukan sekadar melapor atau membiarkan.",
+      "source_title": "Generator HOTS Kisi-Kisi 2026",
+      "source_url": "",
+      "tkp_scores": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
     }
   ]
 }
