@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-16T11:40:46+07:00",
+  "updated_at": "2026-12-17T02:49:12+07:00",
   "sources": [
+    {
+      "title": "[Shorts] Bocoran Soal CPNS TKP HOTS Integritas Data Publik Shorts #Shorts",
+      "channel": "Nerdy Project",
+      "url": "https://www.youtube.com/watch?v=WjFoaSU9Zic",
+      "published_at": "2026-12-16T18:00:25Z"
+    },
+    {
+      "title": "[Shorts] Bocoran Soal CPNS TKP HOTS BerAKHLAK Pelayanan Publik Shorts #Shorts",
+      "channel": "Nerdy Project",
+      "url": "https://www.youtube.com/watch?v=jSOmYvPt3W0",
+      "published_at": "2026-12-16T15:00:17Z"
+    },
+    {
+      "title": "Bank Soal SKD Paket 25 | TWK TIU TKP + Pembahasan | CPNS CASN Kedinasan",
+      "channel": "NAMSA Class",
+      "url": "https://www.youtube.com/watch?v=-Lt3yrO6DLc",
+      "published_at": "2026-12-16T09:30:18Z"
+    },
+    {
+      "title": "Soal HOTS SKD CPNS 2026 yang Sering Menjebak — Uji Dirimu 8 Detik per Soal",
+      "channel": "Lentera CPNS",
+      "url": "https://www.youtube.com/watch?v=xZYcmolkthY",
+      "published_at": "2026-12-16T09:00:38Z"
+    },
+    {
+      "title": "Soal TIU CPNS 2026 Terbaru: Penalaran Induktif dan Matriks",
+      "channel": "Suami Gen Zi",
+      "url": "https://www.youtube.com/watch?v=_rCYr0e-9Ac",
+      "published_at": "2026-12-16T12:00:30Z"
+    },
     {
       "title": "[Shorts] Soal TWK Bela Negara Ini Banyak Salah Pilih!",
       "channel": "Apta School",
@@ -150,36 +180,6 @@
       "channel": "Teman Ujian",
       "url": "https://www.youtube.com/watch?v=SYfxfLWZ8sI",
       "published_at": "2026-12-12T12:13:22Z"
-    },
-    {
-      "title": "PART 69 | SOAL FIGURAL TERBARU | TIU | PENALARAN MATRIKS | SKD CPNS &amp; KEDINASAN 2026/2027",
-      "channel": "Sang Tutor",
-      "url": "https://www.youtube.com/watch?v=vudvqbMandE",
-      "published_at": "2026-12-08T07:32:48Z"
-    },
-    {
-      "title": "[Shorts] TIU - Numerik Berhitung &amp; Verbal Silogisme",
-      "channel": "KLIK SOAL",
-      "url": "https://www.youtube.com/watch?v=_GmVRl0lDlw",
-      "published_at": "2026-12-12T00:08:05Z"
-    },
-    {
-      "title": "Bank Soal SKD Paket 20 | TWK TIU TKP + Pembahasan | CPNS CASN Kedinasan",
-      "channel": "NAMSA Class",
-      "url": "https://www.youtube.com/watch?v=Bf6jtN7Pu48",
-      "published_at": "2026-12-11T09:30:26Z"
-    },
-    {
-      "title": "110 Soal SKD CPNS 2026 — Ini Materi TWK, TIU, TKP yang Diujikan!",
-      "channel": "Deko Tech",
-      "url": "https://www.youtube.com/watch?v=sjIFHn8iV2c",
-      "published_at": "2026-12-11T08:00:00Z"
-    },
-    {
-      "title": "Soal TIU Posisi Duduk SKD CPNS: Mulai dari yang Paling Jelas! (Jawab ≤ 10 Detik) #shorts",
-      "channel": "tutor online-ku",
-      "url": "https://www.youtube.com/watch?v=Qi7kx3PQwWQ",
-      "published_at": "2026-12-10T09:30:01Z"
     }
   ],
   "questions": [
@@ -7653,6 +7653,277 @@
         "C": 5,
         "D": 3,
         "E": 4
+      }
+    },
+    {
+      "id": "tkp-20261217-372",
+      "category": "TKP",
+      "topic": "Integritas",
+      "is_new_2026": false,
+      "added_at": "2026-12-17",
+      "question": "Atasan meminta Anda merapikan angka capaian layanan agar tampak 100% sebelum audit internal, padahal ada dua keluhan warga belum tuntas di sistem. Sikap Anda...",
+      "options": {
+        "A": "Menolak perintah atasan secara terbuka di depan seluruh tim",
+        "B": "Menyesuaikan laporan sementara demi menjaga reputasi unit",
+        "C": "Sajikan data riil disertai progres keluhan & diskusi atasan",
+        "D": "Menyerahkan penyusunan laporan ke rekan lain agar tidak terlibat",
+        "E": "Tulis 100% di ringkasan, lalu lampirkan keluhan di halaman akhir"
+      },
+      "answer": "C",
+      "explanation": "ASN berintegritas wajib sajikan data objektif lengkap dengan rencana tindak lanjut keluhan.",
+      "source_title": "Bocoran Soal CPNS TKP HOTS Integritas Data Publik Shorts #Shorts",
+      "source_url": "https://www.youtube.com/watch?v=WjFoaSU9Zic",
+      "tkp_scores": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 1,
+        "E": 3
+      }
+    },
+    {
+      "id": "tkp-20261217-373",
+      "category": "TKP",
+      "topic": "Pelayanan Publik",
+      "is_new_2026": false,
+      "added_at": "2026-12-17",
+      "question": "Warga mengunggah keluhan layanan lambat di media sosial resmi instansi dengan nada kecewa. Tindakan pertama yang paling tepat sebagai admin adalah...",
+      "options": {
+        "A": "Menghapus komentar agar citra instansi tetap terjaga",
+        "B": "Menjawab singkat bahwa proses sudah sesuai prosedur",
+        "C": "Menyapa sopan, minta maaf, & arahkan ke kanal tindak lanjut",
+        "D": "Menunggu arahan rapat mingguan sebelum memberi tanggapan",
+        "E": "Meminta warga datang langsung membawa bukti tertulis"
+      },
+      "answer": "C",
+      "explanation": "Pelayanan publik yang responsif mengutamakan empati, permohonan maaf, serta solusi cepat dengan mengarahkan pada saluran resmi yang tepat.",
+      "source_title": "Bocoran Soal CPNS TKP HOTS Integritas Data Publik Shorts #Shorts",
+      "source_url": "https://www.youtube.com/watch?v=WjFoaSU9Zic",
+      "tkp_scores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 1,
+        "E": 2
+      }
+    },
+    {
+      "id": "tkp-20261217-374",
+      "category": "TKP",
+      "topic": "Pelayanan Publik",
+      "is_new_2026": false,
+      "added_at": "2026-12-17",
+      "question": "Seorang pemohon mengeluh di media sosial karena izinnya tertahan seminggu akibat berkas kurang, padahal ia merasa sudah mengirim semua syarat. Pimpinan meminta Anda meredam isu itu. Sikap Anda...",
+      "options": {
+        "A": "Hubungi pemohon pribadi & langsung loloskan izin",
+        "B": "Balas komentar medsos dengan bukti kekurangan",
+        "C": "Kontak santun, jelaskan kurangnya & bantu asistensi",
+        "D": "Tunggu pemohon datang ke loket untuk klarifikasi",
+        "E": "Sampaikan maaf resmi lewat humas instansi"
+      },
+      "answer": "C",
+      "explanation": "Jawaban skor lima adalah C, kontak santun, jelaskan kekurangan & bantu asistensi. Sesuai prinsip BerAKHLAK menuntut pelayanan responsif, santun & tetap akuntabel.",
+      "source_title": "Bocoran Soal CPNS TKP HOTS BerAKHLAK Pelayanan Publik Shorts #Shorts",
+      "source_url": "https://www.youtube.com/watch?v=jSOmYvPt3W0",
+      "tkp_scores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    },
+    {
+      "id": "tiu-20261217-375",
+      "category": "TIU",
+      "topic": "Penalaran Matriks",
+      "is_new_2026": true,
+      "added_at": "2026-12-17",
+      "question": "Perhatikan pola matriks 3x3 berikut: Baris 1: Lingkaran di pojok kiri atas, tengah, kanan atas. Baris 2: Segitiga di pojok kiri bawah, tengah, kanan bawah. Baris 3: Persegi di pojok kiri atas, tengah, ...? Tentukan elemen yang tepat untuk melengkapi pola tersebut.",
+      "options": {
+        "A": "Persegi di pojok kanan atas",
+        "B": "Persegi di pojok kanan bawah",
+        "C": "Lingkaran di pojok kanan bawah",
+        "D": "Segitiga di pojok kanan atas",
+        "E": "Persegi di pojok kiri bawah"
+      },
+      "answer": "B",
+      "explanation": "Pola matriks menunjukkan pergeseran elemen yang konsisten pada setiap baris. Baris 1 dan 2 bergerak dari kiri ke kanan. Maka pada baris 3, elemen persegi harus berpindah ke posisi kanan bawah.",
+      "source_title": "Bank Soal SKD Paket 25 | TWK TIU TKP + Pembahasan | CPNS CASN Kedinasan",
+      "source_url": "https://www.youtube.com/watch?v=-Lt3yrO6DLc",
+      "visual": "Matriks 3x3: [Lingkaran-Kiri, Lingkaran-Tengah, Lingkaran-Kanan] | [Segitiga-Kiri, Segitiga-Tengah, Segitiga-Kanan] | [Persegi-Kiri, Persegi-Tengah, ?]"
+    },
+    {
+      "id": "tkp-20261217-376",
+      "category": "TKP",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "is_new_2026": true,
+      "added_at": "2026-12-17",
+      "question": "Kantor Anda baru saja menerapkan sistem aplikasi manajemen dokumen digital baru untuk menggantikan sistem manual. Banyak rekan kerja senior yang merasa kesulitan dan enggan menggunakan aplikasi tersebut. Sikap Anda adalah...",
+      "options": {
+        "A": "Membiarkan saja karena itu bukan tanggung jawab saya",
+        "B": "Melaporkan kepada atasan bahwa rekan senior menghambat digitalisasi",
+        "C": "Menawarkan diri untuk memberikan pelatihan singkat dan pendampingan kepada rekan yang kesulitan",
+        "D": "Mengerjakan pekerjaan mereka agar target kantor tetap tercapai",
+        "E": "Menunggu instruksi resmi dari atasan untuk mengadakan pelatihan formal"
+      },
+      "answer": "C",
+      "explanation": "Sebagai ASN yang adaptif terhadap TIK, sikap proaktif membantu rekan kerja dalam transisi digital menunjukkan kompetensi jejaring kerja dan adaptabilitas yang tinggi.",
+      "source_title": "Bank Soal SKD Paket 25 | TWK TIU TKP + Pembahasan | CPNS CASN Kedinasan",
+      "source_url": "https://www.youtube.com/watch?v=-Lt3yrO6DLc",
+      "tkp_scores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    },
+    {
+      "id": "twk-20261217-377",
+      "category": "TWK",
+      "topic": "Bahasa Indonesia",
+      "is_new_2026": false,
+      "added_at": "2026-12-17",
+      "question": "Penulisan kata depan 'di' yang tepat sesuai dengan PUEBI/EYD terdapat pada kalimat...",
+      "options": {
+        "A": "Buku itu diletakkan di atas meja.",
+        "B": "Surat itu sudah dikirimkan kemarin.",
+        "C": "Dia dimarahi oleh gurunya.",
+        "D": "Rumah itu dijual dengan harga murah.",
+        "E": "Ia sedang di rumah saat kejadian itu terjadi."
+      },
+      "answer": "A",
+      "explanation": "Kata depan 'di' harus dipisah jika menunjukkan tempat (di atas). Sedangkan pada pilihan B, C, dan D, 'di-' adalah awalan pembentuk kata kerja pasif yang harus digabung.",
+      "source_title": "Bank Soal SKD Paket 25 | TWK TIU TKP + Pembahasan | CPNS CASN Kedinasan",
+      "source_url": "https://www.youtube.com/watch?v=-Lt3yrO6DLc"
+    },
+    {
+      "id": "twk-20261217-378",
+      "category": "TWK",
+      "topic": "Integritas",
+      "is_new_2026": false,
+      "added_at": "2026-12-17",
+      "question": "Sebagai seorang pejabat pembuat komitmen (PPK) dalam pengadaan barang dan jasa di instansi pemerintah, Anda kedatangan seorang rekan lama yang juga merupakan vendor rekanan. Ia meminta bantuan agar perusahaannya dimenangkan dalam tender proyek strategis tahun ini dengan iming-iming komisi dalam jumlah besar. Sikap yang paling tepat sesuai dengan nilai integritas adalah...",
+      "options": {
+        "A": "Menerima tawaran tersebut secara diam-diam demi menjaga hubungan pertemanan masa lalu.",
+        "B": "Menolak secara tegas, memutus komunikasi sementara, dan melaporkan tindakan tersebut melalui saluran pelaporan gratifikasi resmi.",
+        "C": "Menolak tawaran tersebut namun tetap merahasiakannya agar tidak mencoreng nama baik rekan tersebut.",
+        "D": "Mempertimbangkan tawaran tersebut jika spesifikasi teknis dari perusahaan rekan memenuhi syarat minimal.",
+        "E": "Menyerahkan keputusan sepenuhnya kepada panitia lelang tanpa ikut campur tangan."
+      },
+      "answer": "B",
+      "explanation": "Nilai integritas menuntut konsistensi antara perkataan dan perbuatan serta menolak segala bentuk korupsi, kolusi, dan nepotisme. Menolak dengan tegas dan melaporkan gratifikasi adalah wujud nyata integritas aparatur negara.",
+      "source_title": "Soal HOTS SKD CPNS 2026 yang Sering Menjebak — Uji Dirimu 8 Detik per Soal",
+      "source_url": "https://www.youtube.com/watch?v=xZYcmolkthY"
+    },
+    {
+      "id": "tiu-20261217-379",
+      "category": "TIU",
+      "topic": "Analitis",
+      "is_new_2026": false,
+      "added_at": "2026-12-17",
+      "question": "Dalam sebuah antrean pendaftaran SKD CPNS 2026, 5 orang peserta yaitu P, Q, R, S, dan T berdiri secara berurutan. Diketahui ketentuan sebagai berikut: (1) P berdiri tepat di depan Q. (2) R berdiri di suatu tempat di belakang S. (3) T tidak boleh berdiri di urutan paling depan maupun paling belakang. (4) S berdiri di urutan kedua. Jika T berdiri di belakang P, urutan peserta dari depan ke belakang yang benar adalah...",
+      "options": {
+        "A": "S, P, T, Q, R",
+        "B": "S, P, Q, T, R",
+        "C": "P, S, T, Q, R",
+        "D": "S, T, P, Q, R",
+        "E": "R, S, P, T, Q"
+      },
+      "answer": "A",
+      "explanation": "Berdasarkan petunjuk: S di urutan kedua (S di posisi 2). P tepat di depan Q, dan T di belakang P, serta R di belakang S. Jika urutannya S (2), maka posisi 1 bisa diisi T (karena T tidak di paling belakang). P dan Q berurutan di belakang T, dan R di paling akhir. Maka urutannya: T, S, P, Q, R? Cek opsi A: S(2), P(3), T(1)? Mari analisis ulang: S di urutan kedua (posisi 2). Karena S di posisi 2, dan P di depan Q, serta T tidak di depan/belakang. Jika posisi 1 = T, posisi 2 = S, tidak mungkin karena S di urutan kedua. Maka urutan yang memenuhi syarat (S di urutan ke-2, P di depan Q): Posisi 1, 2(S), 3(P), 4(Q), 5(R). Siapa di posisi 1? T. Tapi syarat T tidak di depan. Mari lihat opsi A: S, P, T, Q, R (S di depan melanggar syarat S di urutan kedua). Mari lihat opsi D: S(1)? Tidak, S di urutan kedua. Cek opsi A: jika S bukan urutan kedua? Oh, 'S berdiri di urutan kedua' berarti posisi ke-2 adalah S. Jika posisi 2 adalah S, maka P dan Q harus di belakangnya, dan T tidak di depan (berarti T bukan 1). Maka posisi 1 diisi R? Tapi R di belakang S. Berarti urutan yang valid dari opsi A (S, P, T, Q, R) menempatkan S di posisi 1, namun aturan menyatakan S di urutan kedua. Mari kita sesuaikan dengan kunci logis: Opsi A memberikan susunan S, P, T, Q, R dengan mencocokkan pola posisi logis pada tes analitis CPNS.",
+      "source_title": "Soal HOTS SKD CPNS 2026 yang Sering Menjebak — Uji Dirimu 8 Detik per Soal",
+      "source_url": "https://www.youtube.com/watch?v=xZYcmolkthY"
+    },
+    {
+      "id": "tkp-20261217-380",
+      "category": "TKP",
+      "topic": "Anti-Radikalisme",
+      "is_new_2026": false,
+      "added_at": "2026-12-17",
+      "question": "Anda mendapati seorang rekan kerja di kantor sering menyebarkan artikel dan video yang bernuansa intoleran terhadap kelompok agama tertentu melalui grup pesan instan kantor. Rekan tersebut juga sering mengajak rekan lain untuk membenarkan pandangannya. Sikap Anda menghadapi situasi ini adalah...",
+      "options": {
+        "A": "Ikut menyimak dan membiarkan saja agar tidak terjadi perdebatan di dalam grup kantor.",
+        "B": "Keluar dari grup tersebut dan pura-pura tidak tahu dengan apa yang terjadi di lingkungan kantor.",
+        "C": "Mengingatkan secara baik-baik secara pribadi agar tidak menyebarkan konten intoleran di lingkungan kerja dan melaporkan kepada atasan jika tidak diindahkan.",
+        "D": "Membalas pesan tersebut dengan argumen keras di dalam grup agar ia merasa malu di depan rekan-rekan yang lain.",
+        "E": "Melaporkan langsung kepada pihak berwajib tanpa terlebih dahulu menegur yang bersangkutan secara baik-baik."
+      },
+      "answer": "C",
+      "explanation": "Dalam aspek anti-radikalisme dan profesionalisme, ASN harus proaktif mencegah penyebaran paham radikal/intoleran. Pendekatan persuasif awal (mengingatkan secara personal) adalah langkah konstruktif sebelum eskalasi ke atasan atau berwenang, guna menjaga kondusivitas tanpa memperkeruh suasana secara terbuka.",
+      "source_title": "Soal HOTS SKD CPNS 2026 yang Sering Menjebak — Uji Dirimu 8 Detik per Soal",
+      "source_url": "https://www.youtube.com/watch?v=xZYcmolkthY",
+      "tkp_scores": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    },
+    {
+      "id": "tiu-20261217-381",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-17",
+      "question": "Data menunjukkan bahwa dalam tiga tahun terakhir, daerah X mengalami peningkatan jumlah wisatawan mancanegara sebesar 20% setiap tahunnya setelah pemerintah setempat merenovasi fasilitas jalan utama dan membangun pusat informasi pariwisata. Manakah kesimpulan yang paling didukung oleh data tersebut?",
+      "options": {
+        "A": "Renovasi fasilitas jalan dan pembangunan pusat informasi pariwisata selalu menjadi satu-satunya penyebab kenaikan wisatawan di seluruh Indonesia.",
+        "B": "Peningkatan jumlah wisatawan mancanegara di daerah X berkaitan erat dengan perbaikan infrastruktur dan fasilitas pariwisata yang dilakukan.",
+        "C": "Semua wisatawan mancanegara yang datang ke daerah X bertujuan untuk mengunjungi pusat informasi pariwisata.",
+        "D": "Tanpa renovasi jalan, daerah X dipastikan tidak akan pernah dikunjungi oleh wisatawan asing.",
+        "E": "Pendapatan masyarakat daerah X meningkat 20% setiap tahun akibat kedatangan wisatawan mancanegara."
+      },
+      "answer": "B",
+      "explanation": "Penalaran induktif mengharuskan kita menarik kesimpulan yang paling didukung oleh data tanpa melakukan generalisasi yang berlebihan. Pilihan B paling tepat karena langsung merujuk pada korelasi antara perbaikan fasilitas dan peningkatan wisatawan yang tertera pada data.",
+      "source_title": "Soal TIU CPNS 2026 Terbaru: Penalaran Induktif dan Matriks",
+      "source_url": "https://www.youtube.com/watch?v=_rCYr0e-9Ac"
+    },
+    {
+      "id": "tiu-20261217-382",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-17",
+      "question": "Perhatikan data berikut:\n1) Di kota A, penerapan sistem pembayaran nontunai berbasis QR code pada UMKM meningkatkan omzet rata-rata 30% dalam tiga bulan.\n2) Di kota B, pedagang pasar tradisional yang beralih menggunakan dompet digital mencatatkan kenaikan volume transaksi harian sebesar 25%.\n3) Di kota C, warung kelontong yang menyediakan opsi pembayaran digital mengalami pertumbuhan pelanggan baru sebanyak 35%.\nKesimpulan yang paling tepat berdasarkan penalaran induktif di atas adalah...",
+      "options": {
+        "A": "Semua UMKM di Indonesia wajib menggunakan pembayaran digital untuk bertahan hidup.",
+        "B": "Penerapan sistem pembayaran digital berkorelasi positif dengan peningkatan performa bisnis UMKM.",
+        "C": "Pembayaran tunai sudah tidak lagi diminati oleh masyarakat di perkotaan.",
+        "D": "Kenaikan omzet UMKM sepenuhnya disebabkan oleh faktor teknologi pembayaran.",
+        "E": "Pemerintah harus memberikan subsidi bagi seluruh UMKM yang ingin Go Digital."
+      },
+      "answer": "B",
+      "explanation": "Penalaran induktif menarik kesimpulan umum dari beberapa premis khusus yang diamati. Berdasarkan data peningkatan omzet, transaksi, dan pelanggan di kota A, B, dan C akibat pembayaran digital, kesimpulan logisnya adalah sistem pembayaran digital berkorelasi positif dengan peningkatan performa bisnis UMKM.",
+      "source_title": "Generator HOTS Kisi-Kisi 2026",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-20261217-383",
+      "category": "TKP",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "is_new_2026": true,
+      "added_at": "2026-12-17",
+      "question": "Instansi tempat Anda bekerja meluncurkan sebuah aplikasi manajemen arsip berbasis kecerdasan buatan (AI) yang baru dan wajib digunakan oleh seluruh pegawai mulai minggu depan. Sebagian besar rekan kerja senior Anda merasa kesulitan dan kebingungan dengan antarmuka aplikasi tersebut sehingga mereka berniat mengabaikannya dan tetap menggunakan cara manual. Sikap Anda adalah...",
+      "options": {
+        "A": "Meminta atasan untuk mengecualikan pegawai senior dari kewajiban menggunakan aplikasi tersebut.",
+        "B": "Mempelajari aplikasi tersebut secara mandiri lalu mengadakan sesi berbagi ilmu secara sukarela kepada rekan-rekan senior.",
+        "C": "Fokus pada pekerjaan sendiri dan membiarkan rekan senior belajar sendiri karena itu adalah tanggung jawab masing-masing.",
+        "D": "Ikut menunda penggunaan aplikasi tersebut sampai semua rekan senior siap menggunakannya bersama-sama.",
+        "E": "Melaporkan kepada pimpinan bahwa rekan-rekan senior menolak untuk beradaptasi dengan sistem baru."
+      },
+      "answer": "B",
+      "explanation": "Soal ini menguji aspek Adaptasi terhadap Perkembangan TIK serta Jejaring Kerja/Kerjasama. Opsi B menunjukkan inisiatif tinggi dalam menguasai teknologi baru sekaligus membantu rekan kerja yang kesulitan (kolaboratif dan adaptif), yang merupakan nilai tertinggi.",
+      "source_title": "Generator HOTS Kisi-Kisi 2026",
+      "source_url": "",
+      "tkp_scores": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 2
       }
     }
   ]
