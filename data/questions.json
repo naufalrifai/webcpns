@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-17T02:49:12+07:00",
+  "updated_at": "2026-12-17T09:02:54+07:00",
   "sources": [
+    {
+      "title": "[Shorts] 4 - Pembahasan Soal TIU Try Out CPNS 2026 #Shorts #cpns #fyp #viral #tryoutcpns",
+      "channel": "Theresia EduVibes ",
+      "url": "https://www.youtube.com/watch?v=gIjF2vKZx5M",
+      "published_at": "2026-12-17T00:04:00Z"
+    },
+    {
+      "title": "[Shorts] 95% Tertipu di Soal Sinonim Nomor 3! 😱 Uji 5 Soal Baru CPNS &amp; PPPK 2026 (Part 4)!",
+      "channel": "Aku Sudah Tahu",
+      "url": "https://www.youtube.com/watch?v=qBBY6PVFkuE",
+      "published_at": "2026-12-16T23:58:03Z"
+    },
+    {
+      "title": "Sering Terjebak di TIU Verbal? Kuasai Analogi, Silogisme &amp; Analitis Cuma 6 Menit! | SKD CPNS",
+      "channel": "Rahmat Firmansyah",
+      "url": "https://www.youtube.com/watch?v=oFI30UyPxJo",
+      "published_at": "2026-12-16T04:10:54Z"
+    },
+    {
+      "title": "TWK vs TIU vs TKP: Cara Belajarnya Beda!",
+      "channel": "Kelas Kuy",
+      "url": "https://www.youtube.com/watch?v=PnWGiaFGKss",
+      "published_at": "2026-12-16T03:59:29Z"
+    },
     {
       "title": "[Shorts] Bocoran Soal CPNS TKP HOTS Integritas Data Publik Shorts #Shorts",
       "channel": "Nerdy Project",
@@ -156,30 +180,6 @@
       "channel": "jadibarang",
       "url": "https://www.youtube.com/watch?v=5fteSciFhyA",
       "published_at": "2026-12-13T01:15:07Z"
-    },
-    {
-      "title": "Paket 21 Latihan Soal TWK TIU TKP Tes SKD CPNS CASN Kedinasan",
-      "channel": "NAMSA Class",
-      "url": "https://www.youtube.com/watch?v=L_Z6nE_eB3g",
-      "published_at": "2026-12-12T09:30:10Z"
-    },
-    {
-      "title": "Kisi-Kisi SKD CPNS 2026 Resmi — Rincian TWK, TIU, TKP yang Benar-Benar Diujikan!",
-      "channel": "Deko Tech",
-      "url": "https://www.youtube.com/watch?v=NFtU3wbaBvQ",
-      "published_at": "2026-12-12T08:00:21Z"
-    },
-    {
-      "title": "Mau jadi ASN, tapi bingung mulai dari mana? 🤔",
-      "channel": "Sobat Abdi Negara",
-      "url": "https://www.youtube.com/watch?v=LZarSmwvvUs",
-      "published_at": "2026-12-12T06:56:50Z"
-    },
-    {
-      "title": "Bisa Jawab Semua? | SKD CPNS 2026",
-      "channel": "Teman Ujian",
-      "url": "https://www.youtube.com/watch?v=SYfxfLWZ8sI",
-      "published_at": "2026-12-12T12:13:22Z"
     }
   ],
   "questions": [
@@ -7925,6 +7925,191 @@
         "D": 3,
         "E": 2
       }
+    },
+    {
+      "id": "tiu-20261217-384",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-17",
+      "question": "Dalam lima tahun, suatu daerah mencatat tiga perubahan: tutupan vegetasi di hulu menyusut, endapan lumpur di waduk meningkat, dan desa di hilir lebih sering mengalami banjir saat hujan lebat sekaligus kekurangan air pada musim kemarau. Penjelasan yang paling masuk akal terhadap rangkaian kondisi tersebut adalah...",
+      "options": {
+        "A": "Peningkatan endapan di waduk menjadi penyebab utama pembukaan lahan di hulu karena warga membutuhkan ruang usaha baru.",
+        "B": "Perubahan curah hujan merupakan faktor tunggal yang menjelaskan seluruh perubahan kondisi waduk dan desa hilir.",
+        "C": "Berkurangnya vegetasi dapat memperbesar limpasan dan erosi, sehingga waduk lebih cepat dangkal dan kemampuan menyimpan air menurun.",
+        "D": "Pengerukan waduk secara berkala akan menghilangkan seluruh risiko banjir dan kekurangan air tanpa memerlukan pengelolaan hulu.",
+        "E": "Pembukaan lahan semusim meningkatkan ketersediaan air sepanjang tahun karena lahan terbuka lebih mudah menerima hujan."
+      },
+      "answer": "C",
+      "explanation": "Berkurangnya vegetasi di hulu mengurangi fungsi resapan air, menyebabkan erosi yang membawa sedimen ke waduk (sehingga waduk cepat dangkal dan daya tampungnya turun), yang berakibat banjir saat musim hujan dan kekeringan saat musim kemarau di hilir. Opsi C adalah penjelasan logis berbasis hubungan sebab akibat yang utuh.",
+      "source_title": "4 - Pembahasan Soal TIU Try Out CPNS 2026 #Shorts #cpns #fyp #viral #tryoutcpns",
+      "source_url": "https://www.youtube.com/watch?v=gIjF2vKZx5M"
+    },
+    {
+      "id": "twk-20261217-385",
+      "category": "TWK",
+      "topic": "UUD 1945",
+      "is_new_2026": false,
+      "added_at": "2026-12-17",
+      "question": "Lagu kebangsaan Indonesia Raya diatur dalam Undang-Undang Dasar 1945 pasal?",
+      "options": {
+        "A": "Pasal 35",
+        "B": "Pasal 36A",
+        "C": "Pasal 36B",
+        "D": "Pasal 36C",
+        "E": "Pasal 37"
+      },
+      "answer": "C",
+      "explanation": "Lagu kebangsaan Indonesia Raya diatur dalam UUD 1945 Pasal 36B. Pasal 35 mengatur tentang bendera negara, dan Pasal 36A mengatur tentang lambang negara.",
+      "source_title": "95% Tertipu di Soal Sinonim Nomor 3! 😱 Uji 5 Soal Baru CPNS &amp; PPPK 2026 (Part 4)!",
+      "source_url": "https://www.youtube.com/watch?v=qBBY6PVFkuE"
+    },
+    {
+      "id": "tiu-20261217-386",
+      "category": "TIU",
+      "topic": "Deret Angka",
+      "is_new_2026": false,
+      "added_at": "2026-12-17",
+      "question": "Perhatikan deret berikut: 3, 6, 12, 24, ... Angka berikutnya adalah?",
+      "options": {
+        "A": "48",
+        "B": "36",
+        "C": "42",
+        "D": "54",
+        "E": "60"
+      },
+      "answer": "A",
+      "explanation": "Pola bilangan pada deret tersebut adalah selalu dikali dua. 3 x 2 = 6, 6 x 2 = 12, 12 x 2 = 24, maka angka berikutnya adalah 24 x 2 = 48.",
+      "source_title": "95% Tertipu di Soal Sinonim Nomor 3! 😱 Uji 5 Soal Baru CPNS &amp; PPPK 2026 (Part 4)!",
+      "source_url": "https://www.youtube.com/watch?v=qBBY6PVFkuE"
+    },
+    {
+      "id": "tkp-20261217-387",
+      "category": "TKP",
+      "topic": "Jejaring Kerja",
+      "is_new_2026": false,
+      "added_at": "2026-12-17",
+      "question": "Kamu dipindahtugaskan ke unit kerja baru yang anggotanya belum kamu kenal. Sikapmu?",
+      "options": {
+        "A": "Menunggu diajak kenalan dulu",
+        "B": "Bekerja sendiri agar tidak salah",
+        "C": "Aktif memperkenalkan diri dan beradaptasi",
+        "D": "Mengamati saja sambil menunggu instruksi atasan",
+        "E": "Bertanya kepada atasan siapa yang bisa diajak bicara"
+      },
+      "answer": "C",
+      "explanation": "Dalam aspek jejaring kerja dan adaptasi, sikap proaktif, aktif memperkenalkan diri, dan cepat beradaptasi dengan lingkungan baru merupakan cerminan pegawai yang memiliki inisiatif tinggi dan mudah menjalin kerja sama tim (skor tertinggi 5).",
+      "source_title": "95% Tertipu di Soal Sinonim Nomor 3! 😱 Uji 5 Soal Baru CPNS &amp; PPPK 2026 (Part 4)!",
+      "source_url": "https://www.youtube.com/watch?v=qBBY6PVFkuE",
+      "tkp_scores": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    },
+    {
+      "id": "tiu-20261217-388",
+      "category": "TIU",
+      "topic": "Silogisme",
+      "is_new_2026": false,
+      "added_at": "2026-12-17",
+      "question": "Semua mahasiswa berprestasi memiliki IPK di atas 3,5. Sebagian mahasiswa di kelas ini adalah atlit nasional. Tidak ada atlit nasional yang memiliki IPK di atas 3,5. Kesimpulan yang sah adalah...",
+      "options": {
+        "A": "Sebagian mahasiswa di kelas ini bukan mahasiswa berprestasi.",
+        "B": "Semua atlit nasional adalah mahasiswa berprestasi.",
+        "C": "Tidak ada mahasiswa berprestasi yang menjadi atlit nasional.",
+        "D": "Sebagian mahasiswa berprestasi adalah atlit nasional.",
+        "E": "Semua mahasiswa di kelas ini memiliki IPK di atas 3,5."
+      },
+      "answer": "A",
+      "explanation": "Premis 1: Semua Mahasiswa Berprestasi (MB) -> IPK > 3,5 (I). Premis 2: Sebagian Atlit Nasional (AN) adalah Mahasiswa di kelas ini (M). Premis 3: Tidak ada Atlit Nasional yang memiliki IPK > 3,5 (AN -> tidak I). Dari premis 2 dan 3, sebagian mahasiswa di kelas yang merupakan atlit nasional dipastikan tidak memiliki IPK > 3,5, sehingga mereka bukan mahasiswa berprestasi. Maka kesimpulan yang tepat adalah sebagian mahasiswa di kelas ini bukan mahasiswa berprestasi.",
+      "source_title": "Sering Terjebak di TIU Verbal? Kuasai Analogi, Silogisme &amp; Analitis Cuma 6 Menit! | SKD CPNS",
+      "source_url": "https://www.youtube.com/watch?v=oFI30UyPxJo"
+    },
+    {
+      "id": "tiu-20261217-389",
+      "category": "TIU",
+      "topic": "Penalaran Analitis",
+      "is_new_2026": false,
+      "added_at": "2026-12-17",
+      "question": "Enam orang pelari (A, B, C, D, E, dan F) mengikuti lomba lari. A finis tepat di belakang C. B finis di depan E, tetapi di belakang F. C finis di depan D. Jika D finis di urutan keempat, siapa yang finis di urutan pertama?",
+      "options": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "E",
+        "E": "F"
+      },
+      "answer": "E",
+      "explanation": "Diketahui D finis di urutan ke-4 (_ _ _ D _ _). A finis tepat di belakang C (C - A). C finis di depan D, maka C di urutan ke-3 dan A di urutan ke-4? Tapi D sudah di urutan ke-4. Berarti C di urutan ke-2 dan A di urutan ke-3 (_ C A D _ _). B di depan E tapi di belakang F (F - B - E). Sisa tempat untuk F, B, E adalah urutan 1, 5, dan 6. Maka susunannya adalah F (1), C (2), A (3), D (4), B (5), E (6). Jadi yang finis di urutan pertama adalah F.",
+      "source_title": "Sering Terjebak di TIU Verbal? Kuasai Analogi, Silogisme &amp; Analitis Cuma 6 Menit! | SKD CPNS",
+      "source_url": "https://www.youtube.com/watch?v=oFI30UyPxJo"
+    },
+    {
+      "id": "twk-20261217-390",
+      "category": "TWK",
+      "topic": "Nasionalisme",
+      "is_new_2026": false,
+      "added_at": "2026-12-17",
+      "question": "Nasionalisme Indonesia tidak bersifat chauvinisme, melainkan nasionalisme yang berdasarkan Pancasila. Sikap yang mencerminkan nasionalisme dalam kehidupan sehari-hari sesuai dengan sila ketiga Pancasila adalah...",
+      "options": {
+        "A": "Mengutamakan kepentingan golongan mayoritas dalam setiap pengambilan keputusan",
+        "B": "Menjaga persatuan dan kesatuan bangsa di tengah keragaman suku, agama, dan budaya",
+        "C": "Mengembangkan budaya daerah sendiri agar menjadi budaya yang paling dominan di tingkat nasional",
+        "D": "Melakukan pertukaran budaya secara bebas tanpa menyaring pengaruh asing",
+        "E": "Mementingkan pembangunan infrastruktur fisik di kota-kota besar demi kemajuan bangsa"
+      },
+      "answer": "B",
+      "explanation": "Nasionalisme Indonesia berakar pada persatuan dan kesatuan bangsa (Bhinneka Tunggal Ika) yang sesuai dengan sila ketiga Pancasila, yaitu Persatuan Indonesia, tanpa bersikap chauvinis (menganggap bangsa sendiri paling unggul).",
+      "source_title": "TWK vs TIU vs TKP: Cara Belajarnya Beda!",
+      "source_url": "https://www.youtube.com/watch?v=PnWGiaFGKss"
+    },
+    {
+      "id": "tkp-20261217-391",
+      "category": "TKP",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "is_new_2026": true,
+      "added_at": "2026-12-17",
+      "question": "Kantor tempat Anda bekerja baru saja meluncurkan sistem administrasi digital berbasis kecerdasan buatan (AI) yang wajib digunakan oleh seluruh pegawai untuk mempercepat pelayanan publik. Sebagian besar rekan kerja senior Anda merasa kesulitan dan gagap teknologi dalam mengoperasikan sistem baru tersebut. Sikap Anda adalah...",
+      "options": {
+        "A": "Menggunakan sistem baru tersebut secara mandiri agar pekerjaan saya sendiri cepat selesai tanpa peduli rekan lain.",
+        "B": "Menawarkan bantuan kepada rekan senior untuk membimbing dan mendampingi mereka belajar mengoperasikan sistem AI tersebut di sela-sela jam kerja.",
+        "C": "Melaporkan kepada atasan bahwa rekan senior menghambat produktivitas kantor karena tidak bisa menggunakan teknologi baru.",
+        "D": "Menunggu hingga ada instruksi resmi dari pimpinan untuk mengadakan pelatihan formal bagi seluruh pegawai.",
+        "E": "Membantu rekan senior jika mereka meminta bantuan saja, namun tetap fokus utama pada target pekerjaan pribadi."
+      },
+      "answer": "B",
+      "explanation": "Poin tertinggi (5) diberikan pada opsi B karena menunjukkan proaktif dalam adaptasi terhadap perkembangan TIK (teknologi informasi dan komunikasi) serta memiliki jiwa sosial/jejaring kerja yang baik dengan membantu rekan kerja tanpa harus menunggu diminta.",
+      "source_title": "TWK vs TIU vs TKP: Cara Belajarnya Beda!",
+      "source_url": "https://www.youtube.com/watch?v=PnWGiaFGKss",
+      "tkp_scores": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      }
+    },
+    {
+      "id": "tiu-20261217-392",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-17",
+      "question": "Perhatikan premis-premis berikut:\n1. Setiap kali terjadi hujan deras di wilayah hulu, debit air di bendungan utama akan meningkat secara signifikan.\n2. Saat debit air di bendungan utama meningkat secara signifikan, sistem peringatan dini akan berbunyi otomatis.\nBerdasarkan informasi di atas, simpulan yang paling tepat secara induktif adalah...",
+      "options": {
+        "A": "Jika sistem peringatan dini berbunyi otomatis, pasti telah terjadi hujan deras di wilayah hulu.",
+        "B": "Jika tidak terjadi hujan deras di wilayah hulu, maka sistem peringatan dini tidak akan berbunyi otomatis.",
+        "C": "Jika terjadi hujan deras di wilayah hulu, maka sistem peringatan dini akan berbunyi otomatis.",
+        "D": "Sistem peringatan dini berbunyi hanya ketika terjadi hujan deras di wilayah hulu.",
+        "E": "Debit air bendungan utama tidak akan meningkat jika tidak terjadi hujan deras di wilayah hulu."
+      },
+      "answer": "C",
+      "explanation": "Penalaran induktif/silogisme hipotetis: \nPremis 1: Hujan deras di hulu (A) -> Debit air meningkat (B)\nPremis 2: Debit air meningkat (B) -> Peringatan dini berbunyi (C)\nKesimpulan yang sah: Jika terjadi hujan deras di wilayah hulu (A), maka sistem peringatan dini akan berbunyi otomatis (C).",
+      "source_title": "Generator HOTS Kisi-Kisi 2026",
+      "source_url": ""
     }
   ]
 }
