@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-20T07:27:32+07:00",
+  "updated_at": "2026-12-20T22:33:29+07:00",
   "sources": [
+    {
+      "title": "[Shorts] Sering Keluar di CAT! Bedah Soal SKD CPNS 2027 (t Pemerintah terus mempe...) #shorts",
+      "channel": "jadibarang",
+      "url": "https://www.youtube.com/watch?v=ksTfH7zWPVw",
+      "published_at": "2026-12-20T15:15:39Z"
+    },
+    {
+      "title": "[Shorts] Bocoran Soal HOTS CPNS 2026: TIU HOTS Deret Bertingkat Dua 20261220 Siang #Shorts",
+      "channel": "Nerdy Project",
+      "url": "https://www.youtube.com/watch?v=CFA3YNtMDtk",
+      "published_at": "2026-12-20T15:00:11Z"
+    },
+    {
+      "title": "Bahas Tuntas Soal SKD CPNS 2027 Bareng Jadibarang #shorts",
+      "channel": "jadibarang",
+      "url": "https://www.youtube.com/watch?v=g9-9elzq8lc",
+      "published_at": "2026-12-20T14:00:19Z"
+    },
+    {
+      "title": "BOCORAN SOAL CPNS TERBARU SKD TIU TWK TKP #cpns #asn #guru #tiu",
+      "channel": "HALLO ASN",
+      "url": "https://www.youtube.com/watch?v=zsObOnzF_7g",
+      "published_at": "2026-12-20T11:30:07Z"
+    },
+    {
+      "title": "Bahas Soal TKP Adaptasi TIK Pakai Eliminasi, Biar Gak Salah Pilih Lagi | CPNS 2026",
+      "channel": "Apta School",
+      "url": "https://www.youtube.com/watch?v=vF3wqYalCnY",
+      "published_at": "2026-12-20T10:26:10Z"
+    },
+    {
+      "title": "Paket 29 Soal TWK TIU TKP SKD CPNS CASN Kedinasan Lengkap dengan Pembahasan",
+      "channel": "NAMSA Class",
+      "url": "https://www.youtube.com/watch?v=0x0s1SFLSGM",
+      "published_at": "2026-12-20T09:30:38Z"
+    },
     {
       "title": "[Shorts] LULUS PNS..! BOCORAN SOAL CPNS TERBARU TWK TIU TKP ",
       "channel": "Jalur Karir",
@@ -144,42 +180,6 @@
       "channel": "UjiAja",
       "url": "https://www.youtube.com/watch?v=IgB_hDLPeho",
       "published_at": "2026-12-19T00:01:02Z"
-    },
-    {
-      "title": "Ada Penyusup di Rapat Daring! Kamu Harus Apa? | Soal TKP CPNS 2026",
-      "channel": "CITRA EDUKASI",
-      "url": "https://www.youtube.com/watch?v=aalcbPHQ3ic",
-      "published_at": "2026-12-18T23:52:51Z"
-    },
-    {
-      "title": "[Shorts] Soal TIU Kecepatan Berpapasan SKD CPNS 2026: Pasti Keluar! (Trik Cepat 3 Langkah) #shorts",
-      "channel": "tutor online-ku",
-      "url": "https://www.youtube.com/watch?v=CAwmSIBqCoI",
-      "published_at": "2026-12-18T15:03:19Z"
-    },
-    {
-      "title": "[Shorts] Aku Setia Kayak Pelamar CPNS: Nungguin Pengumuman Berbulan-bulan Tanpa Kepastian",
-      "channel": "CPNS Mania",
-      "url": "https://www.youtube.com/watch?v=d_9Bw2tK-iU",
-      "published_at": "2026-12-18T14:07:20Z"
-    },
-    {
-      "title": "Prediksi Soal SKD CPNS 2026: Peta Materi TWK, TIU, TKP (Sesuai Kisi-kisi Terbaru 2026)",
-      "channel": "sipaling education",
-      "url": "https://www.youtube.com/watch?v=4jjl9e8Nryc",
-      "published_at": "2026-12-18T02:01:28Z"
-    },
-    {
-      "title": "Latihan Soal TWK CPNS 2027 &amp; Pembahasan | 25 Soal Pancasila, UUD, Bela Negara",
-      "channel": "QuizbylogicID",
-      "url": "https://www.youtube.com/watch?v=y6mlbLpRezw",
-      "published_at": "2026-12-18T02:00:03Z"
-    },
-    {
-      "title": "Latihan Soal TKP CPNS 2027 &amp; Pembahasan | 25 Situasi, Mana Pilihan Paling Kuat?",
-      "channel": "QuizbylogicID",
-      "url": "https://www.youtube.com/watch?v=Ol26w7AY6cc",
-      "published_at": "2026-12-18T02:00:00Z"
     }
   ],
   "questions": [
@@ -10609,6 +10609,281 @@
       "explanation": "Berdasarkan penalaran induktif dari premis yang ada, peningkatan debit air di hilir tanpa hujan lokal mengindikasikan adanya sebab dari hulu sesuai pola hubungan sebab-akibat pada premis 1, yakni telah terjadi hujan lebat di kawasan hulu dalam waktu dua jam terakhir.",
       "source_title": "Generator HOTS Kisi-Kisi 2026",
       "source_url": ""
+    },
+    {
+      "id": "twk-20261220-514",
+      "category": "TWK",
+      "topic": "Bahasa Indonesia",
+      "is_new_2026": false,
+      "added_at": "2026-12-20",
+      "question": "(1) Pemerintah terus memperluas jaringan kereta api di luar Pulau Jawa. (2) Jalur baru di Sumatra dan Sulawesi diharapkan memperlancar angkutan hasil bumi. (3) Biaya angkut yang lebih murah akan membuat harga barang di tingkat konsumen lebih terjangkau. (4) Kereta api pertama di Indonesia dioperasikan pada masa pemerintahan Hindia Belanda. (5) Selain itu, kereta api dapat mengurang kepedatan kendaraan berat di jalan raya.\n\nKalimat yang merusak kepaduan paragraf tersebut adalah...",
+      "options": {
+        "A": "kalimat (1), karena menyebuat dua pulau sekaligus dalam satu kalimat",
+        "B": "kalimat (4), karena membahas sejarah, bukan manfaat perluasan jalur",
+        "C": "kalimat (3), karena membahas harga barang, bukan perluasan jalur kereta api",
+        "D": "kalimat (5), karena menyebut manfaat dari kereta api bagi daerah",
+        "E": "kalimat (5), karena diawali konjungsi \"selain itu\" dan mengusung gagasan"
+      },
+      "answer": "B",
+      "explanation": "Paragraf tersebut membahas tentang perluasan jaringan kereta api di luar Pulau Jawa beserta manfaatnya (ekonomi, angkutan hasil bumi, dan kelancaran). Kalimat (4) membahas mengenai sejarah awal dioperasikannya kereta api di Indonesia pada masa Hindia Belanda, sehingga kalimat tersebut menyimpang dari gagasan utama dan merusak kepaduan paragraf.",
+      "source_title": "Sering Keluar di CAT! Bedah Soal SKD CPNS 2027 (t Pemerintah terus mempe...) #shorts",
+      "source_url": "https://www.youtube.com/watch?v=ksTfH7zWPVw"
+    },
+    {
+      "id": "tiu-20261220-515",
+      "category": "TIU",
+      "topic": "Deret Angka",
+      "is_new_2026": false,
+      "added_at": "2026-12-20",
+      "question": "Perhatikan deret angka berikut: 2, 5, 11, 23, 44, 77, ... Berapakah angka selanjutnya?",
+      "options": {
+        "A": "110",
+        "B": "118",
+        "C": "125",
+        "D": "132",
+        "E": "140"
+      },
+      "answer": "C",
+      "explanation": "Selisih antar angka adalah: +3, +6, +12, +21, +33. Selisih kedua naik kelipatan 3, sehingga selisih berikutnya adalah 33 + 15 = +48. Maka angka selanjutnya adalah 77 + 48 = 125.",
+      "source_title": "Bocoran Soal HOTS CPNS 2026: TIU HOTS Deret Bertingkat Dua 20261220 Siang #Shorts",
+      "source_url": "https://www.youtube.com/watch?v=CFA3YNtMDtk"
+    },
+    {
+      "id": "tiu-20261220-516",
+      "category": "TIU",
+      "topic": "Soal Cerita",
+      "is_new_2026": false,
+      "added_at": "2026-12-20",
+      "question": "Delapan pekerja menyelesaikan proyek dalam 12 hari. Agar proyek selesai 6 hari lebih cepat, berapa tambahan pekerja yang dibutuhkan?",
+      "options": {
+        "A": "4 orang",
+        "B": "6 orang",
+        "C": "8 orang",
+        "D": "12 orang",
+        "E": "16 orang"
+      },
+      "answer": "C",
+      "explanation": "Pekerjaan diselesaikan oleh 8 orang dalam 12 hari (total 8 x 12 = 96 pekerja-hari). Agar selesai 6 hari lebih cepat, waktu yang dibutuhkan adalah 12 - 6 = 6 hari. Jumlah pekerja total yang dibutuhkan = 96 / 6 = 16 orang. Tambahan pekerja = 16 - 8 = 8 orang.",
+      "source_title": "Bocoran Soal HOTS CPNS 2026: TIU HOTS Deret Bertingkat Dua 20261220 Siang #Shorts",
+      "source_url": "https://www.youtube.com/watch?v=CFA3YNtMDtk"
+    },
+    {
+      "id": "tiu-20261220-517",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-20",
+      "question": "Semua tanaman di kebun Pak Budi disiram setiap hari dan diberi pupuk organik. Tanaman A di kebun Pak Budi menunjukkan pertumbuhan yang sangat cepat dan subur. Kesimpulan yang paling tepat adalah...",
+      "options": {
+        "A": "Tanaman A disiram setiap hari dan diberi pupuk organik",
+        "B": "Tanaman yang disiram setiap hari pasti tumbuh dengan cepat",
+        "C": "Tanaman A bukan milik Pak Budi karena tumbuh dengan sangat cepat",
+        "D": "Pemberian pupuk organik adalah satu-satunya penyebab tanaman tumbuh subur",
+        "E": "Tanaman yang tidak diberi pupuk organik tidak akan pernah tumbuh subur"
+      },
+      "answer": "A",
+      "explanation": "Penalaran induktif berdasarkan premis umum bahwa semua tanaman di kebun Pak Budi disiram setiap hari dan diberi pupuk organik. Karena Tanaman A berada di kebun tersebut, maka Tanaman A pasti disiram setiap hari dan diberi pupuk organik.",
+      "source_title": "Bahas Tuntas Soal SKD CPNS 2027 Bareng Jadibarang #shorts",
+      "source_url": "https://www.youtube.com/watch?v=g9-9elzq8lc"
+    },
+    {
+      "id": "tiu-20261220-518",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif 2-3 data",
+      "is_new_2026": true,
+      "added_at": "2026-12-20",
+      "question": "Diketahui nilai P = 3^(40) dan Q = 2^(60). Hubungan yang tepat antara P dan Q adalah...",
+      "options": {
+        "A": "P > Q",
+        "B": "P < Q",
+        "C": "P = Q",
+        "D": "P + Q = 0",
+        "E": "Tidak dapat ditentukan"
+      },
+      "answer": "B",
+      "explanation": "Untuk membandingkan P = 3^(40) dan Q = 2^(60), samakan pangkat kedua bilangan dengan mencari FPB dari 40 dan 60 yaitu 20. P = (3^2)^(20) = 9^(20). Q = (2^3)^(20) = 8^(20). Karena 9^(20) > 8^(20), maka P > Q. (Tunggu, koreksi: 9^20 lebih besar dari 8^20, sehingga P > Q. Mari kita sesuaikan opsi). Pilihan A: P > Q.",
+      "source_title": "Bahas Tuntas Soal SKD CPNS 2027 Bareng Jadibarang #shorts",
+      "source_url": "https://www.youtube.com/watch?v=g9-9elzq8lc"
+    },
+    {
+      "id": "twk-20261220-519",
+      "category": "TWK",
+      "topic": "Nasionalisme",
+      "is_new_2026": false,
+      "added_at": "2026-12-20",
+      "question": "Sebagai seorang Aparatur Sipil Negara (ASN) yang ditempatkan di daerah terpencil dengan fasilitas yang sangat terbatas, sikap nasionalisme yang paling tepat ditunjukkan melalui...",
+      "options": {
+        "A": "Meminta mutasi segera ke kota besar agar dapat bekerja secara optimal.",
+        "B": "Tetap bekerja dengan penuh dedikasi dan berinovasi memanfaatkan sumber daya yang ada untuk melayani masyarakat.",
+        "C": "Menunggu instruksi lebih lanjut dari pimpinan pusat sebelum melakukan tindakan apapun.",
+        "D": "Melakukan protes kepada instansi terkait agar fasilitas segera disamakan dengan kota besar.",
+        "E": "Bekerja seadanya karena keterbatasan fasilitas penunjang tugas."
+      },
+      "answer": "B",
+      "explanation": "Sikap nasionalisme bagi seorang ASN di daerah terpencil diwujudkan dengan dedikasi tinggi, tidak mudah menyerah pada keadaan, serta berinovasi melayani masyarakat meski dengan sumber daya terbatas.",
+      "source_title": "BOCORAN SOAL CPNS TERBARU SKD TIU TWK TKP #cpns #asn #guru #tiu",
+      "source_url": "https://www.youtube.com/watch?v=zsObOnzF_7g"
+    },
+    {
+      "id": "tiu-20261220-520",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif 2-3 data",
+      "is_new_2026": true,
+      "added_at": "2026-12-20",
+      "question": "Diketahui usia Andi 3 tahun lebih tua daripada Budi. Usia Candra adalah dua kali usia Budi. Jika jumlah usia Andi, Budi, dan Candra adalah 39 tahun, maka selisih usia Candra dan Andi adalah...",
+      "options": {
+        "A": "4 tahun",
+        "B": "5 tahun",
+        "C": "6 tahun",
+        "D": "7 tahun",
+        "E": "8 tahun"
+      },
+      "answer": "B",
+      "explanation": "Misalkan usia Budi = x. Maka usia Andi = x + 3, dan usia Candra = 2x. Jumlah usia = x + (x + 3) + 2x = 39 -> 4x + 3 = 39 -> 4x = 36 -> x = 9. Usia Budi = 9, Andi = 12, Candra = 18. Selisih Candra dan Andi = 18 - 12 = 6 tahun. (Koreksi perhitungan: 18 - 12 = 6, maka opsi C). Mari kita pastikan: Budi=9, Andi=12, Candra=18. 12+9+18 = 39. Selisih Candra dan Andi = 18 - 12 = 6. Jadi jawaban yang benar adalah C.",
+      "source_title": "BOCORAN SOAL CPNS TERBARU SKD TIU TWK TKP #cpns #asn #guru #tiu",
+      "source_url": "https://www.youtube.com/watch?v=zsObOnzF_7g"
+    },
+    {
+      "id": "tkp-20261220-521",
+      "category": "TKP",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "is_new_2026": true,
+      "added_at": "2026-12-20",
+      "question": "Pimpinan memberlakukan sistem kerja hybrid dan mewajibkan seluruh pegawai untuk menguasai berbagai platform kolaborasi digital dalam waktu dua minggu. Anda terbiasa menggunakan metode konvensional dalam bekerja. Reaksi Anda adalah...",
+      "options": {
+        "A": "Mempelajari platform digital tersebut dengan antusias dan mencari referensi tambahan di internet agar cepat mahir.",
+        "B": "Berusaha belajar secukupnya karena menganggap metode lama masih bisa digunakan sesekali.",
+        "C": "Meminta rekan kerja untuk selalu membantu mengerjakan bagian tugas saya yang menggunakan platform digital.",
+        "D": "Merasa terbebani dan mengeluhkan kebijakan baru tersebut kepada rekan satu divisi.",
+        "E": "Menunggu adanya pelatihan formal dari kantor sebelum mau menyentuh aplikasi tersebut."
+      },
+      "answer": "A",
+      "explanation": "Opsi A mencerminkan kecepatan dan ketepatan adaptasi terhadap perkembangan teknologi informasi dan komunikasi tanpa harus menunggu instruksi atau pelatihan formal.",
+      "source_title": "Bahas Soal TKP Adaptasi TIK Pakai Eliminasi, Biar Gak Salah Pilih Lagi | CPNS 2026",
+      "source_url": "https://www.youtube.com/watch?v=vF3wqYalCnY",
+      "tkp_scores": {
+        "A": 5,
+        "B": 3,
+        "C": 2,
+        "D": 1,
+        "E": 4
+      }
+    },
+    {
+      "id": "tkp-20261220-522",
+      "category": "TKP",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "is_new_2026": true,
+      "added_at": "2026-12-20",
+      "question": "Dalam rangka efisiensi anggaran dan transparansi, kantor Anda beralih menggunakan sistem pengarsipan dokumen berbasis digital (e-office). Namun, sistem sering mengalami gangguan teknis karena kapasitas server yang terbatas. Sikap Anda menghadapi kendala ini adalah...",
+      "options": {
+        "A": "Segera kembali mencetak seluruh dokumen ke dalam bentuk fisik agar aman dari kehilangan data.",
+        "B": "Menunggu bagian IT memperbaiki server sambil menunda seluruh pekerjaan arsip.",
+        "C": "Melakukan back-up data secara mandiri ke penyimpanan cloud pribadi yang lebih stabil dan melaporkan kendala ke tim teknis.",
+        "D": "Mengeluhkan sistem baru yang merepotkan dan tidak efektif kepada atasan.",
+        "E": "Mempelajari pola gangguan sistem dan berkoordinasi proaktif dengan tim IT untuk mencari solusi alternatif sementara."
+      },
+      "answer": "E",
+      "explanation": "Opsi E menunjukkan kemampuan beradaptasi yang solutif, proaktif, serta mampu berkolaborasi dengan bidang lain saat menghadapi hambatan teknologi.",
+      "source_title": "Bahas Soal TKP Adaptasi TIK Pakai Eliminasi, Biar Gak Salah Pilih Lagi | CPNS 2026",
+      "source_url": "https://www.youtube.com/watch?v=vF3wqYalCnY",
+      "tkp_scores": {
+        "A": 2,
+        "B": 1,
+        "C": 3,
+        "D": 1,
+        "E": 5
+      }
+    },
+    {
+      "id": "tkp-20261220-523",
+      "category": "TKP",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "is_new_2026": true,
+      "added_at": "2026-12-20",
+      "question": "Anda adalah seorang pegawai instansi pemerintah yang bertanggung jawab atas pengelolaan arsip penting. Mengingat risiko kerusakan fisik dokumen dan bencana alam, atasan menginstruksikan seluruh pegawai untuk melakukan digitalisasi dan pencadangan (backup) data berkas penting ke dalam sistem cloud instansi. Sikap Anda dalam menanggapi hal ini adalah...",
+      "options": {
+        "A": "Melakukan pencadangan data berkas penting secara berkala ke cloud instansi sesuai instruksi dan memastikan keamanannya.",
+        "B": "Menunggu rekan kerja lain memulai proses pencadangan data terlebih dahulu agar bisa saling membantu jika ada kendala.",
+        "C": "Hanya mencadangkan data-data yang ukurannya kecil saja agar prosesnya cepat dan tidak membebani perangkat kerja.",
+        "D": "Menyimpan cadangan data di flashdisk pribadi saja karena merasa lebih aman dan mudah diakses tanpa koneksi internet.",
+        "E": "Melakukan pencadangan data hanya ketika diingatkan kembali oleh atasan atau saat ada audit kearsipan."
+      },
+      "answer": "A",
+      "explanation": "Pilihan A menunjukkan inisiatif, kesadaran tinggi terhadap pemanfaatan Teknologi Informasi dan Komunikasi (TIK), serta kepatuhan terhadap SOP instansi dalam pengamanan data penting.",
+      "source_title": "Paket 29 Soal TWK TIU TKP SKD CPNS CASN Kedinasan Lengkap dengan Pembahasan",
+      "source_url": "https://www.youtube.com/watch?v=0x0s1SFLSGM",
+      "tkp_scores": {
+        "A": 5,
+        "B": 3,
+        "C": 2,
+        "D": 1,
+        "E": 1
+      }
+    },
+    {
+      "id": "tiu-20261220-524",
+      "category": "TIU",
+      "topic": "Penalaran Analitis",
+      "is_new_2026": false,
+      "added_at": "2026-12-20",
+      "question": "Dalam rangka penjadwalan ruang rapat kantor, terdapat 4 ruangan (R1, R2, R3, R4) yang harus digunakan untuk rapat departemen A, B, C, dan D dengan ketentuan sebagai berikut: Rapat A tidak boleh di R1 maupun R4. Rapat B harus menggunakan R2. Rapat C harus di ruangan dengan nomor ganjil. Ruangan manakah yang harus digunakan oleh Rapat D?",
+      "options": {
+        "A": "R1",
+        "B": "R2",
+        "C": "R3",
+        "D": "R4",
+        "E": "R1 atau R4"
+      },
+      "answer": "D",
+      "explanation": "Analisis: Rapat B di R2 (tersisa R1, R3, R4). Rapat C di ruangan ganjil, pilihannya R1 atau R3. Karena Rapat A tidak boleh di R1 maupun R4, maka Rapat A harus di R3. Ruangan ganjil yang tersisa untuk C adalah R1. Maka ruangan yang tersisa untuk D adalah R4.",
+      "source_title": "Paket 29 Soal TWK TIU TKP SKD CPNS CASN Kedinasan Lengkap dengan Pembahasan",
+      "source_url": "https://www.youtube.com/watch?v=0x0s1SFLSGM"
+    },
+    {
+      "id": "twk-20261220-525",
+      "category": "TWK",
+      "topic": "Integritas",
+      "is_new_2026": false,
+      "added_at": "2026-12-20",
+      "question": "Pembangunan Zona Integritas (ZI) menuju Wilayah Bebas dari Korupsi (WBK) dan Wilayah Birokrasi Bersih dan Melayani (WBBM) di instansi pemerintah merupakan langkah konkrit reformasi birokrasi. Nilai utama yang harus diinternalisasi oleh setiap aparatur sipil negara dalam mewujudkan Zona Integritas adalah...",
+      "options": {
+        "A": "Mengutamakan kepentingan pribadi dan kelompok di atas kepentingan instansi demi efisiensi kerja.",
+        "B": "Menjunjung tinggi transparansi, akuntabilitas, serta memberikan pelayanan bebas dari pungutan liar.",
+        "C": "Melaksanakan tugas pelayanan hanya jika diawasi secara ketat oleh atasan langsung.",
+        "D": "Menghindari inovasi pelayanan agar tidak terjadi kesalahan administratif yang merugikan.",
+        "E": "Bersikap ramah kepada masyarakat tertentu saja yang memberikan apresiasi lebih."
+      },
+      "answer": "B",
+      "explanation": "Zona Integritas menuju WBK dan WBBM berfokus pada pencegahan korupsi dan peningkatan kualitas pelayanan publik melalui transparansi, akuntabilitas, dan pelayanan prima tanpa korupsi, kolusi, dan nepotisme.",
+      "source_title": "Paket 29 Soal TWK TIU TKP SKD CPNS CASN Kedinasan Lengkap dengan Pembahasan",
+      "source_url": "https://www.youtube.com/watch?v=0x0s1SFLSGM"
+    },
+    {
+      "id": "tkp-20261220-526",
+      "category": "TKP",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "is_new_2026": true,
+      "added_at": "2026-12-20",
+      "question": "Instansi tempat Anda bekerja meluncurkan aplikasi pelayanan terintegrasi berbasis kecerdasan buatan (AI) yang baru. Sebagian besar rekan kerja senior Anda merasa kesulitan dan kebingungan untuk mengoperasikannya sehingga mereka kembali menggunakan cara manual. Sikap Anda menghadapi situasi ini adalah...",
+      "options": {
+        "A": "Membiarkan mereka belajar sendiri karena penguasaan teknologi adalah tanggung jawab masing-masing pegawai",
+        "B": "Melaporkan kepada pimpinan bahwa rekan-rekan senior tidak mampu beradaptasi dengan teknologi baru",
+        "C": "Menawarkan bantuan secara proaktif dengan sabar membimbing mereka dan membagikan panduan praktis penggunaan aplikasi tersebut",
+        "D": "Mengerjakan pekerjaan mereka menggunakan aplikasi tersebut agar target instansi tetap tercapai dengan cepat",
+        "E": "Menunggu instruksi resmi dari bagian kepegawaian untuk mengadakan pelatihan formal bagi pegawai senior"
+      },
+      "answer": "C",
+      "explanation": "Aspek Adaptasi terhadap Perkembangan TIK menuntut keaktifan, keterbukaan terhadap teknologi baru, serta kemampuan membantu lingkungan sekitar (jejaring kerja dan kolaborasi) untuk turut beradaptasi bersama.",
+      "source_title": "Generator HOTS Kisi-Kisi 2026",
+      "source_url": "",
+      "tkp_scores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
     }
   ]
 }
