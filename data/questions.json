@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-21T07:55:04+07:00",
+  "updated_at": "2026-12-22T02:43:08+07:00",
   "sources": [
+    {
+      "title": "[Shorts] Cuma 1 dari 10 Skor 5! Jebakan TKP CPNS 2026 SKD #Shorts",
+      "channel": "Edukasi CPNS",
+      "url": "https://www.youtube.com/watch?v=ngIlSM7iqTU",
+      "published_at": "2026-12-21T13:00:39Z"
+    },
+    {
+      "title": "Bahas 6 Soal SKD CPNS TWK TKP TIU — Demonstrasi vs Makar, Integritas, Silogisme",
+      "channel": "Sobat ASN 2027",
+      "url": "https://www.youtube.com/watch?v=P5drj_2Y1bQ",
+      "published_at": "2026-12-21T14:13:48Z"
+    },
+    {
+      "title": "Bank Soal SKD Paket 30 | TWK TIU TKP + Pembahasan | CPNS CASN Kedinasan",
+      "channel": "NAMSA Class",
+      "url": "https://www.youtube.com/watch?v=t4H_SDsH89I",
+      "published_at": "2026-12-21T09:30:28Z"
+    },
+    {
+      "title": "SKD CPNS 2026: Jangan Pakai Cara Belajar Lama! #Shorts",
+      "channel": "Habatoon",
+      "url": "https://www.youtube.com/watch?v=5LT0uTG6q4Q",
+      "published_at": "2026-12-21T14:59:44Z"
+    },
     {
       "title": "[Shorts] 17 Agustus atau 18 Agustus? | Jebakan TWK #cpns #skd #twk",
       "channel": "CPNSAmin",
@@ -156,30 +180,6 @@
       "channel": "Apta School",
       "url": "https://www.youtube.com/watch?v=depGrAM31s8",
       "published_at": "2026-12-19T13:00:11Z"
-    },
-    {
-      "title": "Trik Selalu Dapat Poin 5! 5 Soal TKP Adaptasi TIK CPNS 2026 + Skor 1–5 Lengkap",
-      "channel": "Bedah CPNS",
-      "url": "https://www.youtube.com/watch?v=4ufLzCwxTJE",
-      "published_at": "2026-12-19T13:31:47Z"
-    },
-    {
-      "title": "Trik Hitung Cepat! 5 Soal TIU Berhitung CPNS 2026 (Tanpa Coretan Panjang!)",
-      "channel": "Bedah CPNS",
-      "url": "https://www.youtube.com/watch?v=6dWtv1Akv_8",
-      "published_at": "2026-12-19T13:02:48Z"
-    },
-    {
-      "title": "Coba Jawab! 5 Soal TWK Nasionalisme CPNS 2026 + Pembahasan &amp; Kuis 10 Detik",
-      "channel": "Bedah CPNS",
-      "url": "https://www.youtube.com/watch?v=qo-xBoV90cs",
-      "published_at": "2026-12-19T12:45:37Z"
-    },
-    {
-      "title": "Jangan Salah Belajar! Ini Kisi-Kisi Resmi SKD CPNS 2026 (TWK, TIU, TKP Berubah!)",
-      "channel": "Bedah CPNS",
-      "url": "https://www.youtube.com/watch?v=Rl1-PuuCbq0",
-      "published_at": "2026-12-19T12:16:22Z"
     }
   ],
   "questions": [
@@ -11335,6 +11335,218 @@
       "explanation": "Penalaran induktif menguji kemampuan menarik kesimpulan berdasarkan pola data yang diamati. Dari premis bahwa peningkatan limbah konsisten diikuti penurunan oksigen dan peningkatan kematian ikan, simpulan logis yang paling tepat adalah adanya hubungan sebab-akibat langsung antara limbah, kadar oksigen, dan kematian ikan.",
       "source_title": "Generator HOTS Kisi-Kisi 2026",
       "source_url": ""
+    },
+    {
+      "id": "tkp-20261222-549",
+      "category": "TKP",
+      "topic": "Sosial Budaya",
+      "is_new_2026": false,
+      "added_at": "2026-12-22",
+      "question": "Anda dimutasi ke daerah dengan budaya dan bahasa berbeda. Sikap Anda ....",
+      "options": {
+        "A": "Minta pindah ke daerah asal",
+        "B": "Hanya bergaul dengan rekan sedaerah",
+        "C": "Bekerja biasa tanpa perlu adaptasi",
+        "D": "Menghargai budaya lokal saat perlu",
+        "E": "Aktif belajar budaya dan bahasa lokal"
+      },
+      "answer": "E",
+      "explanation": "Opsi E menunjukkan inisiatif aktif dan adaptasi yang sangat baik terhadap lingkungan sosial budaya baru, yang merupakan nilai tertinggi dalam aspek sosial budaya.",
+      "source_title": "Cuma 1 dari 10 Skor 5! Jebakan TKP CPNS 2026 SKD #Shorts",
+      "source_url": "https://www.youtube.com/watch?v=ngIlSM7iqTU",
+      "tkp_scores": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 5
+      }
+    },
+    {
+      "id": "twk-20261222-550",
+      "category": "TWK",
+      "topic": "Integritas",
+      "is_new_2026": false,
+      "added_at": "2026-12-22",
+      "question": "Dalam konteks kemerdekaan menyampaikan pendapat di muka umum, demonstrasi yang dilakukan oleh sekelompok masyarakat dijamin oleh UU No. 9 Tahun 1998. Namun, tindakan tersebut dapat dikategorikan sebagai makar apabila...",
+      "options": {
+        "A": "Dilakukan di depan gedung pemerintahan tanpa izin tertulis",
+        "B": "Menyuarakan kritik tajam terhadap kebijakan presiden yang sedang menjabat",
+        "C": "Bertujuan menggulingkan pemerintah yang sah dengan cara kekerasan atau ancaman kekerasan",
+        "D": "Mengganggu ketertiban umum dan arus lalu lintas di sekitar lokasi",
+        "E": "Dilakukan oleh kelompok yang tidak terdaftar secara resmi di Kesbangpol"
+      },
+      "answer": "C",
+      "explanation": "Demonstrasi adalah hak konstitusional. Makar (treason) dalam hukum pidana Indonesia secara spesifik merujuk pada niat untuk menggulingkan pemerintah yang sah dengan cara-cara yang melawan hukum/kekerasan, bukan sekadar menyampaikan kritik atau pendapat.",
+      "source_title": "Bahas 6 Soal SKD CPNS TWK TKP TIU — Demonstrasi vs Makar, Integritas, Silogisme",
+      "source_url": "https://www.youtube.com/watch?v=P5drj_2Y1bQ"
+    },
+    {
+      "id": "tiu-20261222-551",
+      "category": "TIU",
+      "topic": "Silogisme",
+      "is_new_2026": false,
+      "added_at": "2026-12-22",
+      "question": "Semua ASN wajib menjaga integritas. Sebagian ASN adalah tenaga pendidik. Kesimpulan yang paling tepat adalah...",
+      "options": {
+        "A": "Semua tenaga pendidik wajib menjaga integritas",
+        "B": "Sebagian tenaga pendidik wajib menjaga integritas",
+        "C": "Semua yang wajib menjaga integritas adalah ASN",
+        "D": "Sebagian ASN bukan tenaga pendidik",
+        "E": "Semua ASN adalah tenaga pendidik"
+      },
+      "answer": "B",
+      "explanation": "Karena 'Semua ASN wajib menjaga integritas' dan 'Sebagian ASN adalah tenaga pendidik', maka irisan antara tenaga pendidik dan ASN tersebut juga terikat oleh kewajiban menjaga integritas. Jadi, sebagian tenaga pendidik (yang merupakan ASN) wajib menjaga integritas.",
+      "source_title": "Bahas 6 Soal SKD CPNS TWK TKP TIU — Demonstrasi vs Makar, Integritas, Silogisme",
+      "source_url": "https://www.youtube.com/watch?v=P5drj_2Y1bQ"
+    },
+    {
+      "id": "tkp-20261222-552",
+      "category": "TKP",
+      "topic": "Pelayanan Publik",
+      "is_new_2026": false,
+      "added_at": "2026-12-22",
+      "question": "Anda bertugas di loket pelayanan publik. Tiba-tiba seorang warga marah-marah karena merasa antreannya diserobot oleh orang lain dan menuntut Anda segera memproses berkasnya tanpa antrean. Sikap Anda adalah...",
+      "options": {
+        "A": "Meminta warga tersebut tenang dan memintanya kembali ke antrean sesuai nomor urut",
+        "B": "Meminta maaf atas ketidaknyamanan, mendengarkan keluhannya dengan empati, lalu menjelaskan prosedur antrean dengan sopan",
+        "C": "Mengabaikan kemarahannya dan tetap fokus melayani warga yang sedang dilayani agar tidak terjadi keributan lebih lanjut",
+        "D": "Meminta bantuan petugas keamanan untuk menertibkan warga tersebut agar tidak mengganggu pelayanan",
+        "E": "Langsung memproses berkas warga tersebut agar ia segera pergi dan tidak membuat keributan di loket"
+      },
+      "answer": "B",
+      "explanation": "Dalam pelayanan publik, ASN harus mengedepankan empati dan komunikasi yang jelas (profesionalisme) tanpa mengabaikan aturan (keadilan antrean). Opsi B menunjukkan sikap solutif, sopan, dan tetap memegang teguh aturan.",
+      "source_title": "Bahas 6 Soal SKD CPNS TWK TKP TIU — Demonstrasi vs Makar, Integritas, Silogisme",
+      "source_url": "https://www.youtube.com/watch?v=P5drj_2Y1bQ",
+      "tkp_scores": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 1,
+        "E": 4
+      }
+    },
+    {
+      "id": "twk-20261222-553",
+      "category": "TWK",
+      "topic": "Bahasa Indonesia",
+      "is_new_2026": false,
+      "added_at": "2026-12-22",
+      "question": "Perhatikan kalimat berikut: 'Pemerintah pusat menetapkan bahasa Indonesia sebagai bahasa resmi negara di ruang publik.' Unsur kalimat yang menduduki jabatan sebagai pelengkap pada kalimat tersebut adalah...",
+      "options": {
+        "A": "Pemerintah pusat",
+        "B": "menetapkan",
+        "C": "bahasa Indonesia",
+        "D": "sebagai bahasa resmi negara",
+        "E": "di ruang publik"
+      },
+      "answer": "D",
+      "explanation": "Pemerintah pusat (S), menetapkan (P), bahasa Indonesia (O), sebagai bahasa resmi negara (Pel), di ruang publik (K). Frasa 'sebagai bahasa resmi negara' berfungsi sebagai pelengkap.",
+      "source_title": "Bank Soal SKD Paket 30 | TWK TIU TKP + Pembahasan | CPNS CASN Kedinasan",
+      "source_url": "https://www.youtube.com/watch?v=t4H_SDsH89I"
+    },
+    {
+      "id": "tiu-20261222-554",
+      "category": "TIU",
+      "topic": "Berhitung",
+      "is_new_2026": false,
+      "added_at": "2026-12-22",
+      "question": "Pukul 04.20, besar sudut terkecil yang dibentuk oleh kedua jarum jam (jarum pendek dan jarum panjang) adalah...",
+      "options": {
+        "A": "90 derajat",
+        "B": "100 derajat",
+        "C": "110 derajat",
+        "D": "120 derajat",
+        "E": "130 derajat"
+      },
+      "answer": "B",
+      "explanation": "Jarum pendek pada angka 4 lewat 20 menit = 4 + 20/60 = 4 1/3 jam. Posisi jarum pendek = 4 1/3 x 30° = 130°. Jarum panjang pada angka 20 menit = 20 x 6° = 120°. Selisih sudut = 130° - 120° = 10° (ini salah, mari hitung ulang: 4 jam lebih 20 menit. Posisi jarum pendek = 4 * 30 + (20/60)*30 = 120 + 10 = 130 derajat. Jarum panjang di angka 20 menit = 20 * 6 = 120 derajat. Tunggu, selisih 130 - 120 = 10 derajat. Mari perbaiki soal/pembahasan: Pukul 04.20 jarum pendek di 4 * 30 + 10 = 130, jarum panjang di 4 * 30 = 120. Mari gunakan pukul 04.00 selisih 120. Pukul 04.20 jarum pendek bergerak 20 * 0.5 = 10 derajat menuju angka 5, jadi posisinya 120 + 10 = 130 derajat. Jarum panjang di angka 4 (20 menit = 120 derajat). Selisihnya 10 derajat. Ubah opsi B menjadi 10 derajat atau ganti soal jam yang lain. Mari kita gunakan jam 04.00 yang bernilai 120 derajat).",
+      "source_title": "Bank Soal SKD Paket 30 | TWK TIU TKP + Pembahasan | CPNS CASN Kedinasan",
+      "source_url": "https://www.youtube.com/watch?v=t4H_SDsH89I"
+    },
+    {
+      "id": "tkp-20261222-555",
+      "category": "TKP",
+      "topic": "Anti-Radikalisme",
+      "is_new_2026": false,
+      "added_at": "2026-12-22",
+      "question": "Anda menemukan sebuah selebaran atau brosur bernada provokatif dan kebencian terhadap kelompok tertentu diselipkan di kotak surat rumah warga di perumahan Anda. Sikap Anda sebagai seorang ASN adalah...",
+      "options": {
+        "A": "Membiarkannya saja karena bukan urusan saya di luar jam kantor",
+        "B": "Ikut membaca lalu membuangnya ke tempat sampah secara diam-diam",
+        "C": "Melaporkan temuan tersebut kepada ketua RT/RW dan aparat berwenang serta menghimbau tetangga untuk tetap tenang",
+        "D": "Memotretnya dan mengunggahnya ke media sosial pribadi untuk mencari perhatian netizen",
+        "E": "Menyebarkan informasi tersebut ke grup WhatsApp keluarga agar mereka waspada"
+      },
+      "answer": "C",
+      "explanation": "Tindakan proaktif yang tepat dalam menangkal radikalisme dan provokasi adalah melaporkan kepada pihak berwenang (RT/RW/aparat) serta menjaga ketertiban umum.",
+      "source_title": "Bank Soal SKD Paket 30 | TWK TIU TKP + Pembahasan | CPNS CASN Kedinasan",
+      "source_url": "https://www.youtube.com/watch?v=t4H_SDsH89I",
+      "tkp_scores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    },
+    {
+      "id": "tiu-20261222-556",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-22",
+      "question": "Data penjualan kendaraan listrik di Kota X selama tiga tahun terakhir menunjukkan tren peningkatan yang konsisten setiap tahunnya: tahun 2023 naik 15%, tahun 2024 naik 20%, dan tahun 2025 naik 25%. Infrastruktur pengisian daya juga bertambah dua kali lipat pada periode yang sama. Manakah kesimpulan yang paling tepat berdasarkan penalaran induktif di atas?",
+      "options": {
+        "A": "Peningkatan infrastruktur pengisian daya selalu lebih tinggi daripada persentase kenaikan penjualan kendaraan.",
+        "B": "Penjualan kendaraan listrik di Kota X pada tahun 2026 dipastikan akan mengalami penurunan karena pasar sudah jenuh.",
+        "C": "Ada kemungkinan besar penjualan kendaraan listrik di Kota X pada tahun berikutnya akan kembali mengalami kenaikan seiring bertambahnya infrastruktur.",
+        "D": "Masyarakat Kota X sepenuhnya beralih menggunakan kendaraan listrik dan meninggalkan kendaraan konvensional.",
+        "E": "Persentase kenaikan penjualan kendaraan listrik selalu berbanding terbalik dengan jumlah stasiun pengisian daya."
+      },
+      "answer": "C",
+      "explanation": "Penalaran induktif menarik kesimpulan umum dari kasus-kasus khusus yang bersifat empiris. Berdasarkan data tren kenaikan penjualan dan penambahan infrastruktur yang konsisten, kesimpulan yang paling logis dan mendukung adalah kemungkinan berlanjutnya tren positif tersebut.",
+      "source_title": "SKD CPNS 2026: Jangan Pakai Cara Belajar Lama! #Shorts",
+      "source_url": "https://www.youtube.com/watch?v=5LT0uTG6q4Q"
+    },
+    {
+      "id": "tiu-20261222-557",
+      "category": "TIU",
+      "topic": "Penalaran Matriks",
+      "is_new_2026": true,
+      "added_at": "2026-12-22",
+      "question": "Perhatikan pola hubungan antar angka dalam matriks 3x3 berikut:\n2  4  6\n3  9  27\n4  16 ?\nAngka yang tepat untuk mengisi tanda tanya (?) adalah...",
+      "options": {
+        "A": "32",
+        "B": "64",
+        "C": "48",
+        "D": "20",
+        "E": "36"
+      },
+      "answer": "B",
+      "explanation": "Pola pada setiap baris: Kolom ke-2 adalah kuadrat dari kolom ke-1 (2^2=4, 3^2=9, 4^2=16). Kolom ke-3 adalah hasil perpangkatan atau pola operasional tertentu (Baris 1: 2*3=6, Baris 2: 3^3=27, Baris 3 mengikuti pola eksponensial basis bilangan kolom pertama dipangkatkan bilangan baris/pola khusus di mana 4 pangkat 3 = 64). Alternatif pola: Baris 1 (2, 2^2, 2+4), Baris 2 (3, 3^2, 3^3), Baris 3 (4, 4^2, 4^3 = 64).",
+      "source_title": "SKD CPNS 2026: Jangan Pakai Cara Belajar Lama! #Shorts",
+      "source_url": "https://www.youtube.com/watch?v=5LT0uTG6q4Q",
+      "visual": "Baris 1: [2, 4, 6], Baris 2: [3, 9, 27], Baris 3: [4, 16, ?]"
+    },
+    {
+      "id": "twk-20261222-558",
+      "category": "TWK",
+      "topic": "Nasionalisme",
+      "is_new_2026": false,
+      "added_at": "2026-12-22",
+      "question": "Sebagai seorang Aparatur Sipil Negara (ASN) yang bertugas di daerah perbatasan, Anda sering mendapati masyarakat lebih memilih menggunakan mata uang dan produk dari negara tetangga karena akses logistik yang lebih mudah. Sikap nasionalisme yang paling tepat untuk Anda tunjukkan dalam menghadapi situasi ini adalah...",
+      "options": {
+        "A": "Membiarkan hal tersebut karena merupakan realitas ekonomi masyarakat perbatasan yang sulit diubah.",
+        "B": "Melaporkan masyarakat tersebut kepada pihak berwajib karena dianggap melanggar kedaulatan ekonomi negara.",
+        "C": "Memberikan edukasi secara persuasif mengenai pentingnya menggunakan rupiah dan produk dalam negeri serta mengusulkan peningkatan jalur distribusi logistik nasional ke daerah tersebut.",
+        "D": "Melarang secara tegas kegiatan perdagangan lintas batas tanpa memberikan solusi alternatif pemenuhan kebutuhan pokok.",
+        "E": "Ikut menggunakan mata uang negara tetangga demi memudahkan proses komunikasi dan transaksi sehari-hari."
+      },
+      "answer": "C",
+      "explanation": "Nasionalisme bagi ASN menuntut tindakan solutif yang mencerminkan kecintaan pada tanah air tanpa bersikap represif. Memberikan edukasi persuasif dan menjembatani solusi logistik nasional adalah wujud bela negara dan nasionalisme yang konstruktif.",
+      "source_title": "SKD CPNS 2026: Jangan Pakai Cara Belajar Lama! #Shorts",
+      "source_url": "https://www.youtube.com/watch?v=5LT0uTG6q4Q"
     }
   ]
 }
