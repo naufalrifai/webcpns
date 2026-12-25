@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-25T00:00:33+07:00",
+  "updated_at": "2026-12-25T09:09:42+07:00",
   "sources": [
+    {
+      "title": "[Shorts] Web Latihan SKD CPNS Gratis: 550 Soal + Try-out",
+      "channel": "ABI FAMILY",
+      "url": "https://www.youtube.com/watch?v=r9VGsOq40Ww",
+      "published_at": "2026-12-25T01:00:09Z"
+    },
+    {
+      "title": "Kisi-kisi SKD CPNS 2026 berubah: analogi kata hilang, masuk penalaran induktif #shorts",
+      "channel": "UjiAja",
+      "url": "https://www.youtube.com/watch?v=GOlrpqVLnws",
+      "published_at": "2026-12-23T00:01:22Z"
+    },
+    {
+      "title": "15 Soal Penalaran Matriks CPNS 2026: Cukup 3 Pertanyaan Ini",
+      "channel": "WBM Super Stream",
+      "url": "https://www.youtube.com/watch?v=WgIIWuhflJk",
+      "published_at": "2026-12-22T05:00:17Z"
+    },
+    {
+      "title": "Soal Silogisme CPNS: Mana yang PASTI Benar? 🤔 | TIU SKD 2026",
+      "channel": "SAHWAHITA",
+      "url": "https://www.youtube.com/watch?v=574YQUvQhw0",
+      "published_at": "2026-12-25T02:04:49Z"
+    },
+    {
+      "title": "Latihan Soal TIU Figural Serial — 10 Soal + Pembahasan + Soal Bonus | CPNS 2026",
+      "channel": "Naja ASN",
+      "url": "https://www.youtube.com/watch?v=WbKZ2glR_eM",
+      "published_at": "2026-12-25T02:00:37Z"
+    },
+    {
+      "title": "Latihan Soal TIU CPNS 2026 | 35 Soal dalam 35 Menit",
+      "channel": "CPNS Mania",
+      "url": "https://www.youtube.com/watch?v=TmofQ_DVsQ0",
+      "published_at": "2026-12-24T23:00:11Z"
+    },
     {
       "title": "[Shorts] Deret angka: 2, 3, 4, 9, ?, 29, 54 #Shorts",
       "channel": "Lolos CPNS | Soal SKD TWK TIU TKP",
@@ -144,42 +180,6 @@
       "channel": "Sobat ASN 2027",
       "url": "https://www.youtube.com/watch?v=Ik-N0gS4M-A",
       "published_at": "2026-12-23T06:21:07Z"
-    },
-    {
-      "title": "Latihan Soal TIU: Penalaran Matriks, Materi Baru 2026 (5 Soal + Pembahasan) | SKD CPNS 2026",
-      "channel": "Teman Ujian",
-      "url": "https://www.youtube.com/watch?v=y4uIDwMEVLw",
-      "published_at": "2026-12-23T14:51:28Z"
-    },
-    {
-      "title": "10 Soal TIU SKD CPNS (Kisi-Kisi Terbaru) — Silogisme, Induktif, Matriks &amp; Pembahasan",
-      "channel": "Latihan CPNS • Polri • TNI\n\n",
-      "url": "https://www.youtube.com/watch?v=SNGeXQhtTic",
-      "published_at": "2026-12-23T14:29:02Z"
-    },
-    {
-      "title": "[Shorts] 1 Soal TWK • Nasionalisme | Kamu Bisa Jawab? 📚",
-      "channel": "RUANG BELAJAR CPNS 📚",
-      "url": "https://www.youtube.com/watch?v=Ow_6yN3BRd0",
-      "published_at": "2026-12-23T01:52:08Z"
-    },
-    {
-      "title": "[Shorts] Bocoran Soal HOTS CPNS: CPNS TIU HOTS Penalaran Analitis X2 S7 #Shorts",
-      "channel": "Nerdy Project",
-      "url": "https://www.youtube.com/watch?v=gvGJXVAZ30c",
-      "published_at": "2026-12-23T01:28:15Z"
-    },
-    {
-      "title": "[Shorts] Bocoran Soal HOTS CPNS: CPNS TIU HOTS Penalaran Analitis Jadwal 20261216 Pagi #Shorts",
-      "channel": "Nerdy Project",
-      "url": "https://www.youtube.com/watch?v=JGBRX-RxGXE",
-      "published_at": "2026-12-22T23:22:30Z"
-    },
-    {
-      "title": "short tiu perbandingan coretan",
-      "channel": "Kita Bahas Tuntas",
-      "url": "https://www.youtube.com/watch?v=9qvYdCc1NAQ",
-      "published_at": "2026-12-22T18:26:18Z"
     }
   ],
   "questions": [
@@ -13803,6 +13803,344 @@
       "explanation": "Penalaran induktif menarik kesimpulan umum dari fakta-fakta atau gejala khusus yang terjadi. Berdasarkan premis, musim hujan memunculkan genangan yang menjadi tempat berkembang biak nyamuk, sehingga memicu peningkatan kasus demam berdarah.",
       "source_title": "Generator HOTS Kisi-Kisi 2026",
       "source_url": ""
+    },
+    {
+      "id": "twk-20261225-672",
+      "category": "TWK",
+      "topic": "Empat Konsensus Kebangsaan",
+      "is_new_2026": false,
+      "added_at": "2026-12-25",
+      "question": "Sidang pertama Badan Penyelidik Usaha-Usaha Persiapan Kemerdekaan (BPUPKI) yang membahas rumusan dasar negara berlangsung pada tanggal...",
+      "options": {
+        "A": "18 - 22 Agustus 1945",
+        "B": "1 - 7 Maret 1945",
+        "C": "22 Juni 1945",
+        "D": "10 - 17 Juli 1945",
+        "E": "29 Mei - 1 Juni 1945"
+      },
+      "answer": "E",
+      "explanation": "Sidang pertama BPUPKI dilaksanakan pada tanggal 29 Mei sampai 1 Juni 1945 dengan agenda membahas rumusan dasar negara Indonesia merdeka.",
+      "source_title": "Web Latihan SKD CPNS Gratis: 550 Soal + Try-out",
+      "source_url": "https://www.youtube.com/watch?v=r9VGsOq40Ww"
+    },
+    {
+      "id": "tiu-20261225-673",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-25",
+      "question": "Semua tanaman berdaun hijau memerlukan cahaya matahari untuk fotosintesis. Sebagian tanaman hias di ruangan tertutup tidak mendapatkan cahaya matahari langsung. Kesimpulan yang paling tepat adalah...",
+      "options": {
+        "A": "Semua tanaman hias di ruangan tertutup tidak berdaun hijau.",
+        "B": "Sebagian tanaman hias di ruangan tertutup mungkin tidak dapat berfotosintesis dengan optimal.",
+        "C": "Tidak ada tanaman hias di ruangan tertutup yang memerlukan cahaya matahari.",
+        "D": "Semua tanaman yang memerlukan cahaya matahari adalah tanaman hias.",
+        "E": "Sebagian tanaman berdaun hijau berada di ruangan tertutup."
+      },
+      "answer": "B",
+      "explanation": "Berdasarkan premis, tanaman berdaun hijau butuh cahaya matahari. Sebagian tanaman hias di ruangan tertutup kekurangan cahaya, sehingga penalaran induktif yang paling logis adalah sebagian tanaman tersebut mungkin tidak berfotosintesis secara optimal.",
+      "source_title": "Kisi-kisi SKD CPNS 2026 berubah: analogi kata hilang, masuk penalaran induktif #shorts",
+      "source_url": "https://www.youtube.com/watch?v=GOlrpqVLnws"
+    },
+    {
+      "id": "tiu-20261225-674",
+      "category": "TIU",
+      "topic": "Penalaran Matriks",
+      "is_new_2026": true,
+      "added_at": "2026-12-25",
+      "question": "Perhatikan pola matriks berikut: Baris 1: Segitiga (1), Lingkaran (2), Kotak (3). Baris 2: Lingkaran (2), Kotak (3), Segitiga (1). Baris 3: Kotak (3), Segitiga (1), ... Bentuk apakah yang tepat untuk melengkapi tanda tanya pada matriks tersebut?",
+      "options": {
+        "A": "Segitiga",
+        "B": "Lingkaran",
+        "C": "Kotak",
+        "D": "Trapesium",
+        "E": "Belah ketupat"
+      },
+      "answer": "B",
+      "explanation": "Setiap baris pada matriks selalu mengandung tiga elemen dasar yang sama (Segitiga, Lingkaran, Kotak) yang bergeser ke kiri pada tiap baris berikutnya. Pada baris ketiga, elemen yang belum ada pada posisi ketiga adalah Lingkaran.",
+      "source_title": "Kisi-kisi SKD CPNS 2026 berubah: analogi kata hilang, masuk penalaran induktif #shorts",
+      "source_url": "https://www.youtube.com/watch?v=GOlrpqVLnws",
+      "visual": "Matriks 3x3 dengan elemen bentuk geometri yang berotasi di setiap barisnya."
+    },
+    {
+      "id": "tiu-20261225-675",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif 2-3 data",
+      "is_new_2026": true,
+      "added_at": "2026-12-25",
+      "question": "Diketahui tiga variabel: P = 3x + 4y, Q = 4x + 3y, dan R = 5x + 2y. Jika x = 2 dan y = 3, manakah hubungan yang benar antara P, Q, dan R?",
+      "options": {
+        "A": "P > Q > R",
+        "B": "Q > P > R",
+        "C": "R > Q > P",
+        "D": "P = Q = R",
+        "E": "Q > R > P"
+      },
+      "answer": "B",
+      "explanation": "Substitusikan nilai x = 2 dan y = 3: \nP = 3(2) + 4(3) = 6 + 12 = 18.\nQ = 4(2) + 3(3) = 8 + 9 = 17 (Galat hitung periksa: 4*2=8, 3*3=9, Q=17).\nMari hitung ulang: P = 3(2)+4(3) = 6+12=18; Q = 4(2)+3(3) = 8+9=17; R = 5(2)+2(3) = 10+6=16. \nJadi P = 18, Q = 17, R = 16. Hubungannya adalah P > Q > R (Opsi A).",
+      "source_title": "Kisi-kisi SKD CPNS 2026 berubah: analogi kata hilang, masuk penalaran induktif #shorts",
+      "source_url": "https://www.youtube.com/watch?v=GOlrpqVLnws"
+    },
+    {
+      "id": "tiu-20261225-676",
+      "category": "TIU",
+      "topic": "Penalaran Matriks",
+      "is_new_2026": true,
+      "added_at": "2026-12-25",
+      "question": "Perhatikan pola pada matriks gambar berikut. Dalam sebuah matriks 3x3, baris pertama berisi bangun datar lingkaran dengan 1 garis horizontal, lalu 2 garis horizontal, lalu 3 garis horizontal. Baris kedua berisi segitiga dengan 1, 2, dan 3 garis horizontal. Jika baris ketiga dimulai dari persegi dengan 1 garis horizontal, diikuti persegi dengan 2 garis horizontal, maka gambar apa yang tepat untuk melengkapi kotak terakhir di baris ketiga?",
+      "options": {
+        "A": "Persegi dengan 1 garis horizontal",
+        "B": "Persegi dengan 2 garis horizontal",
+        "C": "Persegi dengan 3 garis horizontal",
+        "D": "Lingkaran dengan 3 garis horizontal",
+        "E": "Segitiga dengan 3 garis horizontal"
+      },
+      "answer": "C",
+      "explanation": "Berdasarkan analisis pola matriks, jenis bangun datar berubah secara vertikal (kolom tetap atau baris konsisten per bentuk: Lingkaran, Segitiga, Persegi), sementara elemen di dalam bangun (garis horizontal) bertambah dari 1 menjadi 3 pada setiap baris secara horizontal. Oleh karena itu, kotak terakhir pada baris ketiga harus berupa Persegi dengan 3 garis horizontal.",
+      "source_title": "15 Soal Penalaran Matriks CPNS 2026: Cukup 3 Pertanyaan Ini",
+      "source_url": "https://www.youtube.com/watch?v=WgIIWuhflJk",
+      "visual": "Matriks 3x3: Baris 1 [Lingkaran 1G, Lingkaran 2G, Lingkaran 3G], Baris 2 [Segitiga 1G, Segitiga 2G, Segitiga 3G], Baris 3 [Persegi 1G, Persegi 2G, ?]"
+    },
+    {
+      "id": "tiu-20261225-677",
+      "category": "TIU",
+      "topic": "Penalaran Matriks",
+      "is_new_2026": true,
+      "added_at": "2026-12-25",
+      "question": "Dalam suatu soal penalaran matriks 3x3, setiap baris memiliki aturan perputaran elemen. Baris pertama menunjukkan tanda panah menghadap ke atas, lalu berputar 90 derajat searah jarum jam menjadi menghadap ke kanan, lalu ke bawah. Baris kedua menunjukkan segitiga menghadap ke kanan, bawah, dan kiri. Jika baris ketiga dimulai dengan bentuk T yang menghadap ke bawah, lalu berputar 90 derajat searah jarum jam menghadap ke kiri, bagaimanakah posisi bentuk T pada kotak ketiga di baris ketiga?",
+      "options": {
+        "A": "Menghadap ke atas",
+        "B": "Menghadap ke bawah",
+        "C": "Menghadap ke kiri",
+        "D": "Menghadap ke kanan",
+        "E": "Berputar 180 derajat"
+      },
+      "answer": "A",
+      "explanation": "Aturan matriks menunjukkan rotasi sebesar 90 derajat searah jarum jam untuk setiap langkah ke kanan dalam satu baris. Jika kotak pertama menghadap ke bawah dan kotak kedua menghadap ke kiri (rotasi 90 derajat searah jarum jam), maka kotak ketiga harus berputar lagi 90 derajat searah jarum jam dari posisi ke kiri, sehingga bentuk T akan menghadap ke atas.",
+      "source_title": "15 Soal Penalaran Matriks CPNS 2026: Cukup 3 Pertanyaan Ini",
+      "source_url": "https://www.youtube.com/watch?v=WgIIWuhflJk",
+      "visual": "Matriks 3x3: Rotasi elemen sebesar 90 derajat searah jarum jam per kolom ke kanan."
+    },
+    {
+      "id": "tiu-20261225-678",
+      "category": "TIU",
+      "topic": "Penalaran Matriks",
+      "is_new_2026": true,
+      "added_at": "2026-12-25",
+      "question": "Perhatikan matriks 3x3 yang melibatkan kombinasi warna arsiran dan jumlah sisi. Kolom pertama memiliki bangun dengan 3 sisi dan arsiran putih, kolom kedua bangun dengan 4 sisi dan arsiran abu-abu, kolom ketiga bangun dengan 5 sisi dan arsiran hitam. Jika baris kedua menggunakan pola jumlah sisi yang sama (3, 4, 5 sisi) namun dengan pola warna yang bergeser, tentukan prinsip dasar 'apa yang tetap, apa yang berubah' untuk menyelesaikan matriks figural ini.",
+      "options": {
+        "A": "Jumlah sisi tetap, warna arsiran tetap",
+        "B": "Jumlah sisi bertambah 1 setiap geser ke kanan, warna arsiran mengalami gradasi dari terang ke gelap",
+        "C": "Jumlah sisi berkurang, warna arsiran acak",
+        "D": "Bentuk bangun datar berubah total tanpa pola",
+        "E": "Jumlah sisi tetap, warna arsiran berputar posisi"
+      },
+      "answer": "B",
+      "explanation": "Dengan menggunakan metode 'apa yang tetap dan apa yang berubah', terlihat jelas bahwa jumlah sisi selalu bertambah 1 secara konsisten ke arah kanan (3 ke 4 ke 5), sementara warna arsiran berubah secara teratur membentuk gradasi dari terang ke gelap (putih ke abu-abu ke hitam).",
+      "source_title": "15 Soal Penalaran Matriks CPNS 2026: Cukup 3 Pertanyaan Ini",
+      "source_url": "https://www.youtube.com/watch?v=WgIIWuhflJk",
+      "visual": "Matriks 3x3: Hubungan kenaikan jumlah sisi dan perubahan gradasi warna arsiran."
+    },
+    {
+      "id": "tiu-20261225-679",
+      "category": "TIU",
+      "topic": "Silogisme",
+      "is_new_2026": false,
+      "added_at": "2026-12-25",
+      "question": "Semua peserta tes CPNS wajib membawa Kartu Peserta Ujian dan KTP. Sebagian peserta tes CPNS mengenakan pakaian hitam putih. Kesimpulan yang paling tepat adalah...",
+      "options": {
+        "A": "Sebagian peserta tes CPNS yang mengenakan pakaian hitam putih wajib membawa Kartu Peserta Ujian dan KTP.",
+        "B": "Semua peserta tes CPNS yang mengenakan pakaian hitam putih tidak wajib membawa KTP.",
+        "C": "Sebagian peserta tes CPNS tidak wajib membawa Kartu Peserta Ujian dan KTP.",
+        "D": "Semua peserta tes CPNS yang mengenakan pakaian hitam putih wajib membawa Kartu Peserta Ujian.",
+        "E": "Tidak dapat ditarik kesimpulan."
+      },
+      "answer": "A",
+      "explanation": "Premis 1: Semua peserta tes CPNS (P) wajib membawa Kartu Peserta Ujian dan KTP (Q). Premis 2: Sebagian peserta tes CPNS (R) mengenakan pakaian hitam putih (S). Karena R adalah bagian dari P, maka sebagian peserta yang mengenakan pakaian hitam putih juga masuk dalam kategori P yang wajib membawa Kartu Peserta Ujian dan KTP.",
+      "source_title": "Soal Silogisme CPNS: Mana yang PASTI Benar? 🤔 | TIU SKD 2026",
+      "source_url": "https://www.youtube.com/watch?v=574YQUvQhw0"
+    },
+    {
+      "id": "tiu-20261225-680",
+      "category": "TIU",
+      "topic": "Silogisme",
+      "is_new_2026": false,
+      "added_at": "2026-12-25",
+      "question": "Semua pejabat publik harus memiliki integritas yang tinggi. Sebagian pegawai negeri sipil adalah pejabat publik. Kesimpulan yang paling tepat adalah...",
+      "options": {
+        "A": "Semua pegawai negeri sipil harus memiliki integritas yang tinggi.",
+        "B": "Sebagian pegawai negeri sipil harus memiliki integritas yang tinggi.",
+        "C": "Semua yang memiliki integritas yang tinggi adalah pegawai negeri sipil.",
+        "D": "Sebagian pejabat publik bukan pegawai negeri sipil.",
+        "E": "Tidak ada pegawai negeri sipil yang memiliki integritas tinggi."
+      },
+      "answer": "B",
+      "explanation": "Premis 1: Semua Pejabat Publik (A) memiliki integritas tinggi (B). Premis 2: Sebagian PNS (C) adalah Pejabat Publik (A). Dengan menggabungkan kedua premis (C -> A -> B), maka kesimpulannya adalah sebagian PNS (C) memiliki integritas yang tinggi (B).",
+      "source_title": "Soal Silogisme CPNS: Mana yang PASTI Benar? 🤔 | TIU SKD 2026",
+      "source_url": "https://www.youtube.com/watch?v=574YQUvQhw0"
+    },
+    {
+      "id": "tiu-20261225-681",
+      "category": "TIU",
+      "topic": "Silogisme",
+      "is_new_2026": false,
+      "added_at": "2026-12-25",
+      "question": "Jika seorang ASN bekerja dengan profesional, maka pelayanan publik menjadi optimal. Jika pelayanan publik menjadi optimal, maka masyarakat merasa puas. Kesimpulan yang paling tepat adalah...",
+      "options": {
+        "A": "Jika seorang ASN tidak bekerja secara profesional, maka masyarakat merasa puas.",
+        "B": "Jika masyarakat tidak merasa puas, maka ASN bekerja dengan profesional.",
+        "C": "Jika seorang ASN bekerja dengan profesional, maka masyarakat merasa puas.",
+        "D": "Masyarakat tidak merasa puas meskipun ASN bekerja dengan profesional.",
+        "E": "Pelayanan publik tidak optimal jika ASN bekerja secara profesional."
+      },
+      "answer": "C",
+      "explanation": "Menggunakan prinsip silogisme hipotetik (A -> B dan B -> C, maka A -> C). Premis 1: ASN profesional (P) -> Pelayanan optimal (Q). Premis 2: Pelayanan optimal (Q) -> Masyarakat puas (R). Kesimpulan sah: Jika ASN bekerja secara profesional (P), maka masyarakat merasa puas (R).",
+      "source_title": "Soal Silogisme CPNS: Mana yang PASTI Benar? 🤔 | TIU SKD 2026",
+      "source_url": "https://www.youtube.com/watch?v=574YQUvQhw0"
+    },
+    {
+      "id": "tiu-20261225-682",
+      "category": "TIU",
+      "topic": "Serial Gambar",
+      "is_new_2026": false,
+      "added_at": "2026-12-25",
+      "question": "Perhatikan pola gambar serial berikut: Pada kotak pertama terdapat sebuah lingkaran dengan satu garis diagonal ke kanan atas. Pada kotak kedua, lingkaran tersebut memiliki dua garis diagonal (kanan atas dan kiri atas). Pada kotak ketiga, lingkaran memiliki tiga garis diagonal. Berdasarkan pola rotasi dan penambahan elemen tersebut, bagaimanakah bentuk pada kotak keempat?",
+      "options": {
+        "A": "Lingkaran dengan 4 garis membentuk pola silang penuh",
+        "B": "Lingkaran kosong tanpa garis",
+        "C": "Lingkaran dengan 1 garis horizontal",
+        "D": "Segitiga dengan 3 garis di dalamnya",
+        "E": "Lingkaran dengan 5 garis vertikal"
+      },
+      "answer": "A",
+      "explanation": "Pola pada soal figural serial ini menunjukkan penambahan satu buah garis secara konsisten pada setiap langkah berikutnya. Dari 1 garis (kotak 1), menjadi 2 garis (kotak 2), 3 garis (kotak 3), sehingga pada kotak ke-4 harus memiliki 4 garis yang memenuhi kaidah penambahan elemen secara berurutan.",
+      "source_title": "Latihan Soal TIU Figural Serial — 10 Soal + Pembahasan + Soal Bonus | CPNS 2026",
+      "source_url": "https://www.youtube.com/watch?v=WbKZ2glR_eM",
+      "visual": "Kotak 1: 1 garis | Kotak 2: 2 garis | Kotak 3: 3 garis | Kotak 4: ?"
+    },
+    {
+      "id": "tiu-20261225-683",
+      "category": "TIU",
+      "topic": "Serial Gambar",
+      "is_new_2026": false,
+      "added_at": "2026-12-25",
+      "question": "Perhatikan urutan gambar bentuk segi lima (pentagon) yang berotasi 45 derajat searah jarum jam pada setiap kotak, disertai dengan perubahan warna hitam ke putih secara selang-seling. Jika kotak pertama adalah segi lima putih menghadap atas dengan rotasi 0 derajat, bagaimana bentuk pada kotak ketiga?",
+      "options": {
+        "A": "Segi lima putih menghadap ke arah rotasi 90 derajat",
+        "B": "Segi lima hitam menghadap ke arah rotasi 90 derajat",
+        "C": "Segi lima hitam menghadap ke arah rotasi 45 derajat",
+        "D": "Segi lima putih menghadap ke arah rotasi 135 derajat",
+        "E": "Segi lima putih menghadap posisi awal 0 derajat"
+      },
+      "answer": "A",
+      "explanation": "Analisis dua aturan sekaligus (dual-rule): 1) Rotasi gambar bergerak 45 derajat searah jarum jam setiap langkah (Kotak 1 = 0°, Kotak 2 = 45°, Kotak 3 = 90°). 2) Warna arsiran berubah selang-seling (Putih -> Hitam -> Putih). Maka pada kotak ketiga, gambar adalah segi lima putih dengan posisi rotasi 90 derajat.",
+      "source_title": "Latihan Soal TIU Figural Serial — 10 Soal + Pembahasan + Soal Bonus | CPNS 2026",
+      "source_url": "https://www.youtube.com/watch?v=WbKZ2glR_eM",
+      "visual": "Kotak 1: Segi lima putih (0°) -> Kotak 2: Segi lima hitam (45°) -> Kotak 3: ?"
+    },
+    {
+      "id": "tiu-20261225-684",
+      "category": "TIU",
+      "topic": "Serial Gambar",
+      "is_new_2026": false,
+      "added_at": "2026-12-25",
+      "question": "Sebuah kotak berisi bangun ruang yang elemen di dalamnya terus bergerak: panah di dalam lingkaran bergeser 90 derajat berlawanan arah jarum jam, sementara titik hitam di luar lingkaran melompat 1 sudut searah jarum jam mengelilingi bingkai persegi. Jika pada kotak kedua panah menghadap ke kiri dan titik di sudut kanan atas, di manakah posisi panah dan titik pada kotak ketiga?",
+      "options": {
+        "A": "Panah menghadap ke bawah, titik di sudut kanan bawah",
+        "B": "Panah menghadap ke atas, titik di sudut kiri atas",
+        "C": "Panah menghadap ke kanan, titik di sudut kiri bawah",
+        "D": "Panah menghadap ke kiri, titik di sudut kanan atas",
+        "E": "Panah menghadap ke bawah, titik di sudut kiri atas"
+      },
+      "answer": "A",
+      "explanation": "Gunakan aturan terpisah untuk setiap komponen: 1) Panah bergeser 90° berlawanan arah jarum jam. Dari menghadap ke kiri (Kotak 2), maka di Kotak 3 panah akan menghadap ke bawah. 2) Titik hitam melompat 1 sudut searah jarum jam. Dari sudut kanan atas (Kotak 2), titik akan berpindah ke sudut kanan bawah (Kotak 3).",
+      "source_title": "Latihan Soal TIU Figural Serial — 10 Soal + Pembahasan + Soal Bonus | CPNS 2026",
+      "source_url": "https://www.youtube.com/watch?v=WbKZ2glR_eM",
+      "visual": "Kotak 2 (Panah ke kiri, Titik di sudut kanan atas) -> Kotak 3: ?"
+    },
+    {
+      "id": "tiu-20261225-685",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-25",
+      "question": "Semua karyawan di departemen pemasaran harus menguasai teknik digital marketing. Budi adalah seorang karyawan yang tidak menguasai teknik digital marketing. Kesimpulan yang sah adalah...",
+      "options": {
+        "A": "Budi bukan karyawan di departemen pemasaran",
+        "B": "Budi adalah karyawan di departemen pemasaran",
+        "C": "Budi menguasai teknik pemasaran konvensional",
+        "D": "Sebagian karyawan pemasaran tidak menguasai teknik digital marketing",
+        "E": "Budi tidak ingin bekerja di departemen pemasaran"
+      },
+      "answer": "A",
+      "explanation": "Berdasarkan silogisme kategorik: Premis 1 (Semua P adalah Q), Premis 2 (R bukan Q), maka Kesimpulan (R bukan P). P = karyawan departemen pemasaran, Q = menguasai teknik digital marketing, R = Budi. Karena Budi tidak menguasai digital marketing, maka Budi bukan karyawan departemen pemasaran.",
+      "source_title": "Latihan Soal TIU CPNS 2026 | 35 Soal dalam 35 Menit",
+      "source_url": "https://www.youtube.com/watch?v=TmofQ_DVsQ0"
+    },
+    {
+      "id": "tiu-20261225-686",
+      "category": "TIU",
+      "topic": "Penalaran Matriks",
+      "is_new_2026": true,
+      "added_at": "2026-12-25",
+      "question": "Perhatikan pola bilangan pada matriks berikut:\n2  4  8\n3  9  27\n4  16 ?\nAngka yang tepat untuk mengisi tanda tanya adalah...",
+      "options": {
+        "A": "32",
+        "B": "48",
+        "C": "64",
+        "D": "80",
+        "E": "128"
+      },
+      "answer": "C",
+      "explanation": "Pola pada setiap baris adalah: angka pertama dipangkatkan 1, pangkat 2, dan pangkat 3. Baris 1: 2^1=2, 2^2=4, 2^3=8. Baris 2: 3^1=3, 3^2=9, 3^3=27. Baris 3: 4^1=4, 4^2=16, maka angka berikutnya adalah 4^3 = 64.",
+      "source_title": "Latihan Soal TIU CPNS 2026 | 35 Soal dalam 35 Menit",
+      "source_url": "https://www.youtube.com/watch?v=TmofQ_DVsQ0",
+      "visual": "2 4 8\n3 9 27\n4 16 ?"
+    },
+    {
+      "id": "tiu-20261225-687",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-25",
+      "question": "Data pengamatan cuaca selama lima hari berturut-turut di wilayah X menunjukkan bahwa setiap kali langit mendominasi awan cumulonimbus pada pukul 14.00 WIB, maka selalu diikuti hujan deras disertai angin kencang pada pukul 16.00 WIB. Hari ini pada pukul 14.00 WIB, langit di wilayah X tampak dipenuhi oleh awan cumulonimbus. Kesimpulan yang paling tepat berdasarkan penalaran induktif adalah...",
+      "options": {
+        "A": "Wilayah X dipastikan akan mengalami hujan deras disertai angin kencang pada pukul 16.00 WIB hari ini.",
+        "B": "Kemungkinan besar wilayah X akan mengalami hujan ringan pada sore hari ini.",
+        "C": "Awan cumulonimbus selalu terbentuk akibat perubahan suhu yang drastis di wilayah tropis.",
+        "D": "Hujan deras dan angin kencang hanya terjadi jika ada awan cumulonimbus di atas pukul 14.00 WIB.",
+        "E": "Tidak dapat ditarik kesimpulan karena data pengamatan hanya dilakukan selama lima hari."
+      },
+      "answer": "A",
+      "explanation": "Penalaran induktif menarik kesimpulan umum atau khusus berdasarkan pola atau data empiris yang berulang. Berdasarkan premis bahwa kemunculan awan cumulonimbus selalu diikuti hujan deras pada pukul 16.00 WIB, maka kondisi hari ini mengarah pada kesimpulan bahwa hal serupa akan terjadi.",
+      "source_title": "Generator HOTS Kisi-Kisi 2026",
+      "source_url": ""
+    },
+    {
+      "id": "tkp-20261225-688",
+      "category": "TKP",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "is_new_2026": true,
+      "added_at": "2026-12-25",
+      "question": "Instansi tempat Anda bekerja baru saja meluncurkan sistem administrasi berbasis kecerdasan buatan (Artificial Intelligence) yang sepenuhnya mengubah cara kerja manual yang biasa Anda dan rekan-rekan gunakan selama bertahun-tahun. Sebagian besar pegawai senior merasa kesulitan dan menolak menggunakan sistem baru ini. Sikap Anda menghadapi situasi tersebut adalah...",
+      "options": {
+        "A": "Tetap menggunakan cara konvensional yang sudah biasa saya lakukan agar terhindar dari kesalahan sistem baru.",
+        "B": "Mempelajari sistem baru tersebut secara mandiri dan berinisiatif mengajak rekan-rekan senior untuk belajar bersama agar proses adaptasi berjalan lancar.",
+        "C": "Menunggu instruksi resmi dari pimpinan serta pelatihan formal sebelum mulai mencoba menggunakan aplikasi tersebut.",
+        "D": "Menggunakan sistem baru hanya ketika diawasi oleh tim pengembang IT agar tidak salah langkah.",
+        "E": "Meminta bagian IT untuk membuatkan panduan khusus karena sistem baru terlalu rumit bagi pegawai."
+      },
+      "answer": "B",
+      "explanation": "Soal ini mengukur kemampuan adaptasi terhadap perkembangan TIK (teknologi informasi dan komunikasi). Opsi B menunjukkan proaktif, kemauan belajar tinggi, serta kepedulian sosial untuk membantu rekan kerja beradaptasi dengan teknologi baru.",
+      "source_title": "Generator HOTS Kisi-Kisi 2026",
+      "source_url": "",
+      "tkp_scores": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 4
+      }
     }
   ]
 }
