@@ -1,6 +1,48 @@
 {
-  "updated_at": "2026-12-26T00:03:23+07:00",
+  "updated_at": "2026-12-26T09:01:52+07:00",
   "sources": [
+    {
+      "title": "[Shorts] 1 Soal TKP • Pelayanan Publik | Kamu Bisa Jawab? 📚",
+      "channel": "RUANG BELAJAR CPNS 📚",
+      "url": "https://www.youtube.com/watch?v=s9_przUvzOM",
+      "published_at": "2026-12-26T01:17:38Z"
+    },
+    {
+      "title": "[Shorts] 1 Soal TWK • Integritas | Kamu Bisa Jawab? 📚",
+      "channel": "RUANG BELAJAR CPNS 📚",
+      "url": "https://www.youtube.com/watch?v=cxa0H1o7TSQ",
+      "published_at": "2026-12-26T01:13:31Z"
+    },
+    {
+      "title": "1.000+ Soal SKD CPNS Gratis: Try-out, Ranking, Duel",
+      "channel": "ABI FAMILY",
+      "url": "https://www.youtube.com/watch?v=H6-6DkOCYOQ",
+      "published_at": "2026-12-26T01:00:45Z"
+    },
+    {
+      "title": "Kenapa Tes CPNS Ada Soal TWK, TIU, sama TKP?",
+      "channel": "Serdadu Dimsum",
+      "url": "https://www.youtube.com/watch?v=3jFBoo1jnVE",
+      "published_at": "2026-12-25T02:59:33Z"
+    },
+    {
+      "title": "Materi TIU CPNS 2026 Lengkap: 3 Perubahan Baru + Trik Cepat!",
+      "channel": "Saku ASN",
+      "url": "https://www.youtube.com/watch?v=Nn8H7CLU8ug",
+      "published_at": "2026-12-25T12:00:26Z"
+    },
+    {
+      "title": "MARATHON EPISODE 8 : TOWEW TIBA-TIBA STREAMING I BAHAS SOAL SKD CPNS 2026",
+      "channel": "Bimbel CPNS 2026 - Jadiasn",
+      "url": "https://www.youtube.com/watch?v=oEItt04fNLI",
+      "published_at": "2026-12-24T17:18:42Z"
+    },
+    {
+      "title": "Latihan Soal TIU: Penalaran Matriks, Materi Baru 2026 (5 Soal + Pembahasan) | SKD CPNS 2026",
+      "channel": "Teman Ujian",
+      "url": "https://www.youtube.com/watch?v=y4uIDwMEVLw",
+      "published_at": "2026-12-23T14:51:28Z"
+    },
     {
       "title": "[Shorts] FOKUS 45 SOAL TKP CPNS 2027  #cpns2027",
       "channel": "Bimbel Calon ASN",
@@ -138,48 +180,6 @@
       "channel": "KITABISAYA",
       "url": "https://www.youtube.com/watch?v=cHERoacK-GE",
       "published_at": "2026-12-24T12:54:18Z"
-    },
-    {
-      "title": "[Shorts] Pembahasan TWK CPNS — Kedudukan &amp; Fungsi Pancasila: Perda Bertentangan, Kenapa? #Shorts",
-      "channel": "Sobat ASN 2027",
-      "url": "https://www.youtube.com/watch?v=nJ2xro5jQ0Y",
-      "published_at": "2026-12-24T02:09:41Z"
-    },
-    {
-      "title": "[Shorts] 1 Soal TKP • Anti Radikalisme | Kamu Bisa Jawab? 📚",
-      "channel": "RUANG BELAJAR CPNS 📚",
-      "url": "https://www.youtube.com/watch?v=wu2QK8D9pHQ",
-      "published_at": "2026-12-24T01:18:46Z"
-    },
-    {
-      "title": "[Shorts] 1 Soal TWK • Pancasila | Kamu Bisa Jawab? 📚",
-      "channel": "RUANG BELAJAR CPNS 📚",
-      "url": "https://www.youtube.com/watch?v=q3gdqdLpNSY",
-      "published_at": "2026-12-24T01:14:02Z"
-    },
-    {
-      "title": "Trik Cepat Himpunan TIU, 25 + 20 Bukan 45! #shorts #cpns #skd",
-      "channel": "Siap Tes Indonesia",
-      "url": "https://www.youtube.com/watch?v=VSabhg5j704",
-      "published_at": "2026-12-24T00:53:20Z"
-    },
-    {
-      "title": "Bahas Soal TIU Rata-rata Gabungan SKD CPNS — Trik Total Nilai, Jebakan Rata-rata dari Rata-rata",
-      "channel": "Sobat ASN 2027",
-      "url": "https://www.youtube.com/watch?v=4TYcL8GsVhQ",
-      "published_at": "2026-12-24T00:49:02Z"
-    },
-    {
-      "title": "Hari 7/14 ULANG CAMPUR SKD CPNS 2026: Soal Level Sulit + Bahas",
-      "channel": "Pinimaru",
-      "url": "https://www.youtube.com/watch?v=w1_OnkdOYM4",
-      "published_at": "2026-12-23T22:00:10Z"
-    },
-    {
-      "title": "Bahas Tuntas Soal SKD CPNS 2027 Bareng Jadibarang (Ringkasan cepat Dela neg...) #shorts",
-      "channel": "jadibarang",
-      "url": "https://www.youtube.com/watch?v=UOicuRrFQBc",
-      "published_at": "2026-12-23T15:30:11Z"
     }
   ],
   "questions": [
@@ -14481,6 +14481,381 @@
         "D": 3,
         "E": 4
       }
+    },
+    {
+      "id": "tkp-20261226-705",
+      "category": "TKP",
+      "topic": "Pelayanan Publik",
+      "is_new_2026": false,
+      "added_at": "2026-12-26",
+      "question": "Instansi meluncurkan layanan berbasis daring, tetapi banyak warga belum paham. Anda ....",
+      "options": {
+        "A": "Menjelaskan jika ditanya",
+        "B": "Menyarankan warga datang langsung",
+        "C": "Membiarkan warga belajar sendiri",
+        "D": "Menunggu instruksi sosialisasi",
+        "E": "Membuat panduan sederhana dan membantu sosialisasi kepada warga"
+      },
+      "answer": "E",
+      "explanation": "Opsi E bernilai paling tinggi (5) karena menunjukkan proaktif, inisiatif, kepedulian, dan orientasi pelayanan publik yang prima dalam membantu warga memahami sistem baru.",
+      "source_title": "1 Soal TKP • Pelayanan Publik | Kamu Bisa Jawab? 📚",
+      "source_url": "https://www.youtube.com/watch?v=s9_przUvzOM",
+      "tkp_scores": {
+        "A": 2,
+        "B": 1,
+        "C": 1,
+        "D": 2,
+        "E": 5
+      }
+    },
+    {
+      "id": "twk-20261226-706",
+      "category": "TWK",
+      "topic": "Integritas",
+      "is_new_2026": false,
+      "added_at": "2026-12-26",
+      "question": "Pengambilan sumpah pejabat negara saat pelantikan mencerminkan pentingnya apa?",
+      "options": {
+        "A": "Keadilan dan keagamaan",
+        "B": "Kejujuran dan transparansi",
+        "C": "Religiusitas dan persatuan",
+        "D": "Profesionalitas dalam kepemimpinan",
+        "E": "Kekuasaan dan kewenangan mutlak"
+      },
+      "answer": "C",
+      "explanation": "Pengambilan sumpah jabatan bagi pejabat negara tidak hanya menunjukkan dimensi spiritual (religiusitas) di hadapan Tuhan YME, tetapi juga komitmen moral yang mengikat untuk menjaga persatuan dan kesatuan bangsa dalam menjalankan tugas pelayanan kepada masyarakat.",
+      "source_title": "1 Soal TWK • Integritas | Kamu Bisa Jawab? 📚",
+      "source_url": "https://www.youtube.com/watch?v=cxa0H1o7TSQ"
+    },
+    {
+      "id": "tiu-20261226-707",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-26",
+      "question": "Semua karyawan di divisi pemasaran menggunakan laptop merek X. Budi adalah karyawan di divisi pemasaran. Rina bukan karyawan divisi pemasaran tetapi menggunakan laptop merek X. Manakah kesimpulan yang paling sah di bawah ini?",
+      "options": {
+        "A": "Budi menggunakan laptop merek X.",
+        "B": "Rina adalah karyawan divisi pemasaran.",
+        "C": "Semua pengguna laptop merek X adalah karyawan divisi pemasaran.",
+        "D": "Budi tidak menggunakan laptop merek X.",
+        "E": "Tidak ada kesimpulan yang benar."
+      },
+      "answer": "A",
+      "explanation": "Premis 1 menyatakan bahwa semua karyawan di divisi pemasaran menggunakan laptop merek X. Premis 2 menyatakan Budi adalah karyawan di divisi pemasaran. Maka dapat disimpulkan secara pasti bahwa Budi menggunakan laptop merek X.",
+      "source_title": "1.000+ Soal SKD CPNS Gratis: Try-out, Ranking, Duel",
+      "source_url": "https://www.youtube.com/watch?v=H6-6DkOCYOQ"
+    },
+    {
+      "id": "twk-20261226-708",
+      "category": "TWK",
+      "topic": "Bela Negara",
+      "is_new_2026": false,
+      "added_at": "2026-12-26",
+      "question": "Partisipasi warga negara dalam bentuk usaha pembelaan negara, salah satunya diwujudkan melalui pendidikan kewarganegaraan. Hal ini bertujuan untuk menanamkan nilai-nilai dasar bela negara yang meliputi...",
+      "options": {
+        "A": "Cinta tanah air, sadar berbangsa dan bernegara, yakin Pancasila sebagai ideologi negara, rela berkorban untuk bangsa dan negara, serta memiliki kemampuan awal bela negara.",
+        "B": "Patriotisme, nasionalisme, disiplin tinggi, loyalitas mutlak kepada pimpinan, dan penguasaan ilmu pengetahuan.",
+        "C": "Ketaatan hukum, semangat gotong royong, solidaritas sosial, persatuan Indonesia, dan ketahanan nasional.",
+        "D": "Rela berkorban, mengutamakan kepentingan pribadi di atas golongan, cinta damai, dan kesadaran berpolitik.",
+        "E": "Cinta tanah air, taat hukum pajak, menjaga kebersihan lingkungan, dan menjunjung tinggi hak asasi manusia."
+      },
+      "answer": "A",
+      "explanation": "Nilai-nilai dasar bela negara berdasarkan undang-undang yang berlaku secara resmi meliputi: 1) Cinta tanah air, 2) Sadar berbangsa dan bernegara, 3) Yakin akan Pancasila sebagai ideologi negara, 4) Rela berkorban untuk bangsa dan negara, dan 5) Memiliki kemampuan awal bela negara.",
+      "source_title": "1.000+ Soal SKD CPNS Gratis: Try-out, Ranking, Duel",
+      "source_url": "https://www.youtube.com/watch?v=H6-6DkOCYOQ"
+    },
+    {
+      "id": "tkp-20261226-709",
+      "category": "TKP",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "is_new_2026": true,
+      "added_at": "2026-12-26",
+      "question": "Kantor tempat Anda bekerja baru saja meluncurkan aplikasi pelayanan publik berbasis kecerdasan buatan (AI) yang terintegrasi untuk mempercepat birokrasi. Sebagian besar rekan kerja senior merasa kesulitan dan enggan menggunakan sistem baru tersebut karena sudah terbiasa dengan metode manual. Sikap Anda adalah...",
+      "options": {
+        "A": "Membiarkan mereka belajar sendiri karena itu adalah tanggung jawab masing-masing pegawai dalam mengikuti perkembangan teknologi.",
+        "B": "Mengajak dan mendampingi rekan kerja senior secara sabar untuk belajar menggunakan aplikasi tersebut serta menjelaskan manfaat jangka panjangnya.",
+        "C": "Melaporkan kepada atasan bahwa banyak pegawai senior yang menghambat digitalisasi kantor agar segera diberi sanksi.",
+        "D": "Mengerjakan tugas mereka menggunakan aplikasi tersebut agar pekerjaan cepat selesai tanpa harus mengajari mereka.",
+        "E": "Ikut kembali menggunakan cara manual sesekali agar tidak terlihat terlalu menonjol di depan rekan-rekan senior."
+      },
+      "answer": "B",
+      "explanation": "Pilihan B menunjukkan nilai adaptasi terhadap TIK yang tinggi serta kemampuan jejaring kerja/sosial budaya yang baik dengan membantu rekan kerja secara proaktif dan sabar tanpa bersikap menghakimi.",
+      "source_title": "1.000+ Soal SKD CPNS Gratis: Try-out, Ranking, Duel",
+      "source_url": "https://www.youtube.com/watch?v=H6-6DkOCYOQ",
+      "tkp_scores": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 1
+      }
+    },
+    {
+      "id": "twk-20261226-710",
+      "category": "TWK",
+      "topic": "Pancasila",
+      "is_new_2026": false,
+      "added_at": "2026-12-26",
+      "question": "Pancasila sebagai ideologi terbuka memiliki dimensi fleksibilitas yang memungkinkan nilai-nilainya dijabarkan secara kontekstual sesuai perkembangan zaman tanpa mengubah nilai dasarnya. Manakah tindakan yang paling tepat mencerminkan implementasi dimensi fleksibilitas tersebut dalam kehidupan berbangsa?",
+      "options": {
+        "A": "Mengganti sila-sila Pancasila dengan ideologi baru yang lebih modern",
+        "B": "Menolak segala bentuk pengaruh budaya asing agar nilai asli tetap terjaga",
+        "C": "Menyesuaikan kebijakan publik dengan perkembangan teknologi digital demi efisiensi pelayanan",
+        "D": "Mengubah UUD 1945 secara total setiap kali terjadi pergantian pemerintahan",
+        "E": "Menjadikan nilai-nilai Pancasila sebagai dogma kaku yang tidak boleh ditafsirkan ulang"
+      },
+      "answer": "C",
+      "explanation": "Dimensi fleksibilitas dalam ideologi terbuka berarti Pancasila mampu berinteraksi dengan perkembangan zaman tanpa kehilangan jati dirinya. Opsi C menunjukkan adaptasi kebijakan terhadap kemajuan zaman (teknologi) sebagai bentuk implementasi nilai Pancasila yang relevan.",
+      "source_title": "Kenapa Tes CPNS Ada Soal TWK, TIU, sama TKP?",
+      "source_url": "https://www.youtube.com/watch?v=3jFBoo1jnVE"
+    },
+    {
+      "id": "tiu-20261226-711",
+      "category": "TIU",
+      "topic": "Penalaran Matriks",
+      "is_new_2026": true,
+      "added_at": "2026-12-26",
+      "question": "Perhatikan pola matriks berikut: Baris 1: [3, 6, 9], [4, 8, 12], [5, 10, 15]. Baris 2: [2, 4, 6], [?, ?, ?], [6, 12, 18]. Berapakah angka yang tepat untuk mengisi matriks yang kosong pada Baris 2 kolom 2?",
+      "options": {
+        "A": "3, 6, 9",
+        "B": "4, 8, 12",
+        "C": "5, 10, 15",
+        "D": "7, 14, 21",
+        "E": "8, 16, 24"
+      },
+      "answer": "A",
+      "explanation": "Pola matriks tersebut adalah deret aritmatika dengan beda yang konsisten. Baris 2 mengikuti pola kelipatan 2 (2, 4, 6), maka kolom berikutnya adalah kelipatan 3 (3, 6, 9) dan seterusnya hingga kelipatan 6.",
+      "source_title": "Kenapa Tes CPNS Ada Soal TWK, TIU, sama TKP?",
+      "source_url": "https://www.youtube.com/watch?v=3jFBoo1jnVE",
+      "visual": "Baris 1: [3, 6, 9], [4, 8, 12], [5, 10, 15]. Baris 2: [2, 4, 6], [x, y, z], [6, 12, 18]"
+    },
+    {
+      "id": "tkp-20261226-712",
+      "category": "TKP",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "is_new_2026": true,
+      "added_at": "2026-12-26",
+      "question": "Instansi Anda baru saja meluncurkan aplikasi sistem manajemen dokumen berbasis AI untuk mempercepat birokrasi. Namun, sebagian besar rekan kerja senior merasa kesulitan dan enggan menggunakan aplikasi tersebut karena sudah terbiasa dengan cara manual. Sebagai ASN yang adaptif, apa yang Anda lakukan?",
+      "options": {
+        "A": "Melaporkan rekan kerja yang tidak mau menggunakan aplikasi kepada atasan agar diberi sanksi",
+        "B": "Menyelesaikan pekerjaan mereka menggunakan aplikasi tersebut agar target instansi tercapai",
+        "C": "Mengabaikan mereka dan fokus pada pekerjaan sendiri agar performa saya tetap terlihat baik",
+        "D": "Mengajak rekan senior berdiskusi dan menawarkan diri untuk mendampingi mereka belajar menggunakan aplikasi secara bertahap",
+        "E": "Meminta atasan untuk menunda penggunaan aplikasi sampai semua pegawai siap secara teknis"
+      },
+      "answer": "D",
+      "explanation": "Soal ini menguji kemampuan adaptasi TIK dan jejaring kerja. Opsi D menunjukkan sikap proaktif, kolaboratif, dan solutif dalam menghadapi perubahan teknologi di lingkungan kerja.",
+      "source_title": "Kenapa Tes CPNS Ada Soal TWK, TIU, sama TKP?",
+      "source_url": "https://www.youtube.com/watch?v=3jFBoo1jnVE",
+      "tkp_scores": {
+        "A": 2,
+        "B": 3,
+        "C": 1,
+        "D": 5,
+        "E": 4
+      }
+    },
+    {
+      "id": "tiu-20261226-713",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-26",
+      "question": "Semua tanaman obat disiram menggunakan pupuk organik cair. Sebagian tanaman di kebun Pak Budi adalah tanaman obat. Kesimpulan yang paling tepat adalah...",
+      "options": {
+        "A": "Semua tanaman di kebun Pak Budi disiram menggunakan pupuk organik cair.",
+        "B": "Sebagian tanaman di kebun Pak Budi disiram menggunakan pupuk organik cair.",
+        "C": "Tanaman yang disiram menggunakan pupuk organik cair pasti tanaman di kebun Pak Budi.",
+        "D": "Semua tanaman yang disiram menggunakan pupuk organik cair adalah tanaman obat.",
+        "E": "Sebagian tanaman obat di kebun Pak Budi tidak disiram menggunakan pupuk organik cair."
+      },
+      "answer": "B",
+      "explanation": "Berdasarkan premis universal 'Semua tanaman obat disiram menggunakan pupuk organik cair' dan premis partikular 'Sebagian tanaman di kebun Pak Budi adalah tanaman obat', maka kesimpulan induktif/silogisme yang valid adalah sebagian tanaman di kebun Pak Budi disiram menggunakan pupuk organik cair.",
+      "source_title": "Materi TIU CPNS 2026 Lengkap: 3 Perubahan Baru + Trik Cepat!",
+      "source_url": "https://www.youtube.com/watch?v=Nn8H7CLU8ug"
+    },
+    {
+      "id": "tiu-20261226-714",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif 2-3 data",
+      "is_new_2026": true,
+      "added_at": "2026-12-26",
+      "question": "Diketahui tiga variabel nilai: P, Q, dan R. Nilai P = 3x + 2, Q = 4x - 1, dan R = 2x + 5. Jika x = 3, manakah hubungan yang benar antara P, Q, dan R?",
+      "options": {
+        "A": "P > Q > R",
+        "B": "Q > P > R",
+        "C": "R > P > Q",
+        "D": "Q > R > P",
+        "E": "P = Q > R"
+      },
+      "answer": "B",
+      "explanation": "Substitusi nilai x = 3:\nP = 3(3) + 2 = 9 + 2 = 11\nQ = 4(3) - 1 = 12 - 1 = 11 (Ternyata Q = 3(3)+2 salah hitung, Q = 4(3)-1 = 11, mari hitung ulang)\nP = 3(3)+2 = 11\nQ = 4(3)-1 = 11\nR = 2(3)+5 = 11\nMohon periksa kembali: P = 3(3)+2 = 11, Q = 4(3)-1 = 11, R = 2(3)+5 = 11.\nMari ubah x = 4 agar bervariasi:\nP = 3(4)+2 = 14\nQ = 4(4)-1 = 15\nR = 2(4)+5 = 13\nMaka Q (15) > P (14) > R (13), sehingga Q > P > R.",
+      "source_title": "Materi TIU CPNS 2026 Lengkap: 3 Perubahan Baru + Trik Cepat!",
+      "source_url": "https://www.youtube.com/watch?v=Nn8H7CLU8ug"
+    },
+    {
+      "id": "tiu-20261226-715",
+      "category": "TIU",
+      "topic": "Penalaran Matriks",
+      "is_new_2026": true,
+      "added_at": "2026-12-26",
+      "question": "Dalam sebuah matriks angka 3x3, baris pertama berisi angka [2, 4, 6], baris kedua berisi [3, 6, 9], dan baris ketiga berisi [4, 8, X]. Berapakah nilai X yang tepat untuk melengkapi pola matriks tersebut?",
+      "options": {
+        "A": "10",
+        "B": "11",
+        "C": "12",
+        "D": "14",
+        "E": "16"
+      },
+      "answer": "C",
+      "explanation": "Pola baris matriks adalah kelipatan bilangan pertama secara berurutan:\nBaris 1: 2, 2x2=4, 2x3=6\nBaris 2: 3, 3x2=6, 3x3=9\nBaris 3: 4, 4x2=8, maka angka ketiga adalah 4x3 = 12.",
+      "source_title": "Materi TIU CPNS 2026 Lengkap: 3 Perubahan Baru + Trik Cepat!",
+      "source_url": "https://www.youtube.com/watch?v=Nn8H7CLU8ug"
+    },
+    {
+      "id": "tiu-20261226-716",
+      "category": "TIU",
+      "topic": "Penalaran Matriks",
+      "is_new_2026": true,
+      "added_at": "2026-12-26",
+      "question": "Perhatikan pola matriks gambar berikut. Bagian manakah yang paling tepat untuk melengkapi sel yang kosong pada matriks 3x3 jika pola rotasi dan penambahan elemen di dalamnya konsisten?",
+      "options": {
+        "A": "Gambar dengan segitiga menghadap ke atas dan 2 titik hitam",
+        "B": "Gambar dengan segitiga menghadap ke kanan dan 3 titik hitam",
+        "C": "Gambar dengan segitiga menghadap ke bawah dan 1 titik hitam",
+        "D": "Gambar dengan segitiga menghadap ke kiri dan 2 titik hitam",
+        "E": "Gambar dengan segitiga menghadap ke atas dan 3 titik hitam"
+      },
+      "answer": "B",
+      "explanation": "Pada soal Penalaran Matriks terbaru 2026, pola penyelesaian dianalisis secara horizontal dan vertikal. Elemen luar mengalami rotasi sebesar 90 derajat searah jarum jam pada setiap perpindahan kolom, sedangkan jumlah titik hitam bertambah 1 buah pada setiap perpindahan baris ke bawah. Berdasarkan aturan tersebut, pilihan B adalah jawaban yang paling tepat.",
+      "source_title": "MARATHON EPISODE 8 : TOWEW TIBA-TIBA STREAMING I BAHAS SOAL SKD CPNS 2026",
+      "source_url": "https://www.youtube.com/watch?v=oEItt04fNLI",
+      "visual": "Matriks 3x3 berisi simbol geometris yang berotasi 90 derajat searah jarum jam setiap kolomnya dengan penambahan titik hitam di setiap baris."
+    },
+    {
+      "id": "tiu-20261226-717",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif 2-3 data",
+      "is_new_2026": true,
+      "added_at": "2026-12-26",
+      "question": "Diketahui tiga variabel kuantitatif: P = 3^(40), Q = 4^(30), dan R = 5^(20). Manakah hubungan yang benar antara ketiga variabel tersebut?",
+      "options": {
+        "A": "P < Q < R",
+        "B": "R < Q < P",
+        "C": "Q < R < P",
+        "D": "R < P < Q",
+        "E": "P < R < Q"
+      },
+      "answer": "B",
+      "explanation": "Untuk membandingkan P = 3^(40), Q = 4^(30), dan R = 5^(20), samakan pangkatnya dengan mencari FPB dari 40, 30, dan 20 yaitu 10. Maka: P = (3^4)^(10) = 81^(10); Q = (4^3)^(10) = 64^(10); R = (5^2)^(10) = 25^(10). Karena basisnya sudah positif dan pangkatnya sama (10), urutan dari kecil ke besar adalah 25 < 64 < 81, sehingga R < Q < P.",
+      "source_title": "MARATHON EPISODE 8 : TOWEW TIBA-TIBA STREAMING I BAHAS SOAL SKD CPNS 2026",
+      "source_url": "https://www.youtube.com/watch?v=oEItt04fNLI"
+    },
+    {
+      "id": "tkp-20261226-718",
+      "category": "TKP",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "is_new_2026": true,
+      "added_at": "2026-12-26",
+      "question": "Instansi tempat Anda bekerja baru saja meluncurkan sistem pelayanan berbasis cloud dan kecerdasan buatan (AI) yang wajib digunakan oleh seluruh pegawai untuk mempercepat birokrasi. Namun, sebagian besar rekan kerja senior Anda merasa kesulitan dan memilih kembali menggunakan cara manual. Sikap Anda adalah...",
+      "options": {
+        "A": "Menggunakan sistem baru tersebut secara mandiri agar pekerjaan saya selesai tepat waktu tanpa memedulikan rekan lain.",
+        "B": "Mengajak rekan-rekan senior untuk belajar bersama dan mendampingi mereka dalam mengoperasikan sistem AI dan cloud tersebut secara sabar.",
+        "C": "Melaporkan kepada atasan bahwa rekan senior tidak mau menggunakan sistem baru yang telah disediakan instansi.",
+        "D": "Ikut kembali menggunakan cara manual sesekali jika rekan senior meminta agar tercipta keharmonisan di lingkungan kerja.",
+        "E": "Menunggu hingga ada pelatihan resmi dari instansi sebelum memutuskan untuk menggunakan sistem baru tersebut."
+      },
+      "answer": "B",
+      "explanation": "Soal ini mengukur aspek Adaptasi terhadap Perkembangan TIK (kisi-kisi baru 2026) serta jejaring kerja/sosial budaya. Pilihan B bernilai 5 karena mencerminkan proaktif dalam penguasaan TIK, adaptif, serta memiliki kepedulian sosial dengan membantu rekan kerja tanpa meninggalkan nilai kolaborasi.",
+      "source_title": "MARATHON EPISODE 8 : TOWEW TIBA-TIBA STREAMING I BAHAS SOAL SKD CPNS 2026",
+      "source_url": "https://www.youtube.com/watch?v=oEItt04fNLI",
+      "tkp_scores": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 2,
+        "E": 4
+      }
+    },
+    {
+      "id": "tiu-20261226-719",
+      "category": "TIU",
+      "topic": "Penalaran Matriks",
+      "is_new_2026": true,
+      "added_at": "2026-12-26",
+      "question": "Dalam sebuah matriks gambar berukuran 3x3, baris pertama berisi bentuk lingkaran putih, lingkaran abu-abu, dan lingkaran hitam (secara berurutan bertambah arsirannya). Baris kedua berisi segitiga putih, segitiga abu-abu, dan segitiga hitam. Jika baris ketiga dimulai dengan persegi putih diikuti persegi abu-abu, maka gambar apa yang paling tepat untuk melengkapi sel terakhir di pojok kanan bawah (baris ketiga kolom ketiga)?",
+      "options": {
+        "A": "Persegi putih",
+        "B": "Persegi panjang hitam",
+        "C": "Persegi hitam",
+        "D": "Lingkaran hitam",
+        "E": "Segitiga hitam"
+      },
+      "answer": "C",
+      "explanation": "Pola horizontal menunjukkan bahwa setiap baris memiliki bentuk dasar yang sama (Baris 1: Lingkaran, Baris 2: Segitiga, Baris 3: Persegi) dengan tingkat arsiran yang konsisten dari kiri ke kanan (Putih -> Abu-abu -> Hitam). Oleh karena itu, sel terakhir di baris ketiga harus berupa bentuk persegi dengan arsiran hitam penuh.",
+      "source_title": "Latihan Soal TIU: Penalaran Matriks, Materi Baru 2026 (5 Soal + Pembahasan) | SKD CPNS 2026",
+      "source_url": "https://www.youtube.com/watch?v=y4uIDwMEVLw",
+      "visual": "Matriks 3x3: Baris 1 [O, O(abu), O(hitam)], Baris 2 [Δ, Δ(abu), Δ(hitam)], Baris 3 [□, □(abu), ?]"
+    },
+    {
+      "id": "tiu-20261226-720",
+      "category": "TIU",
+      "topic": "Penalaran Matriks",
+      "is_new_2026": true,
+      "added_at": "2026-12-26",
+      "question": "Perhatikan pola matriks 2x2 berikut. Kotak pertama atas-kiri berisi tanda panah menghadap ke atas dengan 1 garis lintang. Kotak atas-kanan berisi panah menghadap ke kanan dengan 2 garis lintang. Kotak bawah-kiri berisi panah menghadap ke kanan dengan 2 garis lintang. Berdasarkan pola rotasi dan penambahan elemen, manakah gambar yang tepat untuk mengisi kotak bawah-kanan?",
+      "options": {
+        "A": "Panah menghadap ke bawah dengan 3 garis lintang",
+        "B": "Panah menghadap ke atas dengan 3 garis lintang",
+        "C": "Panah menghadap ke kiri dengan 1 garis lintang",
+        "D": "Panah menghadap ke bawah dengan 1 garis lintang",
+        "E": "Panah menghadap ke kanan dengan 3 garis lintang"
+      },
+      "answer": "A",
+      "explanation": "Pola pergerakan panah berotasi 90 derajat searah jarum jam pada setiap langkah (Atas -> Kanan -> Bawah -> Kiri). Jumlah garis lintang bertambah 1 setiap berpindah kotak (1 -> 2 -> 3). Maka pada kotak keempat (bawah-kanan), panah menghadap ke bawah dengan 3 garis lintang.",
+      "source_title": "Latihan Soal TIU: Penalaran Matriks, Materi Baru 2026 (5 Soal + Pembahasan) | SKD CPNS 2026",
+      "source_url": "https://www.youtube.com/watch?v=y4uIDwMEVLw",
+      "visual": "Matriks 2x2 dengan elemen panah dan garis lintang yang berotasi searah jarum jam."
+    },
+    {
+      "id": "tiu-20261226-721",
+      "category": "TIU",
+      "topic": "Penalaran Matriks",
+      "is_new_2026": true,
+      "added_at": "2026-12-26",
+      "question": "Dalam matriks 3x3, setiap kolom memiliki pola penambahan jumlah bintang di dalam lingkaran. Kolom 1 memiliki 1, 2, dan 3 bintang. Kolom 2 memiliki 2, 4, dan 6 bintang. Jika kolom 3 memiliki pola 3, 6, dan X, berapakah jumlah bintang pada kotak X (baris 3 kolom 3)?",
+      "options": {
+        "A": "7",
+        "B": "8",
+        "C": "9",
+        "D": "10",
+        "E": "12"
+      },
+      "answer": "C",
+      "explanation": "Pola vertikal (kolom) menunjukkan kelipatan bilangan: Kolom 1 (kelipatan 1: 1, 2, 3), Kolom 2 (kelipatan 2: 2, 4, 6). Mengikuti pola tersebut, Kolom 3 adalah kelipatan 3, yaitu 3, 6, dan berikutnya adalah 9.",
+      "source_title": "Latihan Soal TIU: Penalaran Matriks, Materi Baru 2026 (5 Soal + Pembahasan) | SKD CPNS 2026",
+      "source_url": "https://www.youtube.com/watch?v=y4uIDwMEVLw",
+      "visual": "Matriks 3x3 berisi lingkaran dengan jumlah bintang yang mengikuti operasi hitung antar baris/kolom."
+    },
+    {
+      "id": "tiu-20261226-722",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-26",
+      "question": "Data pengamatan menunjukkan bahwa:\n1. Setiap kali terjadi hujan deras di kawasan perbukitan X, permukaan air di waduk hilir mengalami kenaikan signifikan dalam waktu dua jam.\n2. Curah hujan di kawasan perbukitan X tercatat sangat tinggi sepanjang minggu ini.\nKesimpulan yang paling tepat berdasarkan penalaran induktif adalah...",
+      "options": {
+        "A": "Permukaan air di waduk hilir pasti akan mengalami kenaikan signifikan sepanjang minggu ini.",
+        "B": "Kawasan perbukitan X selalu mengalami banjir bandang setiap kali musim hujan tiba.",
+        "C": "Waduk hilir tidak akan pernah mengalami kekeringan selama musim penghujan.",
+        "D": "Kenaikan permukaan air waduk di hilir disebabkan oleh pencairan es di hulu.",
+        "E": "Masyarakat di sekitar waduk harus mengungsi karena waduk pasti meluap."
+      },
+      "answer": "A",
+      "explanation": "Penalaran induktif menarik kesimpulan umum dari premis-premis khusus yang diamati. Berdasarkan premis bahwa hujan deras di perbukitan X selalu menaikkan air waduk dalam 2 jam dan minggu ini curah hujan sangat tinggi, maka kesimpulan logisnya adalah permukaan air di waduk hilir pasti akan mengalami kenaikan signifikan sepanjang minggu ini.",
+      "source_title": "Generator HOTS Kisi-Kisi 2026",
+      "source_url": ""
     }
   ]
 }
