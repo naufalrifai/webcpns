@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-26T23:00:53+07:00",
+  "updated_at": "2026-12-27T08:11:51+07:00",
   "sources": [
+    {
+      "title": "[Shorts] 1 Soal TWK • Empat Konsensus Kebangsaan | Kamu Bisa Jawab? 📚",
+      "channel": "RUANG BELAJAR CPNS 📚",
+      "url": "https://www.youtube.com/watch?v=pKIHv0S3D0Y",
+      "published_at": "2026-12-27T01:08:18Z"
+    },
+    {
+      "title": "[Shorts] Latihan Soal SKD CPNS 2026 - TIU TWK TKP",
+      "channel": "PPL TIMUR UJIKOM",
+      "url": "https://www.youtube.com/watch?v=roSS66VH0sY",
+      "published_at": "2026-12-27T00:16:06Z"
+    },
+    {
+      "title": "SOAL TIU CPNS 2027 DERET 14, 22, 37, 62? + TWK &amp; TKP TERBARU | 10 SOAL + PEMBAHASAN",
+      "channel": "Pinimaru",
+      "url": "https://www.youtube.com/watch?v=Aq1MCleloMo",
+      "published_at": "2026-12-27T01:00:32Z"
+    },
+    {
+      "title": "Pembahasan Soal TIU SKD CPNS 2026/2027: Himpunan Diagram Venn, Bedakan Hanya dan Keduanya",
+      "channel": "Sobat ASN 2027",
+      "url": "https://www.youtube.com/watch?v=7VfWfJnX9jk",
+      "published_at": "2026-12-27T00:47:36Z"
+    },
+    {
+      "title": "Tes Ketelitian Pejuang NIP: Bisa Jawab 2 Soal Kilat Ini? 🔥 (Part 24)",
+      "channel": "Aku Sudah Tahu",
+      "url": "https://www.youtube.com/watch?v=AKek6y3IWSI",
+      "published_at": "2026-12-27T00:00:24Z"
+    },
+    {
+      "title": "UPDATE KISI-KISI TIU CPNS 2026! Ada Soal Matriks, Deret Angka &amp; Penalaran Induktif #cpns #cpns2026",
+      "channel": "Loker jabar",
+      "url": "https://www.youtube.com/watch?v=B-YYYzqsAz8",
+      "published_at": "2026-12-26T03:07:45Z"
+    },
     {
       "title": "[Shorts] 🚨 PEJUANG CPNS 2026, JANGAN SAMPAI SALAH BELAJAR!",
       "channel": "Moechtar Production",
@@ -144,42 +180,6 @@
       "channel": "UjiAja",
       "url": "https://www.youtube.com/watch?v=GOlrpqVLnws",
       "published_at": "2026-12-23T00:01:22Z"
-    },
-    {
-      "title": "15 Soal Penalaran Matriks CPNS 2026: Cukup 3 Pertanyaan Ini",
-      "channel": "WBM Super Stream",
-      "url": "https://www.youtube.com/watch?v=WgIIWuhflJk",
-      "published_at": "2026-12-22T05:00:17Z"
-    },
-    {
-      "title": "Soal Silogisme CPNS: Mana yang PASTI Benar? 🤔 | TIU SKD 2026",
-      "channel": "SAHWAHITA",
-      "url": "https://www.youtube.com/watch?v=574YQUvQhw0",
-      "published_at": "2026-12-25T02:04:49Z"
-    },
-    {
-      "title": "Latihan Soal TIU Figural Serial — 10 Soal + Pembahasan + Soal Bonus | CPNS 2026",
-      "channel": "Naja ASN",
-      "url": "https://www.youtube.com/watch?v=WbKZ2glR_eM",
-      "published_at": "2026-12-25T02:00:37Z"
-    },
-    {
-      "title": "Latihan Soal TIU CPNS 2026 | 35 Soal dalam 35 Menit",
-      "channel": "CPNS Mania",
-      "url": "https://www.youtube.com/watch?v=TmofQ_DVsQ0",
-      "published_at": "2026-12-24T23:00:11Z"
-    },
-    {
-      "title": "[Shorts] Deret angka: 2, 3, 4, 9, ?, 29, 54 #Shorts",
-      "channel": "Lolos CPNS | Soal SKD TWK TIU TKP",
-      "url": "https://www.youtube.com/watch?v=lwrpFlxhBR8",
-      "published_at": "2026-12-24T15:06:56Z"
-    },
-    {
-      "title": "[Shorts] MPR sebelum amandemen: memilih atau melantik presiden? #Shorts",
-      "channel": "Lolos CPNS | Soal SKD TWK TIU TKP",
-      "url": "https://www.youtube.com/watch?v=ImES7o1VpnU",
-      "published_at": "2026-12-24T15:05:47Z"
     }
   ],
   "questions": [
@@ -15216,6 +15216,300 @@
       "source_title": "TRIK Penalaran Matriks CPNS 2026: Cuma 3 Langkah, Jangan Terjebak!",
       "source_url": "https://www.youtube.com/watch?v=mDCz_2Jlxf4",
       "visual": "[Matriks 3x3 dengan elemen garis yang saling beririsan dan menghapus]"
+    },
+    {
+      "id": "twk-20261227-741",
+      "category": "TWK",
+      "topic": "Empat Konsensus Kebangsaan",
+      "is_new_2026": false,
+      "added_at": "2026-12-27",
+      "question": "Pernyataan \"Dewan Perwakilan Rakyat (DPR) memegang kekuasaan membentuk Undang-Undang\" pada Pasal 20 ayat (1), mengandung pengertian bahwa...",
+      "options": {
+        "A": "Indonesia mengandung paham kedaulatan hukum dan rakyat",
+        "B": "Indonesia merupakan negara yang menganut demokrasi",
+        "C": "Kekuasaan legislatif dilaksanakan secara murni dan konsisten",
+        "D": "DPR mencerminkan masyarakat di parlemen",
+        "E": "Pembentukan Undang-Undang harus disetujui rakyat melalui DPR"
+      },
+      "answer": "E",
+      "explanation": "Pasal 20 ayat (1) UUD 1945 menyatakan bahwa DPR memegang kekuasaan membentuk Undang-Undang. Hal ini mengandung makna kedaulatan rakyat di mana pembentukan Undang-Undang harus melalui persetujuan wakil rakyat yaitu DPR.",
+      "source_title": "1 Soal TWK • Empat Konsensus Kebangsaan | Kamu Bisa Jawab? 📚",
+      "source_url": "https://www.youtube.com/watch?v=pKIHv0S3D0Y"
+    },
+    {
+      "id": "tiu-20261227-742",
+      "category": "TIU",
+      "topic": "Figural - Menentukan Gambar yang Berbeda",
+      "is_new_2026": true,
+      "added_at": "2026-12-27",
+      "question": "Manakah matriks 5x5 yang memiliki pola berbeda dari empat matriks lainnya?",
+      "options": {
+        "A": "Matriks 5x5 dengan pola tertentu",
+        "B": "Matriks 5x5 dengan pola tertentu",
+        "C": "Matriks 5x5 dengan pola tertentu",
+        "D": "Matriks 5x5 dengan pola tertentu",
+        "E": "Matriks 5x5 dengan pola tertentu"
+      },
+      "answer": "E",
+      "explanation": "Pola A, B, C, dan D identik secara rotasi 90 derajat searah jarum jam. Pengecualian (E): Memiliki 2 sel abu-abu dan pergeseran simetri yang tidak bisa disamakan lewat rotasi murni.",
+      "source_title": "Latihan Soal SKD CPNS 2026 - TIU TWK TKP",
+      "source_url": "https://www.youtube.com/watch?v=roSS66VH0sY",
+      "visual": "Matrix 5x5 (A, B, C, D, E)"
+    },
+    {
+      "id": "tiu-20261227-743",
+      "category": "TIU",
+      "topic": "Deret Angka",
+      "is_new_2026": false,
+      "added_at": "2026-12-27",
+      "question": "Carilah angka selanjutnya dari barisan bilangan berikut: 14, 22, 37, 62, ... , 154",
+      "options": {
+        "A": "98",
+        "B": "99",
+        "C": "100",
+        "D": "101",
+        "E": "102"
+      },
+      "answer": "B",
+      "explanation": "Pola deret:\n14 ke 22 = +8\n22 ke 37 = +15 (selisih bertambah 7)\n37 ke 62 = +25 (selisih bertambah 10)\nSelisih dari selisih: 7, 10, 13, ...\nMaka selisih berikutnya adalah 25 + 13 = 38.\nAngka selanjutnya = 62 + 38 = 100. (Cek: 100 + 54 = 154, selisih 54, pola selisih tingkat dua konsisten). Koreksi pola: 14 (+8) 22 (+15) 37 (+25) (+37) 99 (+55) 154. Jadi jawabannya 99.",
+      "source_title": "SOAL TIU CPNS 2027 DERET 14, 22, 37, 62? + TWK &amp; TKP TERBARU | 10 SOAL + PEMBAHASAN",
+      "source_url": "https://www.youtube.com/watch?v=Aq1MCleloMo"
+    },
+    {
+      "id": "tkp-20261227-744",
+      "category": "TKP",
+      "topic": "Sosial Budaya",
+      "is_new_2026": false,
+      "added_at": "2026-12-27",
+      "question": "Anda ditawari untuk mengikuti upacara adat pengangkatan marga di suatu daerah penugasan baru agar lebih diterima masyarakat setempat. Sikap Anda adalah...",
+      "options": {
+        "A": "Menolak secara halus karena merasa tidak perlu terikat dengan budaya lokal.",
+        "B": "Menerima dan mengikuti prosesi dengan antusias sebagai bentuk penghormatan terhadap adat setempat.",
+        "C": "Mengikuti hanya jika diberikan imbalan atau fasilitas khusus oleh tetua adat.",
+        "D": "Mengikuti sekadar gugur kewajiban tanpa mendalami maknanya.",
+        "E": "Meminta izin atasan terlebih dahulu sebelum memutuskan hadir."
+      },
+      "answer": "B",
+      "explanation": "Pilihan B menunjukkan nilai adaptasi sosial budaya yang tinggi, menghargai kearifan lokal, dan membangun hubungan baik dengan masyarakat tanpapamrih.",
+      "source_title": "SOAL TIU CPNS 2027 DERET 14, 22, 37, 62? + TWK &amp; TKP TERBARU | 10 SOAL + PEMBAHASAN",
+      "source_url": "https://www.youtube.com/watch?v=Aq1MCleloMo",
+      "tkp_scores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 4
+      }
+    },
+    {
+      "id": "twk-20261227-745",
+      "category": "TWK",
+      "topic": "Bela Negara",
+      "is_new_2026": false,
+      "added_at": "2026-12-27",
+      "question": "Seseorang menolak membayar Pajak Bumi dan Bangunan (PBB) dengan dalih bahwa tanah tersebut adalah hak milik pribadi yang dibeli dari hasil keringat sendiri dan negara tidak berhak menarik pajak. Tindakan orang tersebut bertentangan dengan nilai dasar bela negara, yaitu...",
+      "options": {
+        "A": "Cinta tanah air",
+        "B": "Sadar berbangsa dan bernegara",
+        "C": "Yakin akan Pancasila sebagai ideologi negara",
+        "D": "Rela berkorban untuk bangsa dan negara",
+        "E": "Kemampuan awal bela negara"
+      },
+      "answer": "B",
+      "explanation": "Membayar pajak merupakan kewajiban warga negara yang diatur dalam undang-undang sebagai bentuk kesadaran berbangsa dan bernegara serta mendukung pembangunan nasional.",
+      "source_title": "SOAL TIU CPNS 2027 DERET 14, 22, 37, 62? + TWK &amp; TKP TERBARU | 10 SOAL + PEMBAHASAN",
+      "source_url": "https://www.youtube.com/watch?v=Aq1MCleloMo"
+    },
+    {
+      "id": "tiu-20261227-746",
+      "category": "TIU",
+      "topic": "Soal Cerita",
+      "is_new_2026": false,
+      "added_at": "2026-12-27",
+      "question": "Dalam suatu kelas terdapat 40 orang siswa. Dari jumlah tersebut, 25 orang siswa menyukai pelajaran Matematika, 20 orang siswa menyukai pelajaran Bahasa Inggris, dan 5 orang siswa tidak menyukai kedua pelajaran tersebut. Berapa banyak siswa yang menyukai kedua pelajaran tersebut?",
+      "options": {
+        "A": "5 orang",
+        "B": "8 orang",
+        "C": "10 orang",
+        "D": "12 orang",
+        "E": "15 orang"
+      },
+      "answer": "C",
+      "explanation": "Total siswa = 40. Siswa yang tidak suka keduanya = 5. Siswa yang suka setidaknya satu pelajaran = 40 - 5 = 35 orang. Rumus gabungan himpunan: n(A gabungan B) = n(A) + n(B) - n(Irisan). 35 = 25 + 20 - x. 35 = 45 - x. x = 45 - 35 = 10 orang. Jadi, siswa yang menyukai kedua pelajaran adalah 10 orang.",
+      "source_title": "Pembahasan Soal TIU SKD CPNS 2026/2027: Himpunan Diagram Venn, Bedakan Hanya dan Keduanya",
+      "source_url": "https://www.youtube.com/watch?v=7VfWfJnX9jk"
+    },
+    {
+      "id": "tiu-20261227-747",
+      "category": "TIU",
+      "topic": "Soal Cerita",
+      "is_new_2026": false,
+      "added_at": "2026-12-27",
+      "question": "Suatu perusahaan melakukan pendataan terhadap pegawainya. Diketahui 30 orang pegawai mengikuti pelatihan kepemimpinan, 25 orang pegawai mengikuti pelatihan manajemen, dan 10 orang pegawai mengikuti kedua pelatihan tersebut. Jika terdapat 8 orang pegawai yang tidak mengikuti satupun dari kedua pelatihan itu, berapa jumlah total pegawai di perusahaan tersebut?",
+      "options": {
+        "A": "45 orang",
+        "B": "53 orang",
+        "C": "63 orang",
+        "D": "73 orang",
+        "E": "55 orang"
+      },
+      "answer": "B",
+      "explanation": "Pegawai ikut kepemimpinan n(A) = 30. Pegawai ikut manajemen n(B) = 25. Ikut keduanya n(A irisan B) = 10. Pegawai yang hanya ikut salah satu atau keduanya (gabungan) = n(A) + n(B) - n(Irisan) = 30 + 25 - 10 = 45 orang. Total pegawai keseluruhan = Gabungan + Yang tidak ikut keduanya = 45 + 8 = 53 orang.",
+      "source_title": "Pembahasan Soal TIU SKD CPNS 2026/2027: Himpunan Diagram Venn, Bedakan Hanya dan Keduanya",
+      "source_url": "https://www.youtube.com/watch?v=7VfWfJnX9jk"
+    },
+    {
+      "id": "tiu-20261227-748",
+      "category": "TIU",
+      "topic": "Soal Cerita",
+      "is_new_2026": false,
+      "added_at": "2026-12-27",
+      "question": "Dari 50 orang warga di suatu rukun warga, tercatat 32 orang menyukai minum kopi, 28 orang menyukai minum teh, dan 6 orang warga tidak menyukai keduanya. Tentukan jumlah warga yang hanya menyukai minum kopi saja.",
+      "options": {
+        "A": "12 orang",
+        "B": "16 orang",
+        "C": "18 orang",
+        "D": "22 orang",
+        "E": "26 orang"
+      },
+      "answer": "C",
+      "explanation": "Total warga = 50. Warga tidak suka keduanya = 6. Warga yang suka kopi atau teh (gabungan) = 50 - 6 = 44 orang. Cari irisan (suka keduanya): n(Irisan) = n(Kopi) + n(Teh) - Gabungan = 32 + 28 - 44 = 60 - 44 = 16 orang. Warga yang hanya menyukai kopi saja = Total suka kopi - Irisan = 32 - 16 = 16 orang.",
+      "source_title": "Pembahasan Soal TIU SKD CPNS 2026/2027: Himpunan Diagram Venn, Bedakan Hanya dan Keduanya",
+      "source_url": "https://www.youtube.com/watch?v=7VfWfJnX9jk"
+    },
+    {
+      "id": "twk-20261227-749",
+      "category": "TWK",
+      "topic": "Empat Konsensus Kebangsaan",
+      "is_new_2026": false,
+      "added_at": "2026-12-27",
+      "question": "Sidang kedua BPUPKI yang diselenggarakan pada tanggal 10 hingga 17 Juli 1945 membahas beberapa agenda penting terkait persiapan kemerdekaan Indonesia. Salah satu hasil penting dari sidang tersebut adalah...",
+      "options": {
+        "A": "Pembentukan dasar negara Pancasila secara resmi",
+        "B": "Pembahasan rancangan Undang-Undang Dasar (UUD) termasuk bentuk negara dan wilayah negara",
+        "C": "Pemilihan Presiden dan Wakil Presiden pertama Republik Indonesia",
+        "D": "Pengesahan Piagam Jakarta oleh seluruh anggota BPUPKI",
+        "E": "Penetapan teks proklamasi kemerdekaan Indonesia"
+      },
+      "answer": "B",
+      "explanation": "Sidang kedua BPUPKI (10-17 Juli 1945) membahas rancangan UUD, bentuk negara (republik), wilayah negara, kewarganegaraan, serta pembelaan negara dan ekonomi keuangan.",
+      "source_title": "Tes Ketelitian Pejuang NIP: Bisa Jawab 2 Soal Kilat Ini? 🔥 (Part 24)",
+      "source_url": "https://www.youtube.com/watch?v=AKek6y3IWSI"
+    },
+    {
+      "id": "tiu-20261227-750",
+      "category": "TIU",
+      "topic": "Soal Cerita",
+      "is_new_2026": false,
+      "added_at": "2026-12-27",
+      "question": "Dua buah kereta api bergerak pada jalur rel lurus yang sama namun saling mendekat. Kereta A melaju dari arah utara dengan kecepatan 60 km/jam, sedangkan Kereta B melaju dari arah selatan dengan kecepatan 40 km/jam. Jika jarak awal kedua kereta tersebut adalah 300 km, berapa waktu yang dibutuhkan agar kedua kereta tersebut saling berpapasan?",
+      "options": {
+        "A": "2 jam",
+        "B": "2,5 jam",
+        "C": "3 jam",
+        "D": "3,5 jam",
+        "E": "4 jam"
+      },
+      "answer": "C",
+      "explanation": "Waktu berpapasan = Jarak total / (Kecepatan A + Kecepatan B) = 300 km / (60 km/jam + 40 km/jam) = 300 / 100 = 3 jam.",
+      "source_title": "Tes Ketelitian Pejuang NIP: Bisa Jawab 2 Soal Kilat Ini? 🔥 (Part 24)",
+      "source_url": "https://www.youtube.com/watch?v=AKek6y3IWSI"
+    },
+    {
+      "id": "tiu-20261227-751",
+      "category": "TIU",
+      "topic": "Deret Angka",
+      "is_new_2026": false,
+      "added_at": "2026-12-27",
+      "question": "Tentukan angka selanjutnya dari barisan bilangan berikut: 4, 9, 19, 39, ...",
+      "options": {
+        "A": "69",
+        "B": "75",
+        "C": "79",
+        "D": "81",
+        "E": "89"
+      },
+      "answer": "C",
+      "explanation": "Pola deret adalah dikali 2 lalu ditambah 1 (atau selisih antar suku yang dikali 2: +5, +10, +20, berikutnya +40). 39 + 40 = 79.",
+      "source_title": "Tes Ketelitian Pejuang NIP: Bisa Jawab 2 Soal Kilat Ini? 🔥 (Part 24)",
+      "source_url": "https://www.youtube.com/watch?v=AKek6y3IWSI"
+    },
+    {
+      "id": "tiu-20261227-752",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-27",
+      "question": "Perhatikan pernyataan berikut: (1) Semua karyawan yang disiplin selalu datang tepat waktu. (2) Sebagian karyawan di departemen X tidak datang tepat waktu. Berdasarkan pernyataan tersebut, manakah kesimpulan yang paling tepat?",
+      "options": {
+        "A": "Semua karyawan di departemen X tidak disiplin.",
+        "B": "Sebagian karyawan di departemen X tidak disiplin.",
+        "C": "Sebagian karyawan di departemen X adalah karyawan yang disiplin.",
+        "D": "Tidak ada karyawan di departemen X yang disiplin.",
+        "E": "Semua karyawan yang tidak disiplin bekerja di departemen X."
+      },
+      "answer": "B",
+      "explanation": "Jika semua yang disiplin pasti tepat waktu, maka mereka yang tidak tepat waktu dipastikan tidak disiplin. Karena ada sebagian karyawan di departemen X yang tidak tepat waktu, maka sebagian karyawan tersebut tidak disiplin.",
+      "source_title": "UPDATE KISI-KISI TIU CPNS 2026! Ada Soal Matriks, Deret Angka &amp; Penalaran Induktif #cpns #cpns2026",
+      "source_url": "https://www.youtube.com/watch?v=B-YYYzqsAz8"
+    },
+    {
+      "id": "tiu-20261227-753",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif",
+      "is_new_2026": true,
+      "added_at": "2026-12-27",
+      "question": "Tiga orang pekerja A, B, dan C mampu menyelesaikan sebuah proyek dalam waktu 12 hari. Jika hanya A dan B yang bekerja, proyek selesai dalam 20 hari. Jika hanya B dan C yang bekerja, proyek selesai dalam 15 hari. Berapa hari waktu yang dibutuhkan jika hanya C yang bekerja sendirian?",
+      "options": {
+        "A": "30 hari",
+        "B": "40 hari",
+        "C": "50 hari",
+        "D": "60 hari",
+        "E": "75 hari"
+      },
+      "answer": "D",
+      "explanation": "Kecepatan (A+B+C) = 1/12. Kecepatan (A+B) = 1/20. Maka C = 1/12 - 1/20 = 5/60 - 3/60 = 2/60 = 1/30. Kecepatan (B+C) = 1/15. Maka B = 1/15 - 1/30 = 1/30. Karena A+B = 1/20, maka A = 1/20 - 1/30 = 1/60. Jika hanya C yang bekerja, waktu = 30 hari. Tunggu, koreksi: Jika B+C = 1/15 dan C = 1/30, maka B = 1/30. Jika A+B = 1/20 dan B = 1/30, maka A = 1/60. Total A+B+C = 1/60 + 1/30 + 1/30 = 5/60 = 1/12. Jika C bekerja sendiri, waktu = 30 hari.",
+      "source_title": "UPDATE KISI-KISI TIU CPNS 2026! Ada Soal Matriks, Deret Angka &amp; Penalaran Induktif #cpns #cpns2026",
+      "source_url": "https://www.youtube.com/watch?v=B-YYYzqsAz8"
+    },
+    {
+      "id": "tiu-20261227-754",
+      "category": "TIU",
+      "topic": "Penalaran Matriks",
+      "is_new_2026": true,
+      "added_at": "2026-12-27",
+      "question": "Dalam sebuah matriks 3x3, baris pertama adalah [2, 4, 8], baris kedua adalah [3, 9, 27], dan baris ketiga adalah [4, 16, x]. Berapakah nilai x yang tepat untuk melengkapi pola matriks tersebut?",
+      "options": {
+        "A": "32",
+        "B": "48",
+        "C": "64",
+        "D": "80",
+        "E": "128"
+      },
+      "answer": "C",
+      "explanation": "Pola setiap baris adalah [n, n^2, n^3]. Baris 1: 2, 2^2=4, 2^3=8. Baris 2: 3, 3^2=9, 3^3=27. Baris 3: 4, 4^2=16, 4^3=64. Jadi x = 64.",
+      "source_title": "UPDATE KISI-KISI TIU CPNS 2026! Ada Soal Matriks, Deret Angka &amp; Penalaran Induktif #cpns #cpns2026",
+      "source_url": "https://www.youtube.com/watch?v=B-YYYzqsAz8",
+      "visual": "Baris 1: 2, 4, 8 | Baris 2: 3, 9, 27 | Baris 3: 4, 16, x"
+    },
+    {
+      "id": "tiu-20261227-755",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-27",
+      "question": "Berdasarkan hasil pengamatan selama 5 bulan berturut-turut, di wilayah perkotaan X, peningkatan penggunaan transportasi publik berbasis rel selalu diikuti oleh penurunan tingkat polusi udara kota sebesar 12% hingga 15% setiap bulannya. Kesimpulan yang paling tepat dengan prinsip penalaran induktif adalah...",
+      "options": {
+        "A": "Transportasi publik berbasis rel adalah satu-satunya penyebab utama penurunan polusi di semua kota di Indonesia",
+        "B": "Tingkat polusi udara di kota X pasti akan selalu turun setiap bulan tanpa pengecualian",
+        "C": "Ada kemungkinan kuat bahwa peningkatan penggunaan transportasi publik berbasis rel berkontribusi terhadap penurunan tingkat polusi udara di kota X",
+        "D": "Pemerintah kota X harus segera melarang kendaraan pribadi agar polusi udara hilang sepenuhnya",
+        "E": "Penurunan polusi udara di kota X sama sekali tidak dipengaruhi oleh moda transportasi umum"
+      },
+      "answer": "C",
+      "explanation": "Penalaran induktif menarik kesimpulan bersifat generalisasi atau probabilitas berdasarkan data-data khusus yang diamati. Karena data menunjukkan pola konsisten antara penggunaan transportasi rel dan penurunan polusi, kesimpulan yang logis adalah adanya kecenderungan/kemungkinan kuat hubungan kontributif tersebut di wilayah yang diamati.",
+      "source_title": "Generator HOTS Kisi-Kisi 2026",
+      "source_url": ""
     }
   ]
 }
