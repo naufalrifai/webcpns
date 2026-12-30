@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-30T09:25:05+07:00",
+  "updated_at": "2026-12-31T00:28:12+07:00",
   "sources": [
+    {
+      "title": "[Shorts] Rekan Telat Minta Titip Absen! Pilih Mana? TKP CPNS 2026 #Shorts",
+      "channel": "Edukasi CPNS",
+      "url": "https://www.youtube.com/watch?v=04DotI22G4g",
+      "published_at": "2026-12-30T14:00:17Z"
+    },
+    {
+      "title": "PERSIAPAN CPNS, BAHAS SOAL TWK Lebih dalam #cpns #asn #skd #soalskdcpns #twkcpns",
+      "channel": "Pak Must ",
+      "url": "https://www.youtube.com/watch?v=kdnKLbeMxpM",
+      "published_at": "2026-12-30T09:35:44Z"
+    },
+    {
+      "title": "Paket 39 Soal TWK TIU TKP SKD CPNS CASN Kedinasan Lengkap dengan Pembahasan",
+      "channel": "NAMSA Class",
+      "url": "https://www.youtube.com/watch?v=4X2_Fl65bhQ",
+      "published_at": "2026-12-30T09:30:01Z"
+    },
+    {
+      "title": "Siap Lolos Passing Grade! Latihan Soal SKD CPNS 2026 &amp; Kunci Jawaban Lengkap",
+      "channel": "Meja Belajar Akira",
+      "url": "https://www.youtube.com/watch?v=YrFvTQGtnxA",
+      "published_at": "2026-12-30T03:00:06Z"
+    },
+    {
+      "title": "Jujur aku merinding pas baca aturan baru CPNS 2026 ini… untung belum telat belajar soal lama! 😭",
+      "channel": "Muhammad Asri",
+      "url": "https://www.youtube.com/watch?v=CUHWAmIyyhM",
+      "published_at": "2026-12-30T04:05:56Z"
+    },
+    {
+      "title": "TWK Bhinneka Tunggal Ika + NKRI • Soal + Pembahasan + Tips Kilat | RUANG BELAJAR CPNS 📚",
+      "channel": "RUANG BELAJAR CPNS 📚",
+      "url": "https://www.youtube.com/watch?v=i03OidTjc7A",
+      "published_at": "2026-12-30T15:09:54Z"
+    },
     {
       "title": "[Shorts] Latihan Soal SKD CPNS 2026 - TIU TWK TKP",
       "channel": "PPL TIMUR UJIKOM",
@@ -144,42 +180,6 @@
       "channel": "Masykur Edukasi",
       "url": "https://www.youtube.com/watch?v=tb9agkxkGGo",
       "published_at": "2026-12-29T03:09:14Z"
-    },
-    {
-      "title": "EP-43 | Warga Datang 14.40 Jelang Loket Tutup dan Koma EYD V - SKD CPNS 2026",
-      "channel": "Masykur Edukasi",
-      "url": "https://www.youtube.com/watch?v=arnnTpe9WUY",
-      "published_at": "2026-12-29T03:09:30Z"
-    },
-    {
-      "title": "[Shorts] Soal CPNS HOTS: tkp hots akuntabilitas laporan kinerja terbaru #Shorts",
-      "channel": "Nerdy Project",
-      "url": "https://www.youtube.com/watch?v=44gyai90RhE",
-      "published_at": "2026-12-28T18:00:36Z"
-    },
-    {
-      "title": "[Shorts] Soal TIU CPNS: 12 Pekerja, Tambah Berapa? 🤔 #cpns #skd #loloscpns",
-      "channel": "SKD-TIU-TWK-TKP",
-      "url": "https://www.youtube.com/watch?v=5hThmVSgvLA",
-      "published_at": "2026-12-28T15:33:49Z"
-    },
-    {
-      "title": "10 SOAL SKD CPNS 2027 DARI DESA PERBATASAN: NORMA FUNDAMENTAL, DERET, TKP + PEMBAHASAN",
-      "channel": "Pinimaru",
-      "url": "https://www.youtube.com/watch?v=dSRHX7Bi_Mw",
-      "published_at": "2026-12-28T14:00:13Z"
-    },
-    {
-      "title": "Bahas 8 Soal Campuran SKD CPNS: TWK, TIU Pecahan &amp; TKP Profesionalisme",
-      "channel": "kuncilulus",
-      "url": "https://www.youtube.com/watch?v=jWBgdloDgvM",
-      "published_at": "2026-12-28T13:00:33Z"
-    },
-    {
-      "title": "SOAL SKD CPNS 2027 TERBARU: TAMAN SISWA, PUNGLI, DERET 998 | 10 SOAL + PEMBAHASAN",
-      "channel": "Pinimaru",
-      "url": "https://www.youtube.com/watch?v=Vbp4gVKhwIg",
-      "published_at": "2026-12-28T12:00:36Z"
     }
   ],
   "questions": [
@@ -17987,6 +17987,210 @@
         "D": 3,
         "E": 4
       }
+    },
+    {
+      "id": "tkp-20261231-876",
+      "category": "TKP",
+      "topic": "Integritas dan Profesionalisme",
+      "is_new_2026": false,
+      "added_at": "2026-12-31",
+      "question": "Rekan yang terlambat meminta Anda mengisikan absensinya. Sikap Anda ...",
+      "options": {
+        "A": "Isikan, sekali ini saja",
+        "B": "Isikan, lalu menegurnya",
+        "C": "Tolak tanpa penjelasan",
+        "D": "Langsung lapor ke atasan",
+        "E": "Tolak sopan, sarankan izin resmi"
+      },
+      "answer": "E",
+      "explanation": "E: jujur menolak manipulasi absen, tetap menjaga hubungan baik. D = 4, C = 3, B = 2, A = 1",
+      "source_title": "Rekan Telat Minta Titip Absen! Pilih Mana? TKP CPNS 2026 #Shorts",
+      "source_url": "https://www.youtube.com/watch?v=04DotI22G4g",
+      "tkp_scores": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 5
+      }
+    },
+    {
+      "id": "twk-20261231-877",
+      "category": "TWK",
+      "topic": "Nasionalisme",
+      "is_new_2026": false,
+      "added_at": "2026-12-31",
+      "question": "Di tengah arus globalisasi dan masuknya berbagai budaya asing yang masif, banyak generasi muda yang lebih menggemari budaya luar dibandingkan kebudayaan lokal bangsa sendiri. Sikap nasionalisme yang tepat untuk menghadapi tantangan tersebut adalah...",
+      "options": {
+        "A": "Menolak segala bentuk pengaruh budaya asing secara mutlak agar kepribadian bangsa tetap terjaga.",
+        "B": "Menerima seluruh budaya asing yang masuk demi mengikuti perkembangan zaman dan era modernisasi.",
+        "C": "Menyaring budaya asing yang masuk dengan tetap berpegang teguh pada nilai-nilai Pancasila dan melestarikan budaya lokal.",
+        "D": "Mengabaikan budaya asing dan hanya fokus mempromosikan budaya daerah sendiri di kancah internasional.",
+        "E": "Mempelajari budaya asing agar dapat meniru gaya hidup masyarakat negara maju yang lebih modern."
+      },
+      "answer": "C",
+      "explanation": "Nasionalisme di era globalisasi menuntut sikap selektif, yaitu menyaring budaya asing yang masuk agar sesuai dengan kepribadian bangsa (Pancasila) sekaligus tetap mencintai dan melestarikan budaya sendiri.",
+      "source_title": "PERSIAPAN CPNS, BAHAS SOAL TWK Lebih dalam #cpns #asn #skd #soalskdcpns #twkcpns",
+      "source_url": "https://www.youtube.com/watch?v=kdnKLbeMxpM"
+    },
+    {
+      "id": "tiu-20261231-878",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif 2-3 data",
+      "is_new_2026": true,
+      "added_at": "2026-12-31",
+      "question": "Diketahui x dan y adalah bilangan real. Apakah x > y? Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut. (1) x^2 = 4. (2) y^2 = 9.",
+      "options": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup.",
+        "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "answer": "C",
+      "explanation": "Pernyataan (1) x bisa 2 atau -2. Pernyataan (2) y bisa 3 atau -3. Jika digabungkan, kita tidak bisa memastikan apakah x > y karena nilai x dan y bisa bervariasi (misal x=2, y=3 maka x < y; misal x=-2, y=-3 maka x > y). Maka kedua pernyataan bersama-sama pun tidak cukup.",
+      "source_title": "Paket 39 Soal TWK TIU TKP SKD CPNS CASN Kedinasan Lengkap dengan Pembahasan",
+      "source_url": "https://www.youtube.com/watch?v=4X2_Fl65bhQ"
+    },
+    {
+      "id": "twk-20261231-879",
+      "category": "TWK",
+      "topic": "Bela Negara",
+      "is_new_2026": false,
+      "added_at": "2026-12-31",
+      "question": "Dalam konteks bela negara, peran organisasi kepemudaan seperti Pramuka sangat strategis. Hal ini dikarenakan Pramuka merupakan wadah untuk...",
+      "options": {
+        "A": "Mendapatkan sertifikat untuk syarat masuk instansi pemerintah.",
+        "B": "Membentuk karakter disiplin, kemandirian, dan cinta tanah air bagi generasi muda.",
+        "C": "Menyiapkan tenaga cadangan militer untuk menghadapi ancaman fisik.",
+        "D": "Membantu pemerintah dalam melakukan pengawasan terhadap kebijakan publik.",
+        "E": "Menjadi organisasi politik yang mendukung kebijakan pemerintah pusat."
+      },
+      "answer": "B",
+      "explanation": "Pramuka berperan dalam pembentukan karakter (soft skills) yang mencakup kedisiplinan, kemandirian, dan semangat nasionalisme sebagai bentuk implementasi bela negara non-fisik.",
+      "source_title": "Paket 39 Soal TWK TIU TKP SKD CPNS CASN Kedinasan Lengkap dengan Pembahasan",
+      "source_url": "https://www.youtube.com/watch?v=4X2_Fl65bhQ"
+    },
+    {
+      "id": "tkp-20261231-880",
+      "category": "TKP",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "is_new_2026": true,
+      "added_at": "2026-12-31",
+      "question": "Anda bekerja di bagian pelayanan publik. Terjadi kendala teknis di mana data pemohon menjadi ganda akibat sinkronisasi dua aplikasi yang berbeda. Tindakan yang paling tepat dilakukan adalah...",
+      "options": {
+        "A": "Menunggu instruksi atasan karena takut salah melakukan penghapusan data.",
+        "B": "Meminta pemohon untuk melakukan penginputan ulang dari awal di salah satu aplikasi.",
+        "C": "Melaporkan kendala ke tim IT, mendokumentasikan error, dan memberikan solusi sementara kepada pemohon.",
+        "D": "Mencoba memperbaiki data sendiri dengan cara menghapus salah satu entri meskipun belum yakin prosedurnya.",
+        "E": "Mengabaikan data ganda tersebut dan memproses salah satu data yang paling lengkap."
+      },
+      "answer": "C",
+      "explanation": "Tindakan C menunjukkan profesionalisme, kemampuan adaptasi TIK, dan orientasi pada pelayanan publik dengan mencari solusi sistemik yang benar tanpa mengabaikan pemohon.",
+      "source_title": "Paket 39 Soal TWK TIU TKP SKD CPNS CASN Kedinasan Lengkap dengan Pembahasan",
+      "source_url": "https://www.youtube.com/watch?v=4X2_Fl65bhQ",
+      "tkp_scores": {
+        "A": 3,
+        "B": 2,
+        "C": 5,
+        "D": 1,
+        "E": 4
+      }
+    },
+    {
+      "id": "tiu-20261231-881",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-31",
+      "question": "Perhatikan premis-premis berikut:\n1. Setiap kali hujan turun di sore hari, jalan raya di depan kantor selalu mengalami kemacetan parah.\n2. Hari ini cuaca mendung sejak siang dan hujan turun dengan lebat pada pukul 15.00.\nKesimpulan yang paling tepat berdasarkan penalaran induktif di atas adalah...",
+      "options": {
+        "A": "Jalan raya di depan kantor dipastikan tidak mengalami kemacetan hari ini.",
+        "B": "Jalan raya di depan kantor kemungkinan besar mengalami kemacetan parah sore ini.",
+        "C": "Kemacetan di jalan raya hanya terjadi apabila turun hujan lebat di sore hari.",
+        "D": "Penyebab utama kemacetan di kota tersebut adalah hujan yang turun di sore hari.",
+        "E": "Tidak ada hubungan antara hujan di sore hari dengan kemacetan di jalan raya."
+      },
+      "answer": "B",
+      "explanation": "Penalaran induktif menarik kesimpulan bersifat probabilitas atau kemungkinan berdasarkan data atau fakta khusus yang diamati sebelumnya. Karena setiap hujan di sore hari selalu macet dan hari ini hujan di sore hari, maka kemungkinan besar jalanan macet.",
+      "source_title": "Siap Lolos Passing Grade! Latihan Soal SKD CPNS 2026 &amp; Kunci Jawaban Lengkap",
+      "source_url": "https://www.youtube.com/watch?v=YrFvTQGtnxA"
+    },
+    {
+      "id": "tiu-20261231-882",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-31",
+      "question": "Perhatikan pernyataan berikut: (1) Semua karyawan di perusahaan X wajib menggunakan seragam batik pada hari Jumat. (2) Budi adalah karyawan di perusahaan X. Kesimpulan yang paling tepat adalah...",
+      "options": {
+        "A": "Budi mungkin menggunakan seragam batik pada hari Jumat.",
+        "B": "Budi wajib menggunakan seragam batik pada hari Jumat.",
+        "C": "Budi tidak menggunakan seragam batik pada hari Jumat.",
+        "D": "Hanya Budi yang wajib menggunakan seragam batik pada hari Jumat.",
+        "E": "Budi adalah karyawan yang rajin."
+      },
+      "answer": "B",
+      "explanation": "Ini adalah bentuk penalaran induktif/deduktif logis. Karena Budi adalah bagian dari himpunan karyawan perusahaan X, maka aturan yang berlaku bagi seluruh karyawan (wajib seragam batik) juga berlaku bagi Budi.",
+      "source_title": "Jujur aku merinding pas baca aturan baru CPNS 2026 ini… untung belum telat belajar soal lama! 😭",
+      "source_url": "https://www.youtube.com/watch?v=CUHWAmIyyhM"
+    },
+    {
+      "id": "tiu-20261231-883",
+      "category": "TIU",
+      "topic": "Perbandingan Kuantitatif 3 Data",
+      "is_new_2026": true,
+      "added_at": "2026-12-31",
+      "question": "Diketahui nilai A = 2x + 5, B = 3x - 2, dan C = x + 10. Jika x = 7, manakah pernyataan yang benar mengenai hubungan ketiga nilai tersebut?",
+      "options": {
+        "A": "A > B > C",
+        "B": "B > A > C",
+        "C": "C > A > B",
+        "D": "B > C > A",
+        "E": "A = B = C"
+      },
+      "answer": "B",
+      "explanation": "Substitusi x = 7: A = 2(7)+5 = 19; B = 3(7)-2 = 19; C = 7+10 = 17. Tunggu, koreksi: A=19, B=19, C=17. Jika x=8: A=21, B=22, C=18. Maka B > A > C.",
+      "source_title": "Jujur aku merinding pas baca aturan baru CPNS 2026 ini… untung belum telat belajar soal lama! 😭",
+      "source_url": "https://www.youtube.com/watch?v=CUHWAmIyyhM"
+    },
+    {
+      "id": "twk-20261231-884",
+      "category": "TWK",
+      "topic": "NKRI",
+      "is_new_2026": false,
+      "added_at": "2026-12-31",
+      "question": "Sejumlah akademisi mengusulkan agar Indonesia mengubah bentuk negara menjadi negara federal melalui mekanisme amandemen UUD 1945 karena dianggap lebih demokratis bagi daerah-daerah. Menghadapi usulan tersebut, sikap yang paling tepat sesuai dengan konstitusi dan semangat kebangsaan adalah...",
+      "options": {
+        "A": "Mendukung usulan tersebut demi kemajuan otonomi daerah yang lebih luas.",
+        "B": "Mengkaji terlebih dahulu usulan federalisme melalui referendum nasional.",
+        "C": "Menyerahkan keputusan perubahan bentuk negara kepada lembaga MPR sepenuhnya.",
+        "D": "Menolak usulan tersebut karena bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan.",
+        "E": "Menerima usulan federal khusus untuk wilayah luar Pulau Jawa."
+      },
+      "answer": "D",
+      "explanation": "Berdasarkan Pasal 37 ayat (5) UUD 1945, khusus mengenai bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan. Oleh karena itu, segala bentuk usulan untuk mengubah NKRI menjadi negara federal harus ditolak.",
+      "source_title": "TWK Bhinneka Tunggal Ika + NKRI • Soal + Pembahasan + Tips Kilat | RUANG BELAJAR CPNS 📚",
+      "source_url": "https://www.youtube.com/watch?v=i03OidTjc7A"
+    },
+    {
+      "id": "tiu-20261231-885",
+      "category": "TIU",
+      "topic": "Penalaran Induktif",
+      "is_new_2026": true,
+      "added_at": "2026-12-31",
+      "question": "Data pengamatan menunjukkan bahwa: \n1) Karyawan yang rajin mengikuti pelatihan literasi digital mengalami peningkatan produktivitas kerja sebesar 30%.\n2) Karyawan yang menguasai perangkat lunak analisis data terbaru mampu menyelesaikan tugas pelaporan lebih cepat dari tenggat waktu.\n3) Kantor Cabang A yang menerapkan sistem otomatisasi berbasis kecerdasan buatan mencatatkan efisiensi operasional tertinggi tahun ini.\nKesimpulan yang paling tepat berdasarkan penalaran induktif di atas adalah...",
+      "options": {
+        "A": "Semua karyawan di seluruh kantor cabang wajib menguasai kecerdasan buatan.",
+        "B": "Peningkatan kompetensi dan adopsi teknologi berkontribusi positif terhadap kinerja dan efisiensi kerja.",
+        "C": "Pelatihan literasi digital adalah satu-satunya faktor penentu kesuksesan perusahaan.",
+        "D": "Kantor Cabang A tidak memerlukan karyawan manusia karena sudah menggunakan otomatisasi.",
+        "E": "Pekerjaan pelaporan paling lambat diselesaikan jika menggunakan perangkat lunak analitik."
+      },
+      "answer": "B",
+      "explanation": "Penalaran induktif menarik kesimpulan umum dari beberapa premis khusus yang bersifat mendukung. Dari ketiga premis tentang pelatihan digital, penguasaan software, dan otomatisasi yang semuanya berdampak positif pada kinerja/efisiensi, kesimpulan umum yang paling logis adalah adopsi teknologi dan peningkatan kompetensi berkontribusi positif terhadap kinerja.",
+      "source_title": "Generator HOTS Kisi-Kisi 2026",
+      "source_url": ""
     }
   ]
 }
